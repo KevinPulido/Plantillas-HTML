@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Fresh Juice Bar and Smoothies | Canvas Grove</title>
+	<meta name="description" content="Fresh juice bar pressing cold pressed juice, smoothies and fruit blends to order. Full ingredient lists, nutrition per drink and takeaway pickup in six minutes.">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="robots" content="index, follow">
+	<link rel="canonical" href="demo-juice-bar.html">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Fresh Juice Bar and Smoothies | Canvas Grove">
+	<meta property="og:description" content="Cold pressed juice, smoothies and fruit blends made to order. Ingredients, nutrition and prices on every line.">
+	<meta property="og:url" content="demo-juice-bar.html">
+	<meta property="og:image" content="demos/juice-bar/images/juice-bar-01.webp">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Fresh Juice Bar and Smoothies | Canvas Grove">
+	<meta name="twitter:description" content="Cold pressed juice, smoothies and fruit blends made to order. Ingredients, nutrition and prices on every line.">
+	<meta name="twitter:image" content="demos/juice-bar/images/juice-bar-01.webp">
+	<meta name="theme-color" content="#F26B1F">
+	<link rel="icon" href="https://canvasbuilder.co/canvashtml/favicon.png" type="image/png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+	<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700&family=Gloock&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="css/font-icons.css">
+	<link rel="stylesheet" href="demos/juice-bar/css/foundation-v11.css">
+	<link rel="stylesheet" href="demos/juice-bar/juice-bar.css">
+	<link rel="stylesheet" href="css/custom.css">
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "FoodEstablishment",
+			"name": "Canvas Grove",
+			"description": "Cold pressed juice, smoothies and fruit blends pressed to order on George Street.",
+			"image": "demos/juice-bar/images/juice-bar-01.webp",
+			"telephone": "+61 7 5520 1844",
+			"email": "hello@canvasgrove.com.au",
+			"priceRange": "$$",
+			"servesCuisine": ["Juices", "Smoothies", "Fruit Blends"],
+			"address": {
+				"@type": "PostalAddress",
+				"streetAddress": "18 George Street",
+				"addressLocality": "Central Market",
+				"addressRegion": "NSW",
+				"postalCode": "2450",
+				"addressCountry": "AU"
+			},
+			"openingHoursSpecification": [{
+					"@type": "OpeningHoursSpecification",
+					"dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+					"opens": "07:00",
+					"closes": "18:00"
+				},
+				{
+					"@type": "OpeningHoursSpecification",
+					"dayOfWeek": "Saturday",
+					"opens": "08:00",
+					"closes": "16:00"
+				}
+			],
+			"aggregateRating": {
+				"@type": "AggregateRating",
+				"ratingValue": "4.6",
+				"reviewCount": "318"
+			}
+		}
+
+	</script>
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "FAQPage",
+			"mainEntity": [{
+					"@type": "Question",
+					"name": "What is in the juices?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Every drink lists its full ingredient list on the menu, with the fruit and vegetables used and the base. Sweeteners are never added. If a drink needs sweetness it comes from fruit, such as apple, pear or strawberry."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "How much does a juice cost?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Small 350ml is $6.50, regular 450ml is $8.50 and large 600ml is $10.50. A bundle of five regular drinks costs $34, which is 20 percent less than buying them one at a time."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Do you do takeaway orders?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Yes. Order through the takeaway form on this page or call the counter on 07 5520 1844. Orders are pressed when you arrive and held for 20 minutes at the pickup point on George Street."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Are there low sugar options?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Yes. The Green Reset, Citrus Kick and Winter Root are all under 25 grams of sugar per serve, and every line on the board shows the sugar content so you can choose without asking."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "What are the seasonal drinks?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Two drinks are on the board for the season: Blood Orange, pressed from Wagga oranges, and Ruby Grapefruit from Coffs Harbour. Both come off the board when the fruit runs out."
+					}
+				}
+			]
+		}
+
+	</script>
+
+</head>
+
+<body class="stretched">
+	<a class="visually-hidden-focusable" href="#cb-main">Skip to content</a>
+
+	<div id="wrapper">
+
+		<!-- Header
+		============================================= -->
+		<header id="header">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+
+						<!-- Logo
+						============================================= -->
+						<div id="logo">
+							<a href="#home">
+								<img class="logo-default" srcset="demos/juice-bar/images/logo.png, demos/juice-bar/images/logo@2x.png 2x" src="demos/juice-bar/images/logo@2x.png" alt="Canvas Grove">
+								<img class="logo-dark" srcset="demos/juice-bar/images/logo-dark.png, demos/juice-bar/images/logo-dark@2x.png 2x" src="demos/juice-bar/images/logo-dark@2x.png" alt="Canvas Grove">
+							</a>
+						</div><!-- #logo end -->
+
+						<div class="header-misc">
+							<div class="cv-header-hours">
+								<i class="bi bi-clock"></i>
+								<span>Open 7am to 6pm, weekdays</span>
+							</div>
+							<a href="#order" class="button cv-btn cv-btn-sm">Order</a>
+						</div>
+
+						<div class="primary-menu-trigger">
+							<button class="cnvs-hamburger" type="button" title="Open Mobile Menu">
+								<span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+							</button>
+						</div>
+
+						<!-- Primary Navigation
+						============================================= -->
+						<nav class="primary-menu" aria-label="Main navigation">
+							<ul class="menu-container">
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#menu">
+										<div>Menu</div>
+									</a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#ingredients">
+										<div>Ingredients</div>
+									</a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#seasonal">
+										<div>Seasonal</div>
+									</a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#process">
+										<div>Pressing</div>
+									</a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#order">
+										<div>Takeaway</div>
+									</a></li>
+							</ul>
+						</nav><!-- #primary-menu end -->
+
+					</div>
+				</div>
+			</div><!-- #header-wrap end -->
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<main id="main-content">
+		<div id="cb-main" tabindex="-1"></div>
+
+		<!-- Hero
+		============================================= -->
+		<section id="home" class="cv-hero">
+			<div class="container">
+				<div class="row align-items-center cv-hero-row">
+					<div class="lg:col-6 cv-hero-copy">
+						<p class="cv-label">Est. 2016 &nbsp;/&nbsp; Central Market</p>
+						<h1 class="cv-h1">Fresh juice, <span class="cb-squiggle">pressed</span> while you wait</h1>
+						<p class="cv-lead">Squeezed this morning on your corner. Every drink pressed to order, listed with what is in it and what it does for you.</p>
+						<div class="cv-hero-actions">
+							<a href="#menu" class="button cv-btn">See the menu</a>
+							<a href="#process" class="cv-quiet-link">How we press</a>
+						</div>
+						<ul class="cv-stat-row">
+							<li><strong>42</strong><span>recipes on the board</span></li>
+							<li><strong>6 min</strong><span>from order to pickup</span></li>
+							<li><strong>4.6</strong><span>from 318 reviews</span></li>
+						</ul>
+					</div>
+					<div class="lg:col-6 cv-hero-media">
+						<figure class="cv-hero-figure">
+							<img src="demos/juice-bar/images/juice-bar-01.webp" alt="Tall glass of cold pressed green juice with celery, cucumber, apple and mint on a pale terrazzo counter" width="1024" height="1536" fetchpriority="high">
+						</figure>
+						<figcaption class="cv-hero-caption">
+							<span class="cv-hero-caption-label">Green Reset</span>
+							<span class="cv-hero-caption-text">Celery, cucumber, apple, lemon, ginger. Pressed at 6:10am.</span>
+						</figcaption>
+					</div>
+				</div>
+			</div>
+		</section><!-- #home end -->
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap">
+
+				<!-- Citrus bar
+				============================================= -->
+				<section id="board" class="cv-band cv-band-citrus">
+					<div class="cb-deco" data-deco="confetti" aria-hidden="true"></div>
+					<div class="container">
+						<h2 class="cv-h2">What is on the board today</h2>
+						<div class="row cv-tiles">
+							<div class="md:col-6 lg:col-3">
+								<div class="cv-tile cv-tile-citrus">
+									<span class="cv-tile-label">Citrus</span>
+									<h3 class="cv-tile-name">Orange, grapefruit, lemon, ginger</h3>
+									<p class="cv-tile-note">Pressed with no ice so the pulp stays in.</p>
+									<span class="cv-tile-price">from $6.50</span>
+								</div>
+							</div>
+							<div class="md:col-6 lg:col-3">
+								<div class="cv-tile cv-tile-green">
+									<span class="cv-tile-label">Green</span>
+									<h3 class="cv-tile-name">Kale, cucumber, apple, celery</h3>
+									<p class="cv-tile-note">The everyday reset, pressed from 7am.</p>
+									<span class="cv-tile-price">from $7.00</span>
+								</div>
+							</div>
+							<div class="md:col-6 lg:col-3">
+								<div class="cv-tile cv-tile-berry">
+									<span class="cv-tile-label">Berry</span>
+									<h3 class="cv-tile-name">Strawberry, blueberry, acai</h3>
+									<p class="cv-tile-note">Blended thick, served with a spoon.</p>
+									<span class="cv-tile-price">from $7.50</span>
+								</div>
+							</div>
+							<div class="md:col-6 lg:col-3">
+								<div class="cv-tile cv-tile-blend">
+									<span class="cv-tile-label">Blends</span>
+									<h3 class="cv-tile-name">Cocoa, peanut butter, banana</h3>
+									<p class="cv-tile-note">Breakfast you can drink on the train.</p>
+									<span class="cv-tile-price">from $8.00</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #board end -->
+
+				<!-- Menu
+				============================================= -->
+				<section id="menu" class="cv-band">
+					<div class="container">
+						<div class="row">
+							<div class="lg:col-8 cv-menu-col">
+								<h2 class="cv-h2">The menu, with the numbers attached</h2>
+								<p class="cv-section-intro">Twelve drinks, every one pressed after you order it. Calories, protein and sugar are listed per serve so you can pick without asking.</p>
+
+								<div class="cv-filter-bar" data-ix="filter">
+									<div class="cv-chips" id="cv-menu-filters">
+										<button type="button" data-ix-filter="all" aria-pressed="true">All</button>
+										<button type="button" data-ix-filter="cv-fresh" aria-pressed="false">Fresh juice</button>
+										<button type="button" data-ix-filter="cv-smoothie" aria-pressed="false">Smoothies</button>
+										<button type="button" data-ix-filter="cv-blend" aria-pressed="false">Blends</button>
+										<button type="button" data-ix-filter="cv-seasonal" aria-pressed="false">Seasonal</button>
+									</div>
+									<span class="cv-filter-count"><span data-ix-count>12</span> drinks</span>
+								</div>
+
+								<div class="cv-menu-list" id="cv-menu-list">
+
+									<div class="cv-menu-row cv-fresh cv-seasonal-item" data-ix-cat="cv-fresh cv-seasonal">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Blood Orange</h3>
+											<p class="cv-menu-ingredients">Blood orange, carrot, ginger</p>
+											<p class="cv-menu-nutrition"><span>104 kcal</span><span>2g protein</span><span>19g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$6.80</div>
+									</div>
+
+									<div class="cv-menu-row cv-fresh" data-ix-cat="cv-fresh">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Green Reset</h3>
+											<p class="cv-menu-ingredients">Celery, cucumber, apple, lemon, ginger</p>
+											<p class="cv-menu-nutrition"><span>128 kcal</span><span>3g protein</span><span>24g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$7.00</div>
+									</div>
+
+									<div class="cv-menu-row cv-fresh" data-ix-cat="cv-fresh">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Citrus Kick</h3>
+											<p class="cv-menu-ingredients">Orange, grapefruit, lemon, turmeric</p>
+											<p class="cv-menu-nutrition"><span>96 kcal</span><span>2g protein</span><span>19g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$6.50</div>
+									</div>
+
+									<div class="cv-menu-row cv-fresh cv-seasonal-item" data-ix-cat="cv-fresh cv-seasonal">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Ruby Grapefruit</h3>
+											<p class="cv-menu-ingredients">Ruby grapefruit, lemon, mint</p>
+											<p class="cv-menu-nutrition"><span>92 kcal</span><span>2g protein</span><span>17g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$6.80</div>
+									</div>
+
+									<div class="cv-menu-row cv-fresh" data-ix-cat="cv-fresh">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Beetroot Charge</h3>
+											<p class="cv-menu-ingredients">Beetroot, apple, lemon, ginger</p>
+											<p class="cv-menu-nutrition"><span>118 kcal</span><span>2g protein</span><span>21g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$7.00</div>
+									</div>
+
+									<div class="cv-menu-row cv-fresh" data-ix-cat="cv-fresh">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Winter Root</h3>
+											<p class="cv-menu-ingredients">Carrot, orange, turmeric, black pepper</p>
+											<p class="cv-menu-nutrition"><span>105 kcal</span><span>2g protein</span><span>18g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$6.80</div>
+									</div>
+
+									<div class="cv-menu-row cv-fresh" data-ix-cat="cv-fresh">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Orchard Ginger</h3>
+											<p class="cv-menu-ingredients">Apple, pear, ginger, lemon</p>
+											<p class="cv-menu-nutrition"><span>132 kcal</span><span>3g protein</span><span>25g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$7.00</div>
+									</div>
+
+									<div class="cv-menu-row cv-smoothie" data-ix-cat="cv-smoothie">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Berry Cloud</h3>
+											<p class="cv-menu-ingredients">Strawberry, blueberry, banana, coconut yoghurt</p>
+											<p class="cv-menu-nutrition"><span>168 kcal</span><span>4g protein</span><span>28g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$7.50</div>
+									</div>
+
+									<div class="cv-menu-row cv-smoothie" data-ix-cat="cv-smoothie">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Tropical Mint</h3>
+											<p class="cv-menu-ingredients">Mango, pineapple, mint, lime</p>
+											<p class="cv-menu-nutrition"><span>142 kcal</span><span>3g protein</span><span>26g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$7.00</div>
+									</div>
+
+									<div class="cv-menu-row cv-smoothie" data-ix-cat="cv-smoothie">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Watermelon Chill</h3>
+											<p class="cv-menu-ingredients">Watermelon, lime, cucumber, mint</p>
+											<p class="cv-menu-nutrition"><span>110 kcal</span><span>2g protein</span><span>22g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$6.50</div>
+									</div>
+
+									<div class="cv-menu-row cv-blend" data-ix-cat="cv-blend">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Cocoa Banana</h3>
+											<p class="cv-menu-ingredients">Banana, cacao, almond milk, dates</p>
+											<p class="cv-menu-nutrition"><span>320 kcal</span><span>9g protein</span><span>38g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$8.50</div>
+									</div>
+
+									<div class="cv-menu-row cv-blend" data-ix-cat="cv-blend">
+										<div class="cv-menu-main">
+											<h3 class="cv-menu-name">Peanut Butter Crunch</h3>
+											<p class="cv-menu-ingredients">Banana, peanut butter, oats, cinnamon</p>
+											<p class="cv-menu-nutrition"><span>380 kcal</span><span>11g protein</span><span>34g sugar</span></p>
+										</div>
+										<div class="cv-menu-price">$9.00</div>
+									</div>
+
+								</div>
+							</div>
+
+							<!-- Takeaway counter
+							============================================= -->
+							<div class="lg:col-4 cv-order-col">
+								<div class="cv-panel cv-estimate" data-demo="estimate" data-demo-currency="AUD" data-demo-locale="en-AU">
+									<h3 class="cv-panel-title">Your takeaway order</h3>
+									<p class="cv-panel-note">Pick a size and how many you want. The total updates as you go.</p>
+
+									<fieldset class="cv-field-group">
+										<legend class="cv-legend">Size</legend>
+										<label class="cv-radio-row">
+											<input type="radio" name="cv-size" value="6.5" data-demo-in="size" checked>
+											<span class="cv-radio-text"><strong>Small</strong> 350ml</span>
+											<span class="cv-radio-price">$6.50</span>
+										</label>
+										<label class="cv-radio-row">
+											<input type="radio" name="cv-size" value="8.5" data-demo-in="size">
+											<span class="cv-radio-text"><strong>Regular</strong> 450ml</span>
+											<span class="cv-radio-price">$8.50</span>
+										</label>
+										<label class="cv-radio-row">
+											<input type="radio" name="cv-size" value="10.5" data-demo-in="size">
+											<span class="cv-radio-text"><strong>Large</strong> 600ml</span>
+											<span class="cv-radio-price">$10.50</span>
+										</label>
+									</fieldset>
+
+									<fieldset class="cv-field-group">
+										<legend class="cv-legend">Quantity</legend>
+										<div class="cv-qty-row">
+											<button type="button" class="cv-qty-btn" data-demo-step="-1" aria-label="One fewer drink">&minus;</button>
+											<span class="cv-qty-value" data-demo-out="qty" data-demo-calc="round(clamp(qty,1,20))" data-demo-format="int">1</span>
+											<button type="button" class="cv-qty-btn" data-demo-step="1" aria-label="One more drink">+</button>
+											<span class="cv-qty-hint">drinks</span>
+										</div>
+									</fieldset>
+
+									<fieldset class="cv-field-group">
+										<legend class="cv-legend">Bundle</legend>
+										<div class="cv-switch-row">
+											<label class="cv-switch-label" for="cv-bundle-switch">Order a bundle of five and save 20 percent</label>
+											<div class="cnvs-switch cv-switch">
+												<input id="cv-bundle-switch" class="switch-toggle switch-toggle-round" type="checkbox" data-demo-in="bundle">
+												<label for="cv-bundle-switch" class="mb-0"></label>
+											</div>
+										</div>
+									</fieldset>
+
+									<div class="cv-total-row">
+										<span class="cv-total-label">Estimated total</span>
+										<span class="cv-total-value" data-demo-out="total" data-demo-calc="round(size * qty * (bundle ? 0.8 : 1) * 100) / 100" data-demo-format="currency">$6.50</span>
+									</div>
+									<p class="cv-estimate-fine">Estimate only. The counter confirms the final price at pickup.</p>
+									<a href="#order" class="button cv-btn w-100">Add to order</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #menu end -->
+
+				<!-- Ingredients
+				============================================= -->
+				<section id="ingredients" class="cv-band cv-band-leaf">
+					<div class="container">
+						<div class="row align-items-start">
+							<div class="lg:col-6">
+								<figure class="cv-ing-figure">
+									<img src="demos/juice-bar/images/juice-bar-02.webp" alt="Cut celery, apple, kale, strawberries, blueberries, lemon and ginger laid out on a light wooden board" width="1024" height="1536" loading="lazy">
+									<img class="cv-ing-inset" src="demos/juice-bar/images/juice-bar-03.webp" alt="Halved blood oranges and grapefruit showing the pulp" width="1024" height="1024" loading="lazy">
+								</figure>
+								<p class="cv-figure-caption">Picked up from the market on George Street each Tuesday.</p>
+							</div>
+							<div class="lg:col-6 cv-ing-copy">
+								<h2 class="cv-h2">Every fruit here does something</h2>
+								<p class="cv-section-intro">We buy whole fruit from the market on Tuesday and press it from Wednesday. Nothing is reconstituted from concentrate and nothing is sweetened beyond what the fruit brings.</p>
+								<ul class="cv-ing-list">
+									<li><strong>Celery</strong><span>The base of most green drinks. Salty, low in sugar, and it carries the other vegetables rather than tasting of them.</span></li>
+									<li><strong>Cucumber</strong><span>Water, not sugar. It gives a green juice its length and stops it tasting like a salad.</span></li>
+									<li><strong>Ginger</strong><span>Heat at the front of the drink and a clean finish. We use a thumb-sized piece, no more.</span></li>
+									<li><strong>Lemon</strong><span>Brightens a heavy root drink and keeps the colour of pressed carrot alive.</span></li>
+									<li><strong>Kale</strong><span>The greenest thing on the board. Mild enough that you taste the apple first, then the kale.</span></li>
+									<li><strong>Apple</strong><span>Our sweetener. Firm, tart and pressed with the skin on for the fibre.</span></li>
+									<li><strong>Strawberry</strong><span>Sweetness that reads as fruit rather than syrup, and the colour that stains the cup.</span></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section><!-- #ingredients end -->
+
+				<!-- Process
+				============================================= -->
+				<section id="process" class="cv-band cv-band-compact">
+					<div class="container">
+						<h2 class="cv-h2 cv-process-title">Six minutes, start to finish</h2>
+						<div class="cx-steps" data-cx="sticky-steps">
+
+							<div class="cx-step cv-step">
+								<div class="cx-step-text cv-step-body">
+									<p class="cx-step-n cv-step-mark">01 &nbsp;/&nbsp; 0 min</p>
+									<h3 class="cv-step-title">Order and choose</h3>
+									<p class="cv-step-text">Pick from the board or the app. Choose a size, and say if you want anything left out. We write the drink on the ticket in front of you.</p>
+								</div>
+								<figure class="cx-step-media cv-step-panel-figure">
+									<img src="demos/juice-bar/images/juice-bar-04.webp" alt="Washed kale leaves, cucumber halves and green apple slices laid out ready to press" width="1024" height="1536" loading="lazy">
+								</figure>
+							</div>
+
+							<div class="cx-step cv-step">
+								<div class="cx-step-text cv-step-body">
+									<p class="cx-step-n cv-step-mark">02 &nbsp;/&nbsp; 2 min</p>
+									<h3 class="cv-step-title">We press it</h3>
+									<p class="cv-step-text">Slow press, no heat, pulp and all. The green juice takes longer than the citrus, so those go first and you can watch it through the window.</p>
+								</div>
+								<figure class="cx-step-media cv-step-panel-figure">
+									<img src="demos/juice-bar/images/juice-bar-05.webp" alt="A barista loading halved oranges into a manual citrus press" width="1536" height="1024" loading="lazy">
+								</figure>
+							</div>
+
+							<div class="cx-step cv-step">
+								<div class="cx-step-text cv-step-body">
+									<p class="cx-step-n cv-step-mark">03 &nbsp;/&nbsp; 4 min</p>
+									<h3 class="cv-step-title">We seal and label</h3>
+									<p class="cv-step-text">Sealed, dated and labelled with the ingredients and the time it was pressed. It goes into the fridge, not on a shelf.</p>
+								</div>
+								<figure class="cx-step-media cv-step-panel-figure">
+									<img src="demos/juice-bar/images/juice-bar-06.webp" alt="A sealed cold press juice cup in a takeaway paper bag on a terrazzo counter" width="1024" height="1536" loading="lazy">
+								</figure>
+							</div>
+
+							<div class="cx-step cv-step">
+								<div class="cx-step-text cv-step-body">
+									<p class="cx-step-n cv-step-mark">04 &nbsp;/&nbsp; 6 min</p>
+									<h3 class="cv-step-title">You collect it</h3>
+									<p class="cv-step-text">Collect from the window on the corner. Tell us your name and we will hand it over cold.</p>
+								</div>
+								<figure class="cx-step-media cv-step-panel-figure">
+									<img src="demos/juice-bar/images/juice-bar-07.webp" alt="Two tall glasses of cold pressed juice, blood orange and ruby grapefruit, standing side by side" width="1536" height="1024" loading="lazy">
+								</figure>
+							</div>
+
+						</div>
+					</div>
+				</section><!-- #process end -->
+
+				<!-- Seasonal
+				============================================= -->
+				<section id="seasonal" class="cv-seasonal dark">
+					<div class="container cv-seasonal-grid">
+						<div class="cv-seasonal-photo">
+							<img src="demos/juice-bar/images/juice-bar-08.webp" alt="Blood orange juice and ruby grapefruit juice side by side on a dark stone counter" width="1536" height="1024" loading="lazy">
+						</div>
+						<div class="cv-seasonal-copy">
+							<h2 class="cv-h2 cv-h2-light">Only while the fruit lasts</h2>
+							<p class="cv-lead cv-lead-light">Two drinks on the board until the end of the month. Blood orange from the Wagga stall, ruby grapefruit from Coffs Harbour.</p>
+							<p class="cv-seasonal-note">When the fruit goes, the drink goes with it.</p>
+						</div>
+						<div class="cv-seasonal-photo">
+							<img src="demos/juice-bar/images/juice-bar-09.webp" alt="A barista pressing fresh orange juice at the counter" width="1536" height="1024" loading="lazy">
+						</div>
+					</div>
+				</section><!-- #seasonal end -->
+
+				<!-- Proof
+				============================================= -->
+				<section id="reviews" class="cv-band">
+					<div class="container">
+						<h2 class="cv-h2">What the regulars say</h2>
+						<div class="cv-bento">
+
+							<div class="cv-bento-cell cv-bento-quote">
+								<blockquote class="cv-pullquote">
+									<p>I can actually taste the ginger in the Green Reset. That is not what I get anywhere else near work.</p>
+									<footer>Mara T., account manager, regular since 2019</footer>
+								</blockquote>
+							</div>
+
+							<div class="cv-bento-cell cv-bento-rating">
+								<span class="cv-rating-figure">4.6</span>
+								<span class="cv-rating-note">average across 318 reviews</span>
+							</div>
+
+							<div class="cv-bento-cell cv-bento-review">
+								<p>The Green Reset is the only thing that gets me through a 4pm slump without a second coffee.</p>
+								<span>Dan P., designer, George Street</span>
+							</div>
+
+							<div class="cv-bento-cell cv-bento-founder">
+								<figure class="cv-founder-figure">
+									<img src="demos/juice-bar/images/juice-bar-10.webp" alt="A row of sealed cold press juice cups with green lids and hand written labels on the counter" width="1536" height="1024" loading="lazy">
+								</figure>
+								<p>We started with one press and a Saturday market stall.</p>
+								<span>Finn Aldridge, founder</span>
+							</div>
+
+							<div class="cv-bento-cell cv-bento-review">
+								<p>I asked for no apple in the beetroot one and they pressed a fresh one without it. No fuss.</p>
+								<span>Priya S., teacher, Meridian Lane</span>
+							</div>
+
+							<div class="cv-bento-cell cv-bento-count">
+								<span class="cv-count-figure">318</span>
+								<span class="cv-count-note">reviews since we opened on George Street in 2016</span>
+							</div>
+
+						</div>
+					</div>
+				</section><!-- #reviews end -->
+
+				<!-- Takeaway order
+				============================================= -->
+				<section id="order" class="cv-band cv-band-citrus">
+					<div class="container">
+						<div class="row align-items-start">
+							<div class="lg:col-7">
+								<h2 class="cv-h2">Order for pickup</h2>
+								<p class="cv-section-intro cv-section-intro-dark">Tell us what you want and when. We press it when you arrive, so the drink is never sitting waiting.</p>
+								<div class="cv-form-card">
+									<div class="form-widget" data-alert-type="inline">
+										<div class="form-result"></div>
+										<form id="template-contactform" name="template-contactform" action="include/form.php" method="post" class="mb-0">
+											<div class="form-process">
+												<div class="css3-spinner">
+													<div class="css3-spinner-scaler"></div>
+												</div>
+											</div>
+											<input type="hidden" name="template" value="text">
+											<input type="hidden" name="subject" value="New takeaway order">
+											<input type="hidden" name="replyto" value="template-contactform-email,template-contactform-name">
+											<div class="row">
+												<div class="md:col-6 cnvs-form-group">
+													<label for="template-contactform-name">Name <small>*</small></label>
+													<input type="text" id="template-contactform-name" name="template-contactform-name" class="form-control required">
+												</div>
+												<div class="md:col-6 cnvs-form-group">
+													<label for="template-contactform-phone">Phone <small>*</small></label>
+													<input type="tel" id="template-contactform-phone" name="template-contactform-phone" class="form-control required">
+												</div>
+												<div class="col-12 cnvs-form-group">
+													<label for="template-contactform-email">Email <small>*</small></label>
+													<input type="email" id="template-contactform-email" name="template-contactform-email" class="form-control required email">
+												</div>
+												<div class="md:col-6 cnvs-form-group">
+													<label for="template-contactform-time">Pickup time <small>*</small></label>
+													<select id="template-contactform-time" name="template-contactform-time" class="form-control required">
+														<option value="">Choose a time</option>
+														<option value="asap">As soon as possible</option>
+														<option value="0800">8:00am</option>
+														<option value="0900">9:00am</option>
+														<option value="1000">10:00am</option>
+														<option value="1200">12:00pm</option>
+														<option value="1500">3:00pm</option>
+														<option value="1700">5:00pm</option>
+													</select>
+												</div>
+												<div class="md:col-6 cnvs-form-group">
+													<label for="template-contactform-drinks">Drinks and sizes <small>*</small></label>
+													<input type="text" id="template-contactform-drinks" name="template-contactform-drinks" class="form-control required" placeholder="2 Green Reset regular, 1 Citrus Kick small">
+												</div>
+												<div class="col-12 cnvs-form-group mb-0">
+													<button class="button cv-btn" type="submit" id="template-contactform-submit" name="template-contactform-submit" value="submit">Place takeaway order</button>
+													<p class="cv-form-note">We hold orders for 20 minutes. Pay at the counter.</p>
+												</div>
+											</div>
+											<div class="cnvs-form-group d-none">
+												<input type="text" id="template-contactform-botcheck" name="template-contactform-botcheck" value="" class="form-control" tabindex="-1" autocomplete="off">
+											</div>
+											<input type="hidden" name="prefix" value="template-contactform-">
+										</form>
+									</div>
+								</div>
+							</div>
+							<div class="lg:col-5 cv-order-side">
+								<figure class="cv-order-figure">
+									<img src="demos/juice-bar/images/juice-bar-11.webp" alt="Hands sealing a cold pressed juice cup and applying a printed label at the counter" width="1536" height="1024" loading="lazy">
+								</figure>
+								<ul class="cv-detail-list">
+									<li><i class="bi bi-geo-alt"></i><span><strong>Pickup point</strong> Corner of George Street and Meridian Lane</span></li>
+									<li><i class="bi bi-clock"></i><span><strong>Open</strong> Weekdays 7am to 6pm, Saturdays 8am to 4pm</span></li>
+									<li><i class="bi bi-telephone"></i><span><strong>Call the counter</strong> <a href="tel:+61755201844">07 5520 1844</a></span></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section><!-- #order end -->
+
+				<!-- FAQ
+				============================================= -->
+				<section id="faq" class="cv-band">
+					<div class="container">
+						<div class="row">
+							<div class="lg:col-8">
+								<h2 class="cv-h2">Questions we get asked</h2>
+								<div class="cv-faq">
+
+									<div class="toggle faq open">
+										<div class="toggle-header">
+											<div class="toggle-icon">
+												<i class="toggle-closed bi-plus-circle"></i>
+												<i class="toggle-open bi-dash-circle"></i>
+											</div>
+											<div class="toggle-title ps-1">What is in the juices?</div>
+											<div class="toggle-icon">
+												<i class="toggle-closed fa-solid fa-chevron-down"></i>
+												<i class="toggle-open fa-solid fa-chevron-up"></i>
+											</div>
+										</div>
+										<div class="toggle-content ps-7">Every drink lists its full ingredient list on the board, with the fruit and vegetables used and the base. Sweeteners are never added. If a drink needs sweetness it comes from fruit, such as apple, pear or strawberry.</div>
+									</div>
+
+									<div class="toggle faq">
+										<div class="toggle-header">
+											<div class="toggle-icon">
+												<i class="toggle-closed bi-plus-circle"></i>
+												<i class="toggle-open bi-dash-circle"></i>
+											</div>
+											<div class="toggle-title ps-1">How much does a juice cost?</div>
+											<div class="toggle-icon">
+												<i class="toggle-closed fa-solid fa-chevron-down"></i>
+												<i class="toggle-open fa-solid fa-chevron-up"></i>
+											</div>
+										</div>
+										<div class="toggle-content ps-7">Small 350ml is $6.50, regular 450ml is $8.50 and large 600ml is $10.50. A bundle of five regular drinks costs $34, which is 20 percent less than buying them one at a time.</div>
+									</div>
+
+									<div class="toggle faq">
+										<div class="toggle-header">
+											<div class="toggle-icon">
+												<i class="toggle-closed bi-plus-circle"></i>
+												<i class="toggle-open bi-dash-circle"></i>
+											</div>
+											<div class="toggle-title ps-1">Do you do takeaway orders?</div>
+											<div class="toggle-icon">
+												<i class="toggle-closed fa-solid fa-chevron-down"></i>
+												<i class="toggle-open fa-solid fa-chevron-up"></i>
+											</div>
+										</div>
+										<div class="toggle-content ps-7">Yes. Order through the form on this page or call the counter on 07 5520 1844. Orders are pressed when you arrive and held for 20 minutes at the pickup point on George Street.</div>
+									</div>
+
+									<div class="toggle faq">
+										<div class="toggle-header">
+											<div class="toggle-icon">
+												<i class="toggle-closed bi-plus-circle"></i>
+												<i class="toggle-open bi-dash-circle"></i>
+											</div>
+											<div class="toggle-title ps-1">Are there low sugar options?</div>
+											<div class="toggle-icon">
+												<i class="toggle-closed fa-solid fa-chevron-down"></i>
+												<i class="toggle-open fa-solid fa-chevron-up"></i>
+											</div>
+										</div>
+										<div class="toggle-content ps-7">Yes. The Green Reset, Citrus Kick and Winter Root are all under 25 grams of sugar per serve, and every line on the board shows the sugar content so you can choose without asking.</div>
+									</div>
+
+									<div class="toggle faq">
+										<div class="toggle-header">
+											<div class="toggle-icon">
+												<i class="toggle-closed bi-plus-circle"></i>
+												<i class="toggle-open bi-dash-circle"></i>
+											</div>
+											<div class="toggle-title ps-1">What are the seasonal drinks?</div>
+											<div class="toggle-icon">
+												<i class="toggle-closed fa-solid fa-chevron-down"></i>
+												<i class="toggle-open fa-solid fa-chevron-up"></i>
+											</div>
+										</div>
+										<div class="toggle-content ps-7">Two drinks are on the board for the season: Blood Orange, pressed from Wagga oranges, and Ruby Grapefruit from Coffs Harbour. Both come off the board when the fruit runs out.</div>
+									</div>
+
+									<div class="toggle faq">
+										<div class="toggle-header">
+											<div class="toggle-icon">
+												<i class="toggle-closed bi-plus-circle"></i>
+												<i class="toggle-open bi-dash-circle"></i>
+											</div>
+											<div class="toggle-title ps-1">Can I change a drink if I do not like it?</div>
+											<div class="toggle-icon">
+												<i class="toggle-closed fa-solid fa-chevron-down"></i>
+												<i class="toggle-open fa-solid fa-chevron-up"></i>
+											</div>
+										</div>
+										<div class="toggle-content ps-7">Yes. If a drink is not right, tell us before you leave and we will press another one at no charge. If you have a nut allergy, say so at the counter, as the peanut butter blend is pressed on the same bench.</div>
+									</div>
+
+								</div>
+							</div>
+							<div class="lg:col-4 cv-faq-side">
+								<div class="cv-faq-card">
+									<h3 class="cv-faq-card-title">Find the counter</h3>
+									<ul class="cv-detail-list cv-detail-list-plain">
+										<li><i class="bi bi-geo-alt"></i><span>18 George Street, Central Market</span></li>
+										<li><i class="bi bi-clock"></i><span>Weekdays 7am to 6pm, Saturdays 8am to 4pm</span></li>
+										<li><i class="bi bi-envelope"></i><span><a href="mailto:hello@canvasgrove.com.au">hello@canvasgrove.com.au</a></span></li>
+									</ul>
+									<p class="cv-faq-card-note">We buy at the Tuesday market and press from Wednesday. If you want to see the fruit before it goes through the press, come on a Tuesday morning.</p>
+									<a href="#menu" class="button cv-btn-ghost">Open the menu</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #faq end -->
+
+			</div><!-- .content-wrap end -->
+		</section><!-- #content end -->
+
+		</main><!-- #main-content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="dark">
+			<div class="container">
+				<div class="footer-widgets-wrap">
+					<div class="row cv-footer-row">
+
+						<div class="lg:col-7">
+							<div class="widget cv-footer-lead">
+								<p class="cv-footer-kicker">Next drink is six minutes away</p>
+								<p class="cv-footer-closing">Pressed when you arrive,<br>not before.</p>
+								<a href="#order" class="button cv-btn cv-btn-footer">Order for pickup</a>
+								<p class="cv-footer-lead-note">Collect from the window on the corner of George Street and Meridian Lane. We hold orders for 20 minutes and you pay at the counter.</p>
+							</div>
+						</div>
+
+						<div class="lg:col-5">
+							<div class="widget cv-status-panel">
+								<span class="cv-status-label">On the board right now</span>
+								<ul class="cv-status-list">
+									<li><span>Citrus</span><span>Orange, grapefruit, lemon</span></li>
+									<li><span>Green</span><span>Kale, cucumber, apple, celery</span></li>
+									<li><span>Berry</span><span>Strawberry, blueberry, acai</span></li>
+									<li><span>Blends</span><span>Cocoa, peanut butter, banana</span></li>
+								</ul>
+								<span class="cv-status-window">Pickup window open until 6pm</span>
+							</div>
+						</div>
+
+					</div>
+
+					<div class="row cv-footer-row cv-footer-row-lower">
+						<div class="lg:col-3 md:col-4">
+							<div class="widget widget_links cv-footer-links">
+								<h4 class="cv-footer-heading">The bar</h4>
+								<ul>
+									<li><a href="#menu">Menu</a></li>
+									<li><a href="#ingredients">Ingredients</a></li>
+									<li><a href="#seasonal">Seasonal board</a></li>
+									<li><a href="#process">How we press</a></li>
+									<li><a href="#order">Takeaway order</a></li>
+									<li><a href="#faq">Questions</a></li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="lg:col-4 md:col-8">
+							<div class="widget cv-footer-contact">
+								<h4 class="cv-footer-heading">The counter</h4>
+								<ul class="cv-footer-contact-list">
+									<li><i class="bi bi-geo-alt"></i><span>18 George Street<br>Central Market NSW 2450</span></li>
+									<li><i class="bi bi-telephone"></i><span><a href="tel:+61755201844">07 5520 1844</a></span></li>
+									<li><i class="bi bi-envelope"></i><span><a href="mailto:hello@canvasgrove.com.au">hello@canvasgrove.com.au</a></span></li>
+									<li><i class="bi bi-clock"></i><span>Weekdays 7am to 6pm<br>Saturdays 8am to 4pm</span></li>
+								</ul>
+								<div class="cv-footer-social">
+									<a href="#" aria-label="Canvas Grove on Instagram"><i class="bi bi-instagram"></i></a>
+									<a href="#" aria-label="Canvas Grove on Facebook"><i class="bi bi-facebook"></i></a>
+									<a href="#" aria-label="Canvas Grove on TikTok"><i class="bi bi-tiktok"></i></a>
+								</div>
+							</div>
+						</div>
+
+						<div class="lg:col-5 md:col-12">
+							<div class="widget cv-footer-phone">
+								<h4 class="cv-footer-heading">Call the counter</h4>
+								<a class="cv-footer-phone-number" href="tel:+61755201844">07 5520 1844</a>
+								<p class="cv-footer-phone-note">Someone presses your drink while we talk. Orders of 12 or more get a menu of their own.</p>
+								<ul class="cv-footer-ledger-list">
+									<li><span>42</span><span>juice recipes on the board</span></li>
+									<li><span>6 min</span><span>from order to pickup</span></li>
+									<li><span>4.6</span><span>from 318 reviews</span></li>
+									<li><span>Tue</span><span>market day, fruit bought fresh</span></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div><!-- .footer-widgets-wrap end -->
+			</div>
+
+			<div id="copyrights">
+				<div class="container">
+					<div class="row align-items-center justify-content-between cv-copyright-row">
+						<div class="md:col-8">
+							<span class="cv-copyright-text">Copyrights &copy; 2026 Canvas Grove. All rights reserved. Built with <a href="https://1.envato.market/c/1309643/480739/4415?u=https%3A%2F%2Fthemeforest.net%2Fcart%2Fconfigure_before_adding%2F9228123" target="_blank" rel="noopener">Canvas Template</a></span>
+						</div>
+					</div>
+				</div>
+			</div><!-- #copyrights end -->
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- Go To Top
+	============================================= -->
+	<div id="gotoTop" class="uil uil-angle-up"></div>
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script src="demos/juice-bar/js/foundation-demo-v3.js" defer></script>
+	<script src="demos/juice-bar/js/foundation-interact-v1.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="description" content="Stillwarm is a food delivery service that cooks your dish the minute you order and brings it to your door in about 35 minutes. Eight dishes this week, from $11.">
+
+	<!-- Document Title
+	============================================= -->
+	<title>Stillwarm | Chef-Made Food Delivery Service in About 35 Minutes</title>
+
+	<meta property="og:title" content="Stillwarm | Chef-Made Food Delivery Service in About 35 Minutes">
+	<meta property="og:description" content="Cooked this hour. At your door still warm. Eight dishes this week, from $11, and a weekly plan that saves 15%.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://example.com/">
+	<meta property="og:image" content="demos/food-delivery/images/food-delivery-01.webp">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#C7432B">
+	<link rel="canonical" href="https://example.com/">
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23C7432B'/%3E%3C/svg%3E">
+
+	<!-- Font Imports -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Onest:wght@400;500;600&display=swap">
+
+	<!-- Core Style -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<!-- Niche Demo Style -->
+	<link rel="stylesheet" href="demos/food-delivery/food-delivery.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="css/custom.css">
+
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Restaurant",
+			"name": "Stillwarm",
+			"description": "Chef-made food delivery cooked to order and delivered in about 35 minutes.",
+			"url": "https://example.com/",
+			"servesCuisine": ["Healthy", "Vegan", "Comfort food"],
+			"priceRange": "$11 to $15.50"
+		}
+	</script>
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "FAQPage",
+			"mainEntity": [{
+					"@type": "Question",
+					"name": "How long does delivery take?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "About 25 to 45 minutes depending on your ring; the app shows the minute."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Is the food cooked fresh or reheated?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Fresh. Nothing is cooked before you order, then it's sealed hot."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Can I eat vegan or gluten-free?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Yes. Every dish lists its calories and dietary tags, and allergens are on each dish in the app."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "How does the 15% plan saving work?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Choose 5 or 10 meals a week and each one is 15% off the menu price."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Can I skip or pause a week?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Yes, any week, from the app before your delivery day."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Do you deliver to my address?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "If you're within 9 km of our kitchen. Enter your address in the app to see your ring."
+					}
+				}
+			]
+		}
+	</script>
+</head>
+
+<body class="stretched">
+
+	<a class="visually-hidden-focusable" href="#cb-main">Skip to content</a>
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="sw-header" data-sticky-shrink="false">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+
+						<!-- Logo
+						============================================= -->
+						<div id="logo">
+							<a href="#top"><img class="logo-default" srcset="demos/food-delivery/images/logo.png, demos/food-delivery/images/logo@2x.png 2x" src="demos/food-delivery/images/logo@2x.png" alt="Stillwarm"><img class="logo-dark" srcset="demos/food-delivery/images/logo-dark.png, demos/food-delivery/images/logo-dark@2x.png 2x" src="demos/food-delivery/images/logo-dark@2x.png" alt="Stillwarm"></a>
+						</div><!-- #logo end -->
+
+						<div class="header-misc">
+							<a href="#menu" class="sw-btn sw-btn-sm" id="cta-header">Order now</a>
+						</div>
+						<div class="primary-menu-trigger">
+							<button class="cnvs-hamburger" type="button" title="Open Mobile Menu" aria-label="Open mobile menu">
+								<span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+							</button>
+						</div>
+
+						<!-- Primary Navigation
+						============================================= -->
+						<nav class="primary-menu" aria-label="Main navigation">
+							<ul class="menu-container">
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#menu"><div>Menu</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#plans"><div>Plans</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#how"><div>How it works</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#zones"><div>Zones</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#app"><div>App</div></a></li>
+							</ul>
+						</nav><!-- .primary-menu end -->
+
+					</div>
+				</div>
+			</div>
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<main id="main-content">
+
+		<!-- Hero
+		============================================= -->
+		<section id="top" class="sw-hero">
+			<div class="container">
+				<div class="row sw-hero-row">
+					<div class="lg:col-8">
+						<h1 class="sw-display">Cooked this hour.<br>At your door still warm.</h1>
+					</div>
+					<div class="lg:col-4 sw-hero-copy">
+						<p class="sw-lead">Our chefs start your dish the minute you order, and a rider brings it to your door in about 35 minutes. Eight dishes this week, from $11.</p>
+						<div class="sw-actions">
+							<a href="#menu" class="sw-btn" id="cta-hero">Pick tonight's meal</a>
+							<a href="#how" class="sw-link sw-link-arrow">See how it works <i class="bi-arrow-right" aria-hidden="true"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="sw-hero-photo">
+				<img src="demos/food-delivery/images/food-delivery-01.webp" alt="Six Stillwarm dishes just opened on a stone table" width="1536" height="1024" fetchpriority="high">
+				<div class="sw-dial sw-dial-hero" aria-label="35 minutes door to door"><span class="sw-dial-num">35<small>min</small></span><span class="sw-dial-cap">door to door</span></div>
+			</div>
+		</section><!-- #top end -->
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap" id="cb-main">
+
+				<!-- Categories
+				============================================= -->
+				<section id="categories" class="sw-band">
+					<div class="container">
+						<div class="row sw-head">
+							<div class="lg:col-7">
+								<h2 class="sw-h2">Four ways to be hungry.</h2>
+							</div>
+							<div class="lg:col-4 lg:offset-1">
+								<p class="sw-body-muted">Pick a mood, then a dish. Every category is cooked to order from the same kitchen.</p>
+							</div>
+						</div>
+						<div class="sw-mosaic">
+							<a href="#menu" class="sw-cat sw-cat-healthy">
+								<img src="demos/food-delivery/images/food-delivery-02.webp" alt="Avocado toast with poached eggs on a light oak board" width="1024" height="1024" loading="lazy">
+								<div class="sw-plate sw-tint-herb">
+									<h3>Healthy</h3>
+									<p>Under 550 kcal, built on grains, greens and good fats.</p><span>2 dishes this week</span>
+								</div>
+							</a>
+							<a href="#menu" class="sw-cat sw-cat-quick">
+								<img src="demos/food-delivery/images/food-delivery-03.webp" alt="Hands holding a halved shawarma wrap over kraft paper" width="1536" height="1024" loading="lazy">
+								<div class="sw-plate sw-tint-corn">
+									<h3>Quick Meals</h3>
+									<p>Our fastest dishes, on the bike in under ten minutes.</p><span>3 dishes</span>
+								</div>
+							</a>
+							<a href="#menu" class="sw-cat sw-cat-comfort">
+								<img src="demos/food-delivery/images/food-delivery-04.webp" alt="A lid lifting off a bowl of ragù with steam rising" width="1024" height="1024" loading="lazy">
+								<div class="sw-plate sw-tint-blush">
+									<h3>Comfort Food</h3>
+									<p>Slow sauces, and bread for mopping.</p><span>2 dishes</span>
+								</div>
+							</a>
+							<a href="#menu" class="sw-cat sw-cat-vegan">
+								<img src="demos/food-delivery/images/food-delivery-05.webp" alt="Sweet potato and chickpea bowl with tahini" width="1024" height="1024" loading="lazy">
+								<div class="sw-plate sw-tint-sprout">
+									<h3>Vegan</h3>
+									<p>Plant dishes cooked to be craved.</p><span>3 dishes</span>
+								</div>
+							</a>
+						</div>
+					</div>
+				</section><!-- #categories end -->
+
+				<!-- Menu
+				============================================= -->
+				<section id="menu" class="sw-band sw-ground-2">
+					<div class="container">
+						<div class="row sw-head sw-head-menu">
+							<div class="lg:col-5">
+								<h2 class="sw-h2">This week's eight.</h2>
+								<p class="sw-body-muted">Cooked to order, never batch-made. Calories and tags on every dish.</p>
+							</div>
+							<div class="lg:col-7 sw-filter-wrap">
+								<div class="sw-chips" role="group" aria-label="Filter dishes by category">
+									<button type="button" class="sw-chip is-active" data-filter="all" aria-pressed="true">All 8</button>
+									<button type="button" class="sw-chip" data-filter="healthy" aria-pressed="false">Healthy 2</button>
+									<button type="button" class="sw-chip" data-filter="quick" aria-pressed="false">Quick Meals 3</button>
+									<button type="button" class="sw-chip" data-filter="comfort" aria-pressed="false">Comfort Food 2</button>
+									<button type="button" class="sw-chip" data-filter="vegan" aria-pressed="false">Vegan 3</button>
+								</div>
+								<p class="sw-count" aria-live="polite" id="sw-count">Showing 8 of 8</p>
+							</div>
+						</div>
+						<div class="sw-sheet" id="sw-sheet">
+							<article class="sw-dish" data-cats="healthy">
+								<figure><img src="demos/food-delivery/images/food-delivery-06.webp" alt="Grilled salmon with lemon quinoa and greens" width="1024" height="1024" loading="lazy"><span class="sw-num">01</span></figure>
+								<h3>Grilled salmon, lemon quinoa and greens</h3>
+								<div class="sw-row"><span>540 kcal</span><strong>$15.50</strong></div>
+								<div class="sw-tags"><span class="sw-tag t-gf">Gluten-free</span><span class="sw-tag t-hp">High-protein</span></div>
+								<a href="#" class="sw-link sw-small">Add to order</a>
+							</article>
+							<article class="sw-dish" data-cats="quick vegan">
+								<figure><img src="demos/food-delivery/images/food-delivery-07.webp" alt="Tofu pad thai with lime in a takeaway box" width="1024" height="1024" loading="lazy"><span class="sw-num">02</span></figure>
+								<h3>Tofu pad thai, tamarind and lime</h3>
+								<div class="sw-row"><span>610 kcal</span><strong>$13.00</strong></div>
+								<div class="sw-tags"><span class="sw-tag t-vg">Vegan</span><span class="sw-tag t-df">Dairy-free</span></div>
+								<a href="#" class="sw-link sw-small">Add to order</a>
+							</article>
+							<article class="sw-dish" data-cats="comfort">
+								<figure><img src="demos/food-delivery/images/food-delivery-08.webp" alt="Shakshuka in a skillet with sourdough" width="1024" height="1024" loading="lazy"><span class="sw-num">03</span></figure>
+								<h3>Shakshuka with sourdough</h3>
+								<div class="sw-row"><span>520 kcal</span><strong>$12.50</strong></div>
+								<div class="sw-tags"><span class="sw-tag t-ve">Vegetarian</span></div>
+								<a href="#" class="sw-link sw-small">Add to order</a>
+							</article>
+							<article class="sw-dish" data-cats="quick">
+								<figure><img src="demos/food-delivery/images/food-delivery-02.webp" alt="Avocado toast with poached eggs" width="1024" height="1024" loading="lazy"><span class="sw-num">04</span></figure>
+								<h3>Avocado toast, poached eggs</h3>
+								<div class="sw-row"><span>460 kcal</span><strong>$11.00</strong></div>
+								<div class="sw-tags"><span class="sw-tag t-ve">Vegetarian</span></div>
+								<a href="#" class="sw-link sw-small">Add to order</a>
+							</article>
+							<article class="sw-dish" data-cats="healthy vegan">
+								<figure><img src="demos/food-delivery/images/food-delivery-05.webp" alt="Sweet potato and chickpea bowl with tahini" width="1024" height="1024" loading="lazy"><span class="sw-num">05</span></figure>
+								<h3>Sweet potato and chickpea bowl, tahini</h3>
+								<div class="sw-row"><span>480 kcal</span><strong>$12.00</strong></div>
+								<div class="sw-tags"><span class="sw-tag t-vg">Vegan</span><span class="sw-tag t-gf">Gluten-free</span></div>
+								<a href="#" class="sw-link sw-small">Add to order</a>
+							</article>
+							<article class="sw-dish" data-cats="vegan">
+								<figure><img src="demos/food-delivery/images/food-delivery-09.webp" alt="Miso-glazed aubergine with sticky rice" width="1024" height="1024" loading="lazy"><span class="sw-num">06</span></figure>
+								<h3>Miso-glazed aubergine, sticky rice</h3>
+								<div class="sw-row"><span>560 kcal</span><strong>$13.50</strong></div>
+								<div class="sw-tags"><span class="sw-tag t-vg">Vegan</span><span class="sw-tag t-df">Dairy-free</span></div>
+								<a href="#" class="sw-link sw-small">Add to order</a>
+							</article>
+							<article class="sw-dish" data-cats="comfort">
+								<figure><img src="demos/food-delivery/images/food-delivery-10.webp" alt="Beef ragù pappardelle" width="1024" height="1024" loading="lazy"><span class="sw-num">07</span></figure>
+								<h3>Beef ragù pappardelle</h3>
+								<div class="sw-row"><span>720 kcal</span><strong>$15.00</strong></div>
+								<div class="sw-tags"></div>
+								<a href="#" class="sw-link sw-small">Add to order</a>
+							</article>
+							<article class="sw-dish" data-cats="quick">
+								<figure><img src="demos/food-delivery/images/food-delivery-11.webp" alt="Chicken shawarma wrap with garlic yoghurt" width="1024" height="1024" loading="lazy"><span class="sw-num">08</span></figure>
+								<h3>Chicken shawarma wrap, garlic yoghurt</h3>
+								<div class="sw-row"><span>590 kcal</span><strong>$11.50</strong></div>
+								<div class="sw-tags"><span class="sw-tag t-hp">High-protein</span></div>
+								<a href="#" class="sw-link sw-small">Add to order</a>
+							</article>
+						</div>
+					</div>
+				</section><!-- #menu end -->
+
+				<!-- How It Works
+				============================================= -->
+				<section id="how" class="sw-band">
+					<div class="container">
+						<div class="row sw-head">
+							<div class="lg:col-6">
+								<h2 class="sw-h2">Ordered, cooked, at your door.</h2>
+							</div>
+							<div class="lg:col-5 lg:offset-1">
+								<p class="sw-body-muted">Three steps, about 35 minutes, and you never wait on a reheated tray.</p>
+							</div>
+						</div>
+						<div class="row sw-steps g-5 lg:g-7">
+							<div class="md:col-4 sw-step sw-step-1">
+								<figure><img src="demos/food-delivery/images/food-delivery-12.webp" alt="A hand holding a phone with the Stillwarm menu" width="1024" height="1536" loading="lazy"><span class="sw-numeral">1</span></figure>
+								<h3>Order online</h3>
+								<p>Choose a dish here or in the app and pay in two taps.</p>
+								<div class="sw-min">About 3 min</div>
+							</div>
+							<div class="md:col-4 sw-step sw-step-2">
+								<figure><img src="demos/food-delivery/images/food-delivery-13.webp" alt="A chef ladling into a container at the pass" width="1024" height="1536" loading="lazy"><span class="sw-numeral">2</span></figure>
+								<h3>Chefs prepare fresh</h3>
+								<p>Nothing is cooked before you order. Your pan goes on within minutes.</p>
+								<div class="sw-min">About 15 min</div>
+							</div>
+							<div class="md:col-4 sw-step sw-step-3">
+								<figure><img src="demos/food-delivery/images/food-delivery-14.webp" alt="A courier cycling with an insulated food bag" width="1024" height="1536" loading="lazy"><span class="sw-numeral">3</span></figure>
+								<h3>Deliver to door</h3>
+								<p>Packed hot, sealed, and cycled to you in an insulated bag.</p>
+								<div class="sw-min">About 17 min</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #how end -->
+
+				<!-- Tracker
+				============================================= -->
+				<section id="tracker" class="sw-band sw-basil dark">
+					<div class="container">
+						<div class="row align-items-start g-7">
+							<div class="lg:col-5 sw-tracker-copy">
+								<h2 class="sw-h2">Watch it come to you, minute by minute.</h2>
+								<p class="sw-body-dark">The same screen you'll see after you order, from the pan to your door.</p>
+								<a href="#menu" class="sw-btn" id="cta-tracker">Pick tonight's meal</a>
+								<ol class="sw-notes">
+									<li>Live from the pass: you see the moment your pan goes on.</li>
+									<li>Your rider's first name and the route they're taking.</li>
+									<li>The ring empties as dinner gets closer.</li>
+								</ol>
+							</div>
+							<div class="lg:col-5 lg:offset-1 sw-phone-col">
+								<div class="sw-phone" data-demo="scene" data-scene-label="An order moves from received to in the pan, on the bike and at your door while the route draws and the ETA counts down" data-scene-hold="2400">
+									<div class="sw-screen">
+										<div class="sw-order"><strong>Order 2417, Priya</strong><span>Miso aubergine x 1, Tofu pad thai x 1</span></div>
+										<div class="sw-mini-map" data-scene="400 in">
+											<svg viewBox="0 0 280 120" aria-hidden="true">
+												<path d="M30 90 C80 90 90 30 140 40 S220 80 250 30" fill="none" stroke="#C7432B" stroke-width="4" stroke-linecap="round" data-scene="600 draw" data-scene-dur="7000" />
+												<circle cx="30" cy="90" r="7" fill="#C7432B" />
+												<circle cx="250" cy="30" r="7" fill="#F2F5EF" />
+											</svg>
+										</div>
+										<div class="sw-eta"><span class="sw-eta-n" data-scene="600 count:34>0" data-scene-dur="9000" data-scene-format="int">0</span><small>min away</small></div>
+										<ul class="sw-status">
+											<li class="is-on" data-scene="300 class:is-on">Received <em>18:02</em></li>
+											<li class="is-on" data-scene="2500 class:is-on">In the pan <em>18:05</em></li>
+											<li class="is-on" data-scene="5500 class:is-on">On the bike <em>18:19, with Sam</em></li>
+											<li class="is-on is-last" data-scene="9500 class:is-on">At your door <em>18:36</em></li>
+										</ul>
+									</div>
+									<button type="button" class="sw-replay" data-scene-play>Replay</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #tracker end -->
+
+				<!-- Zones
+				============================================= -->
+				<section id="zones" class="sw-band">
+					<div class="container sw-zones">
+						<div class="row">
+							<div class="lg:col-5 sw-zone-panel-col">
+								<h2 class="sw-h2">Three rings round our kitchen.</h2>
+								<p class="sw-body-muted">We only ride as far as food stays hot. Find your ring in the app with your address.</p>
+								<div class="sw-panel sw-zone-list">
+									<div class="sw-lrow"><span><i class="sw-swatch sw-tint-sprout" aria-hidden="true"></i>Ring 1, within 3 km</span><strong>about 25 min</strong></div>
+									<div class="sw-lrow"><span><i class="sw-swatch sw-tint-herb" aria-hidden="true"></i>Ring 2, 3 to 6 km</span><strong>about 35 min</strong></div>
+									<div class="sw-lrow"><span><i class="sw-swatch sw-tint-mist" aria-hidden="true"></i>Ring 3, 6 to 9 km</span><strong>about 45 min</strong></div>
+								</div>
+								<p class="sw-small sw-muted">Just outside? New rings open where neighbours ask for them.</p>
+								<a href="#app" class="sw-link">Check my address in the app</a>
+							</div>
+						</div>
+						<div class="sw-map" role="img" aria-label="Map of three delivery rings around the Stillwarm kitchen: 25, 35 and 45 minutes">
+							<div class="sw-ring sw-ring-3"><b>45 min</b></div>
+							<div class="sw-ring sw-ring-2"><b>35 min</b></div>
+							<div class="sw-ring sw-ring-1"><b>25 min</b></div>
+							<div class="sw-kitchen"><i></i><span>Our kitchen</span></div>
+						</div>
+					</div>
+				</section><!-- #zones end -->
+
+				<!-- Plans
+				============================================= -->
+				<section id="plans" class="sw-band sw-ground-2">
+					<div class="container">
+						<div class="row sw-head">
+							<div class="lg:col-7">
+								<h2 class="sw-h2">Eat well all week. Pay 15% less.</h2>
+								<p class="sw-body-muted">Choose your dishes each week, and every meal on the plan is 15% off the menu price.</p>
+							</div>
+						</div>
+						<div class="sw-tiers">
+							<div class="sw-tier">
+								<h3>One at a time</h3>
+								<p class="sw-lead">$11 to $15.50 a meal</p>
+								<div class="sw-lrow"><span>Order any day</span></div>
+								<div class="sw-lrow"><span>Full menu</span></div>
+								<div class="sw-lrow"><span>No commitment</span></div>
+								<a href="#menu" class="sw-link">Pick tonight's meal</a>
+							</div>
+							<div class="sw-tier sw-tier-raised">
+								<h3>5 dinners a week</h3>
+								<p class="sw-figure">15%<small>off every meal</small></p>
+								<p class="sw-lead">from $9.35 a meal</p>
+								<div class="sw-lrow"><span>Choose dishes each week</span></div>
+								<div class="sw-lrow"><span>One delivery slot you pick</span></div>
+								<div class="sw-lrow"><span>Skip or pause any week in the app</span></div>
+								<div class="sw-sample">
+									<img src="demos/food-delivery/images/food-delivery-06.webp" alt="Grilled salmon with lemon quinoa" width="56" height="56" loading="lazy">
+									<img src="demos/food-delivery/images/food-delivery-09.webp" alt="Miso-glazed aubergine with sticky rice" width="56" height="56" loading="lazy">
+									<img src="demos/food-delivery/images/food-delivery-08.webp" alt="Shakshuka in a skillet" width="56" height="56" loading="lazy">
+									<img src="demos/food-delivery/images/food-delivery-05.webp" alt="Sweet potato and chickpea bowl" width="56" height="56" loading="lazy">
+									<img src="demos/food-delivery/images/food-delivery-11.webp" alt="Chicken shawarma wrap" width="56" height="56" loading="lazy">
+									<span class="sw-small sw-muted">A sample week</span>
+								</div>
+								<a href="#" class="sw-btn" id="cta-plan">Start my weekly plan</a>
+							</div>
+							<div class="sw-tier">
+								<h3>10 meals a week</h3>
+								<p class="sw-lead">15% off, from $9.35 a meal</p>
+								<div class="sw-lrow"><span>Lunches and dinners</span></div>
+								<div class="sw-lrow"><span>Two drops a week</span></div>
+								<div class="sw-lrow"><span>Skip or pause any week</span></div>
+								<a href="#" class="sw-link">Choose 10 meals</a>
+							</div>
+						</div>
+					</div>
+				</section><!-- #plans end -->
+
+				<!-- Reviews
+				============================================= -->
+				<section id="reviews" class="sw-band">
+					<div class="container">
+						<div class="row sw-head">
+							<div class="lg:col-6">
+								<h2 class="sw-h2">Opened at home, still steaming.</h2>
+							</div>
+						</div>
+						<div class="sw-spread">
+							<div class="sw-lead-review">
+								<img src="demos/food-delivery/images/food-delivery-15.webp" alt="Ana's lunch on her garden table" width="1536" height="1024" loading="lazy">
+								<blockquote class="sw-panel sw-lead-quote">
+									<p>Finally a vegan menu that isn't three versions of a salad. The miso aubergine is the one I reorder.</p><cite>Ana, 10-meal plan, vegan</cite>
+								</blockquote>
+							</div>
+							<div class="sw-small-reviews">
+								<figure class="sw-rev sw-rev-1"><img src="demos/food-delivery/images/food-delivery-16.webp" alt="Priya's pad thai with the lid off" width="1024" height="1024" loading="lazy">
+									<blockquote>
+										<p>The pad thai turned up with the lime still bright and the noodles not stuck together.</p><cite>Priya, first order on a rainy Thursday</cite>
+									</blockquote>
+								</figure>
+								<figure class="sw-rev sw-rev-2"><img src="demos/food-delivery/images/food-delivery-17.webp" alt="Mark's shakshuka with the lid lifting" width="1024" height="1024" loading="lazy">
+									<blockquote>
+										<p>Shakshuka after a twelve-hour shift, and it still steamed when I opened the lid.</p><cite>Mark, night-shift nurse</cite>
+									</blockquote>
+								</figure>
+								<blockquote class="sw-rev sw-rev-3">
+									<p class="sw-h3">I check the ring in the app more than my email. Thirty-one minutes, door to plate.</p><cite>Tom, 5-dinner plan since spring</cite>
+								</blockquote>
+							</div>
+						</div>
+					</div>
+				</section><!-- #reviews end -->
+
+				<!-- App
+				============================================= -->
+				<section id="app" class="sw-band sw-ground-2 sw-app">
+					<div class="container">
+						<div class="row align-items-center g-7">
+							<div class="lg:col-5">
+								<h2 class="sw-h2">Order in two taps. Track every minute.</h2>
+								<p class="sw-body-muted">Your usual dishes saved, your plan in one place, the ring on your lock screen.</p>
+								<div class="sw-stores">
+									<a href="#" class="sw-store" id="cta-ios"><i class="bi-apple" aria-hidden="true"></i><span><small>Download on the</small>App Store</span></a>
+									<a href="#" class="sw-store" id="cta-android"><i class="bi-google-play" aria-hidden="true"></i><span><small>Get it on</small>Google Play</span></a>
+								</div>
+							</div>
+							<div class="lg:col-7">
+								<div class="sw-screens" aria-hidden="true">
+									<div class="sw-ph sw-ph-1"><b>This week</b><span>Salmon quinoa <em>$15.50</em></span><span>Pad thai <em>$13.00</em></span><span>Shakshuka <em>$12.50</em></span><span>Ragù <em>$15.00</em></span></div>
+									<div class="sw-ph sw-ph-2"><b>Basket</b><span>2 dishes <em>$26.50</em></span><i class="sw-mini-btn">Pay</i></div>
+									<div class="sw-ph sw-ph-3"><em class="sw-reorder">Your usual, reorder in one tap</em>
+										<div class="sw-dial sw-dial-sm"><span class="sw-dial-num">24<small>min</small></span></div><span>At your door 18:36</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #app end -->
+
+				<!-- Questions
+				============================================= -->
+				<section id="questions" class="sw-band">
+					<div class="container">
+						<div class="row g-7">
+							<div class="lg:col-3">
+								<h2 class="sw-h2 sw-h2-s">Before your first order.</h2>
+								<p class="sw-body-muted">Straight answers. Anything else, ask us in the app chat.</p>
+								<figure class="sw-detail"><img src="demos/food-delivery/images/food-delivery-18.webp" alt="A sealed container with its lid label" width="1024" height="1536" loading="lazy">
+									<figcaption>Every lid tells you what's inside and when it was cooked.</figcaption>
+								</figure>
+							</div>
+							<div class="lg:col-9">
+								<div class="sw-faq">
+									<div>
+										<h3>How long does delivery take?</h3>
+										<p>About 25 to 45 minutes depending on your ring; the app shows the minute.</p>
+									</div>
+									<div>
+										<h3>Is the food cooked fresh or reheated?</h3>
+										<p>Fresh. Nothing is cooked before you order, then it's sealed hot.</p>
+									</div>
+									<div>
+										<h3>Can I eat vegan or gluten-free?</h3>
+										<p>Yes. Every dish lists its calories and dietary tags, and allergens are on each dish in the app.</p>
+									</div>
+									<div>
+										<h3>How does the 15% plan saving work?</h3>
+										<p>Choose 5 or 10 meals a week and each one is 15% off the menu price.</p>
+									</div>
+									<div>
+										<h3>Can I skip or pause a week?</h3>
+										<p>Yes, any week, from the app before your delivery day.</p>
+									</div>
+									<div>
+										<h3>Do you deliver to my address?</h3>
+										<p>If you're within 9 km of our kitchen. Enter your address in the app to see your ring.</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #questions end -->
+
+				<!-- Close
+				============================================= -->
+				<section id="close" class="sw-band sw-basil sw-close dark">
+					<div class="container">
+						<div class="sw-dial sw-dial-sm sw-dial-center"><span class="sw-dial-num">35<small>min</small></span></div>
+						<h2 class="sw-h1">Hungry now? Dinner is 35 minutes away.</h2>
+						<p class="sw-lead">Cooked when you order. Never before.</p>
+						<div class="sw-actions sw-actions-center">
+							<a href="#menu" class="sw-btn" id="cta-close">Pick tonight's meal</a>
+							<a href="#plans" class="sw-link">Or start a weekly plan</a>
+						</div>
+					</div>
+				</section><!-- #close end -->
+			</div>
+		</section><!-- #content end -->
+
+		</main><!-- #main-content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="dark sw-footer">
+			<div class="sw-strip">
+				<img src="demos/food-delivery/images/food-delivery-04.webp" alt="A lid lifting off ragù" width="1024" height="1024" loading="lazy">
+				<img src="demos/food-delivery/images/food-delivery-19.webp" alt="Tahini drizzled on a chickpea bowl" width="1024" height="1024" loading="lazy">
+				<img src="demos/food-delivery/images/food-delivery-20.webp" alt="Lime squeezed over pad thai" width="1024" height="1024" loading="lazy">
+				<img src="demos/food-delivery/images/food-delivery-21.webp" alt="Bread torn into shakshuka" width="1024" height="1024" loading="lazy">
+			</div>
+			<div class="sw-footer-body">
+				<div class="container">
+
+					<!-- Footer Widgets
+					============================================= -->
+					<div class="footer-widgets-wrap">
+						<div class="row g-7">
+							<div class="lg:col-5">
+								<div class="sw-dial sw-dial-stamp"><span class="sw-dial-num">35<small>min</small></span></div>
+								<p class="sw-h1 sw-wordmark">Stillwarm</p>
+							</div>
+							<div class="lg:col-4 col-6">
+								<ul class="sw-flinks">
+									<li><a href="#menu">Menu</a></li>
+									<li><a href="#plans">Plans</a></li>
+									<li><a href="#how">How it works</a></li>
+									<li><a href="#zones">Zones</a></li>
+									<li><a href="#app">App</a></li>
+									<li><a href="#questions">Questions</a></li>
+								</ul>
+							</div>
+							<div class="lg:col-3 col-6">
+								<p class="sw-small">Help with an order? Chat with us in the app.</p>
+								<div class="sw-stores sw-stores-sm">
+									<a href="#" class="sw-store"><i class="bi-apple" aria-hidden="true"></i><span><small>Download on the</small>App Store</span></a>
+									<a href="#" class="sw-store"><i class="bi-google-play" aria-hidden="true"></i><span><small>Get it on</small>Google Play</span></a>
+								</div>
+							</div>
+						</div>
+					</div><!-- .footer-widgets-wrap end -->
+				</div>
+
+				<!-- Copyrights
+				============================================= -->
+				<div id="copyrights">
+					<div class="container">
+						Copyrights &copy; 2026 Stillwarm. Built with <a href="https://1.envato.market/c/1309643/480739/4415?u=https%3A%2F%2Fthemeforest.net%2Fcart%2Fconfigure_before_adding%2F9228123" target="_blank" rel="noopener">Canvas Template</a>
+					</div>
+				</div><!-- #copyrights end -->
+			</div>
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script src="demos/food-delivery/js/foundation-demo-v4.js" defer></script>
+	<script>
+		(function() {
+			var chips = document.querySelectorAll('.sw-chip'),
+				dishes = document.querySelectorAll('.sw-dish'),
+				count = document.getElementById('sw-count');
+			chips.forEach(function(c) {
+				c.addEventListener('click', function() {
+					var f = c.getAttribute('data-filter'),
+						n = 0;
+					chips.forEach(function(x) {
+						var on = x === c;
+						x.classList.toggle('is-active', on);
+						x.setAttribute('aria-pressed', on)
+					});
+					dishes.forEach(function(d) {
+						var show = f === 'all' || d.getAttribute('data-cats').split(' ').indexOf(f) > -1;
+						d.hidden = !show;
+						if (show) n++
+					});
+					count.textContent = 'Showing ' + n + ' of 8';
+				})
+			});
+		})();
+	</script>
+
+</body>
+</html>

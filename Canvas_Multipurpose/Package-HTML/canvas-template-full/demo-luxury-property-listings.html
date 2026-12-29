@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Properties for Sale in Melbourne's Inner East | Maison Aurelia</title>
+	<meta name="description" content="Nine properties held by Maison Aurelia across Toorak, South Yarra, Brighton, Hawthorn and Armadale. Filter by price, bedrooms, suburb and property type.">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#14161A">
+	<link rel="canonical" href="demo-luxury-property-listings.html">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Maison Aurelia">
+	<meta property="og:locale" content="en_AU">
+	<meta property="og:url" content="demo-luxury-property-listings.html">
+	<meta property="og:title" content="Properties for Sale in Melbourne's Inner East | Maison Aurelia">
+	<meta property="og:description" content="Nine properties held by Maison Aurelia. Filter by price, bedrooms, suburb and property type.">
+	<meta property="og:image" content="demos/luxury-property/images/luxury-property-02.webp">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Properties for Sale in Melbourne's Inner East | Maison Aurelia">
+	<meta name="twitter:description" content="Nine properties held by Maison Aurelia. Filter by price, bedrooms, suburb and property type.">
+	<link rel="icon" href="https://canvasbuilder.co/canvashtml/favicon.png" type="image/x-icon">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Karla:wght@300;400;500;600&display=swap">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="css/font-icons.css">
+	<link rel="stylesheet" href="demos/luxury-property/luxury-property.css">
+	<link rel="stylesheet" href="css/custom.css">
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "BreadcrumbList",
+			"itemListElement": [{
+					"@type": "ListItem",
+					"position": 1,
+					"name": "Home",
+					"item": "demo-luxury-property.html"
+				},
+				{
+					"@type": "ListItem",
+					"position": 2,
+					"name": "Properties",
+					"item": "demo-luxury-property-listings.html"
+				}
+			]
+		}
+
+	</script>
+</head>
+
+<body class="stretched">
+	<a class="visually-hidden-focusable" href="#main-content">Skip to content</a>
+	<div id="wrapper">
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="dark">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+
+						<div id="logo">
+							<a href="demo-luxury-property.html">
+								<img class="logo-default" srcset="demos/luxury-property/images/logo.png, demos/luxury-property/images/logo@2x.png 2x" src="demos/luxury-property/images/logo@2x.png" alt="Maison Aurelia">
+								<img class="logo-dark" srcset="demos/luxury-property/images/logo-dark.png, demos/luxury-property/images/logo-dark@2x.png 2x" src="demos/luxury-property/images/logo-dark@2x.png" alt="Maison Aurelia">
+							</a>
+						</div><!-- #logo end -->
+
+						<div class="header-misc">
+							<a href="demo-luxury-property-contact.html" class="au-btn au-btn-sm">Enquire</a>
+						</div>
+
+						<div class="primary-menu-trigger">
+							<button class="cnvs-hamburger" type="button" title="Open Mobile Menu">
+								<span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+							</button>
+						</div>
+
+						<nav class="primary-menu" aria-label="Main navigation">
+							<ul class="menu-container">
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="demo-luxury-property.html"><div>Home</div></a></li>
+								<li class="cnvs-menu-item current"><a class="cnvs-menu-link" href="demo-luxury-property-listings.html"><div>Properties</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="demo-luxury-property-property.html"><div>Aurelia House</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="demo-luxury-property-about.html"><div>About</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="demo-luxury-property-contact.html"><div>Contact</div></a></li>
+							</ul>
+						</nav><!-- .primary-menu end -->
+
+					</div>
+				</div>
+			</div><!-- #header-wrap end -->
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<main id="main-content">
+
+			<!-- Page title
+			============================================= -->
+			<section id="portfolio-title" class="au-page-title">
+				<div class="container">
+					<span class="au-label">Portfolio</span>
+					<h1>Properties</h1>
+					<p>What we are holding today, across five inner eastern suburbs. Three of these nine are not on any portal.</p>
+				</div>
+			</section><!-- #portfolio-title end -->
+
+			<!-- Filter rail + grid
+			============================================= -->
+			<section id="portfolio-grid" class="au-band au-band-flush">
+				<div class="container">
+					<div class="au-filters">
+						<div class="au-filter">
+							<label for="filter-price">Price</label>
+							<select id="filter-price" data-filter="price">
+								<option value="all">Any price</option>
+								<option value="3-5">$3M to $5M</option>
+								<option value="5-7">$5M to $7M</option>
+								<option value="7+">$7M and above</option>
+							</select>
+						</div>
+						<div class="au-filter">
+							<label for="filter-beds">Bedrooms</label>
+							<select id="filter-beds" data-filter="beds">
+								<option value="all">Any</option>
+								<option value="2">2+</option>
+								<option value="3">3+</option>
+								<option value="4">4+</option>
+								<option value="5">5+</option>
+							</select>
+						</div>
+						<div class="au-filter">
+							<label for="filter-suburb">Suburb</label>
+							<select id="filter-suburb" data-filter="suburb">
+								<option value="all">All suburbs</option>
+								<option value="toorak">Toorak</option>
+								<option value="south-yarra">South Yarra</option>
+								<option value="brighton">Brighton</option>
+								<option value="hawthorn">Hawthorn</option>
+								<option value="armadale">Armadale</option>
+							</select>
+						</div>
+						<div class="au-filter">
+							<label for="filter-type">Property type</label>
+							<select id="filter-type" data-filter="type">
+								<option value="all">All types</option>
+								<option value="house">House</option>
+								<option value="apartment">Apartment</option>
+								<option value="townhouse">Townhouse</option>
+								<option value="land">Land</option>
+							</select>
+						</div>
+						<div class="au-filter">
+							<p class="au-filter-count"><strong id="filter-count">9</strong> properties</p>
+							<a href="#" class="au-filter-clear" id="filter-clear">Clear filters</a>
+						</div>
+					</div>
+
+					<h2 class="visually-hidden">Properties for sale</h2>
+					<div class="row au-listing-grid" id="listing-grid">
+
+						<div class="col-12 md:col-6 lg:col-4">
+							<article class="au-listing" data-price="7+" data-beds="5" data-suburb="toorak" data-type="house">
+								<a href="demo-luxury-property-property.html" class="au-listing-media">
+									<img src="demos/luxury-property/images/luxury-property-02.webp" alt="Modernist limestone and glass house facade on a quiet tree lined street at dusk" width="1024" height="1536" loading="lazy">
+									<span class="au-listing-flag">Off-market available</span>
+								</a>
+								<h3 class="au-listing-name"><a href="demo-luxury-property-property.html">Aurelia House</a></h3>
+								<p class="au-listing-suburb">14 Bridle Path, Toorak</p>
+								<div class="au-listing-facts">
+									<span>5 bedrooms, 4.5 bathrooms</span>
+									<span class="au-fact-price">$8,400,000</span>
+									<span>620 sqm on 1,140 sqm</span>
+									<span class="au-fact-area">House</span>
+								</div>
+							</article>
+						</div>
+
+						<div class="col-12 md:col-6 lg:col-4">
+							<article class="au-listing" data-price="5-7" data-beds="4" data-suburb="south-yarra" data-type="house">
+								<a href="demo-luxury-property-property.html" class="au-listing-media">
+									<img src="demos/luxury-property/images/luxury-property-03.webp" alt="Elegant dining room with a long oak table under a sculptural pendant light" width="1536" height="1024" loading="lazy">
+								</a>
+								<h3 class="au-listing-name"><a href="demo-luxury-property-property.html">Ferrier Street Residence</a></h3>
+								<p class="au-listing-suburb">27 Ferrier Street, South Yarra</p>
+								<div class="au-listing-facts">
+									<span>4 bedrooms, 3 bathrooms</span>
+									<span class="au-fact-price">$5,950,000</span>
+									<span>480 sqm, north-facing garden</span>
+									<span class="au-fact-area">House</span>
+								</div>
+							</article>
+						</div>
+
+						<div class="col-12 md:col-6 lg:col-4">
+							<article class="au-listing" data-price="5-7" data-beds="5" data-suburb="brighton" data-type="house">
+								<a href="demo-luxury-property-property.html" class="au-listing-media">
+									<img src="demos/luxury-property/images/luxury-property-04.webp" alt="Contemporary Australian house with a slate roof and wide verandah under mature camphor trees" width="1024" height="1536" loading="lazy">
+									<span class="au-listing-flag">Private</span>
+								</a>
+								<h3 class="au-listing-name"><a href="demo-luxury-property-property.html">The Court House</a></h3>
+								<p class="au-listing-suburb">3 The Esplanade, Brighton</p>
+								<div class="au-listing-facts">
+									<span>5 bedrooms, 3 bathrooms</span>
+									<span class="au-fact-price">$6,750,000</span>
+									<span>610 sqm, tennis court at rear</span>
+									<span class="au-fact-area">House</span>
+								</div>
+							</article>
+						</div>
+
+						<div class="col-12 md:col-6 lg:col-4">
+							<article class="au-listing" data-price="3-5" data-beds="3" data-suburb="hawthorn" data-type="townhouse">
+								<a href="demo-luxury-property-property.html" class="au-listing-media">
+									<img src="demos/luxury-property/images/luxury-property-15.webp" alt="Stair hall with a curved timber staircase and a tall window over the garden" width="1024" height="1536" loading="lazy">
+								</a>
+								<h3 class="au-listing-name"><a href="demo-luxury-property-property.html">Marne Road Townhouse</a></h3>
+								<p class="au-listing-suburb">88 Marne Road, Hawthorn</p>
+								<div class="au-listing-facts">
+									<span>3 bedrooms, 2.5 bathrooms</span>
+									<span class="au-fact-price">$4,200,000</span>
+									<span>310 sqm, two car garage</span>
+									<span class="au-fact-area">Townhouse</span>
+								</div>
+							</article>
+						</div>
+
+						<div class="col-12 md:col-6 lg:col-4">
+							<article class="au-listing" data-price="5-7" data-beds="3" data-suburb="armadale" data-type="apartment">
+								<a href="demo-luxury-property-property.html" class="au-listing-media">
+									<img src="demos/luxury-property/images/luxury-property-16.webp" alt="Luxury apartment living room with a city skyline view through tall windows" width="1024" height="1536" loading="lazy">
+								</a>
+								<h3 class="au-listing-name"><a href="demo-luxury-property-property.html">The Watt Apartment</a></h3>
+								<p class="au-listing-suburb">9/103 Watt Street, Armadale</p>
+								<div class="au-listing-facts">
+									<span>3 bedrooms, 3 bathrooms</span>
+									<span class="au-fact-price">$5,400,000</span>
+									<span>295 sqm, twelfth floor</span>
+									<span class="au-fact-area">Apartment</span>
+								</div>
+							</article>
+						</div>
+
+						<div class="col-12 md:col-6 lg:col-4">
+							<article class="au-listing" data-price="3-5" data-beds="4" data-suburb="brighton" data-type="house">
+								<a href="demo-luxury-property-property.html" class="au-listing-media">
+									<img src="demos/luxury-property/images/luxury-property-17.webp" alt="Heritage brick terrace facade with lacework balconies and a rendered front" width="1024" height="1536" loading="lazy">
+								</a>
+								<h3 class="au-listing-name"><a href="demo-luxury-property-property.html">Linlithgow Avenue Terrace</a></h3>
+								<p class="au-listing-suburb">61 Linlithgow Avenue, Brighton</p>
+								<div class="au-listing-facts">
+									<span>4 bedrooms, 2 bathrooms</span>
+									<span class="au-fact-price">$3,650,000</span>
+									<span>340 sqm, original leadlight glass</span>
+									<span class="au-fact-area">House</span>
+								</div>
+							</article>
+						</div>
+
+						<div class="col-12 md:col-6 lg:col-4">
+							<article class="au-listing" data-price="7+" data-beds="4" data-suburb="south-yarra" data-type="house">
+								<a href="demo-luxury-property-property.html" class="au-listing-media">
+									<img src="demos/luxury-property/images/luxury-property-18.webp" alt="Contemporary house exterior at golden hour with a pool and low garden wall" width="1024" height="1536" loading="lazy">
+									<span class="au-listing-flag">Off-market available</span>
+								</a>
+								<h3 class="au-listing-name"><a href="demo-luxury-property-property.html">Domain Road House</a></h3>
+								<p class="au-listing-suburb">2 Domain Road, South Yarra</p>
+								<div class="au-listing-facts">
+									<span>4 bedrooms, 4 bathrooms</span>
+									<span class="au-fact-price">$9,100,000</span>
+									<span>740 sqm, heated pool</span>
+									<span class="au-fact-area">House</span>
+								</div>
+							</article>
+						</div>
+
+						<div class="col-12 md:col-6 lg:col-4">
+							<article class="au-listing" data-price="3-5" data-beds="2" data-suburb="toorak" data-type="apartment">
+								<a href="demo-luxury-property-property.html" class="au-listing-media">
+									<img src="demos/luxury-property/images/luxury-property-19.webp" alt="Luxury apartment kitchen with stone benchtops and a marble island" width="1024" height="1536" loading="lazy">
+								</a>
+								<h3 class="au-listing-name"><a href="demo-luxury-property-property.html">Rothsay Apartment</a></h3>
+								<p class="au-listing-suburb">4/12 Rothsay Street, Toorak</p>
+								<div class="au-listing-facts">
+									<span>2 bedrooms, 2 bathrooms</span>
+									<span class="au-fact-price">$3,200,000</span>
+									<span>168 sqm, fourth floor</span>
+									<span class="au-fact-area">Apartment</span>
+								</div>
+							</article>
+						</div>
+
+						<div class="col-12 md:col-6 lg:col-4">
+							<article class="au-listing" data-price="3-5" data-beds="2" data-suburb="hawthorn" data-type="land">
+								<a href="demo-luxury-property-property.html" class="au-listing-media">
+									<img src="demos/luxury-property/images/luxury-property-20.webp" alt="White modern house with a swimming pool seen across a level block of land" width="1024" height="1536" loading="lazy">
+								</a>
+								<h3 class="au-listing-name"><a href="demo-luxury-property-property.html">Auburn Grove Land</a></h3>
+								<p class="au-listing-suburb">Auburn Grove, Hawthorn</p>
+								<div class="au-listing-facts">
+									<span>2 bedrooms, 1 bathroom</span>
+									<span class="au-fact-price">$3,400,000</span>
+									<span>1,020 sqm of land</span>
+									<span class="au-fact-area">Land</span>
+								</div>
+							</article>
+						</div>
+
+					</div>
+
+					<p class="au-small" id="filter-empty" hidden>No property matches those four filters at once. Widen one and we will bring the rest back.</p>
+				</div>
+			</section><!-- #portfolio-grid end -->
+
+			<!-- Closing band
+			============================================= -->
+			<section id="listings-call" class="au-band au-band-call">
+				<div class="container">
+					<div class="row">
+						<div class="col-12 lg:col-8 lg:offset-2">
+							<h2 class="au-h2 au-h2-center">Not seeing the right one?</h2>
+							<p class="au-lead au-lead-center">Tell us the street you have in mind. Most of what we sell never reaches a portal.</p>
+							<div class="au-call-action">
+								<a href="demo-luxury-property-contact.html" class="au-btn au-btn-lg">Enquire privately</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section><!-- #listings-call end -->
+
+		</main><!-- #main-content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="dark">
+			<div class="container">
+				<div class="footer-widgets-wrap">
+					<div class="au-wordmark-row">
+						<span class="au-wordmark">AURELIA</span>
+					</div>
+					<div class="row au-footer-cols">
+						<div class="col-12 sm:col-6 lg:col-3">
+							<div class="widget">
+								<h3 class="au-footer-title">Office</h3>
+								<p class="au-footer-text">42 Collins Street, Level 9<br>Melbourne VIC 3000</p>
+								<p class="au-footer-text">Monday to Friday, 9am to 6pm.<br>Saturday by appointment.</p>
+							</div>
+						</div>
+						<div class="col-12 sm:col-6 lg:col-3">
+							<div class="widget">
+								<h3 class="au-footer-title">Enquiries</h3>
+								<p class="au-footer-text"><a href="tel:+61390184400">+61 3 9018 4400</a></p>
+								<p class="au-footer-text"><a href="mailto:hello@aureliaestate.com.au">hello@aureliaestate.com.au</a></p>
+							</div>
+						</div>
+						<div class="col-12 sm:col-6 lg:col-3">
+							<div class="widget widget_links au-footer-links">
+								<h3 class="au-footer-title">Pages</h3>
+								<ul>
+									<li><a href="demo-luxury-property.html">Home</a></li>
+									<li><a href="demo-luxury-property-listings.html">Properties</a></li>
+									<li><a href="demo-luxury-property-property.html">Aurelia House</a></li>
+									<li><a href="demo-luxury-property-about.html">About</a></li>
+									<li><a href="demo-luxury-property-contact.html">Contact</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-12 sm:col-6 lg:col-3">
+							<div class="widget au-seal-wrap">
+								<span class="au-seal"><span class="au-seal-inner">EST. 2015<br>MELBOURNE</span></span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div id="copyrights">
+				<div class="container">
+					<div class="au-copyright-row">
+						<span>Copyrights &copy; 2026 Maison Aurelia. All rights reserved. Built with <a href="https://1.envato.market/c/1309643/480739/4415?u=https%3A%2F%2Fthemeforest.net%2Fcart%2Fconfigure_before_adding%2F9228123" target="_blank" rel="noopener">Canvas Template</a></span>
+						<span>All information provided by third parties and deemed reliable but not guaranteed.</span>
+					</div>
+				</div>
+			</div><!-- #copyrights end -->
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script>
+		(function() {
+			var selects = document.querySelectorAll('[data-filter]');
+			var cards = Array.prototype.slice.call(document.querySelectorAll('.au-listing'));
+			var countEl = document.getElementById('filter-count');
+			var emptyEl = document.getElementById('filter-empty');
+			var clearEl = document.getElementById('filter-clear');
+
+			function valueOf(key) {
+				var el = document.querySelector('[data-filter="' + key + '"]');
+				return el ? el.value : 'all';
+			}
+
+			function matches(card) {
+				var price = valueOf('price');
+				var beds = valueOf('beds');
+				var suburb = valueOf('suburb');
+				var type = valueOf('type');
+				if (price !== 'all' && card.getAttribute('data-price') !== price) return false;
+				if (beds !== 'all' && parseInt(card.getAttribute('data-beds'), 10) < parseInt(beds, 10)) return false;
+				if (suburb !== 'all' && card.getAttribute('data-suburb') !== suburb) return false;
+				if (type !== 'all' && card.getAttribute('data-type') !== type) return false;
+				return true;
+			}
+
+			function apply() {
+				var shown = 0;
+				cards.forEach(function(card) {
+					if (matches(card)) {
+						card.classList.remove('is-hidden');
+						shown++;
+					} else {
+						card.classList.add('is-hidden');
+					}
+				});
+				if (countEl) countEl.textContent = shown;
+				if (emptyEl) emptyEl.hidden = shown !== 0;
+			}
+			selects.forEach(function(sel) {
+				sel.addEventListener('change', apply);
+			});
+			if (clearEl) {
+				clearEl.addEventListener('click', function(e) {
+					e.preventDefault();
+					selects.forEach(function(sel) {
+						sel.value = 'all';
+					});
+					apply();
+				});
+			}
+		})();
+
+	</script>
+</body>
+</html>

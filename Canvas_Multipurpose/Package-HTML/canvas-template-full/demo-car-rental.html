@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta http-equiv="x-ua-compatible" content="IE=edge">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="description" content="CanvasRoute car rental: economy, sedan, SUV, luxury, van and electric cars with all-in daily rates, unlimited mileage and flexible pickup at 62 branches.">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Tenor+Sans&display=swap">
+
+	<link rel="stylesheet" href="style.css">
+
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<link rel="stylesheet" href="demos/car-rental/car-rental.css">
+
+	<link rel="stylesheet" href="css/custom.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Document Title
+	============================================= -->
+	<title>Car Rental with No Hidden Fees | CanvasRoute</title>
+
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#8A6A3F">
+	<link rel="canonical" href="demo-car-rental.html">
+	<link rel="icon" href="https://canvasbuilder.co/canvashtml/favicon.png">
+
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="CanvasRoute">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:url" content="demo-car-rental.html">
+	<meta property="og:title" content="Car Rental with No Hidden Fees | CanvasRoute">
+	<meta property="og:description" content="All-in daily rates, unlimited mileage and pickup where you land.">
+	<meta property="og:image" content="demos/car-rental/images/car-rental-01.webp">
+
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Car Rental with No Hidden Fees | CanvasRoute">
+	<meta name="twitter:description" content="All-in daily rates, unlimited mileage and pickup where you land.">
+	<meta name="twitter:image" content="demos/car-rental/images/car-rental-01.webp">
+
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "AutoRental",
+	"@id": "demo-car-rental.html#organization",
+	"name": "CanvasRoute",
+	"url": "demo-car-rental.html",
+	"description": "Car rental with all-in daily rates and unlimited mileage.",
+	"image": "demos/car-rental/images/car-rental-01.webp",
+	"telephone": "0800 442 910",
+	"email": "hello@canvasroute.com",
+	"aggregateRating": {
+		"@type": "AggregateRating",
+		"ratingValue": "4.8",
+		"reviewCount": "2140"
+	}
+}
+	</script>
+</head>
+
+<body class="stretched">
+
+	<a class="visually-hidden-focusable" href="#cb-main">Skip to content</a>
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="transparent-header dark">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+
+						<!-- Logo
+						============================================= -->
+						<div id="logo">
+							<a href="#home">
+								<img class="logo-default" srcset="demos/car-rental/images/logo.png, demos/car-rental/images/logo@2x.png 2x" src="demos/car-rental/images/logo@2x.png" alt="CanvasRoute Logo">
+								<img class="logo-dark" srcset="demos/car-rental/images/logo-dark.png, demos/car-rental/images/logo-dark@2x.png 2x" src="demos/car-rental/images/logo-dark@2x.png" alt="CanvasRoute Logo">
+							</a>
+						</div><!-- #logo end -->
+
+						<div class="header-misc">
+							<a href="#book" id="cta-header" class="button cr-btn d-none lg:d-inline-flex">Find a car</a>
+						</div>
+
+						<div class="primary-menu-trigger">
+							<button class="cnvs-hamburger" type="button" title="Open Mobile Menu" aria-label="Open Mobile Menu">
+								<span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+							</button>
+						</div>
+
+						<!-- Primary Navigation
+						============================================= -->
+						<nav class="primary-menu" aria-label="Main navigation">
+							<ul class="menu-container">
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#fleet"><div>Fleet</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#locations"><div>Locations</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#club"><div>Route Club</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#business"><div>Business</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#app"><div>App</div></a></li>
+							</ul>
+						</nav><!-- .primary-menu end -->
+
+					</div>
+				</div>
+			</div>
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<!-- Hero
+		============================================= -->
+		<section id="home" class="cr-hero include-header min-vh-100 d-flex align-items-center dark" aria-label="Car rental hero">
+			<div class="cr-hero-bg" style="background-image:url('demos/car-rental/images/car-rental-01.webp')"></div>
+			<div class="container cr-hero-inner">
+				<div class="row">
+					<div class="lg:col-8">
+						<h1 class="cr-display">Drive away at the price you saw.</h1>
+						<p class="cr-lead">All-in daily rates, unlimited mileage, and pickup where you land.</p>
+					</div>
+				</div>
+
+				<div class="form-widget cr-book" id="book" data-alert-type="inline" data-demo="estimate" data-demo-currency="USD" data-demo-locale="en-US">
+
+					<div class="form-result"></div>
+
+					<form class="mb-0" id="template-contactform" name="template-contactform" action="include/form.php" method="post">
+
+						<div class="form-process">
+							<div class="css3-spinner">
+								<div class="css3-spinner-scaler"></div>
+							</div>
+						</div>
+
+						<input type="hidden" name="template" value="text">
+						<input type="hidden" name="subject" value="New booking search">
+						<input type="hidden" name="replyto" value="template-contactform-email">
+
+						<div class="row g-5 align-items-end">
+							<div class="lg:col-3 md:col-6 cnvs-form-group">
+								<label for="template-contactform-location">Pickup location</label>
+								<select id="template-contactform-location" name="template-contactform-location" class="form-control required">
+									<option>Airport Terminal 1</option>
+									<option>Airport Terminal 2</option>
+									<option>Central Station</option>
+									<option>Harbour District</option>
+									<option>Northgate Mall</option>
+								</select>
+							</div>
+
+							<div class="lg:col-2 md:col-6 cnvs-form-group">
+								<label for="template-contactform-from">Pickup date</label>
+								<input type="date" id="template-contactform-from" name="template-contactform-from" class="form-control required" data-demo-in="pickup" data-demo-today="+1">
+							</div>
+
+							<div class="lg:col-2 md:col-6 cnvs-form-group">
+								<label for="template-contactform-to">Return date</label>
+								<input type="date" id="template-contactform-to" name="template-contactform-to" class="form-control required" data-demo-in="days" data-demo-after="pickup" data-demo-today="+4">
+							</div>
+
+							<div class="lg:col-2 md:col-6 cnvs-form-group">
+								<label for="template-contactform-type">Car type</label>
+								<select id="template-contactform-type" name="template-contactform-type" class="form-control" data-demo-in="rate">
+									<option value="38">Economy $38</option>
+									<option value="56">Sedan $56</option>
+									<option value="84">SUV $84</option>
+									<option value="139">Luxury $139</option>
+									<option value="112">Van $112</option>
+									<option value="92">Electric $92</option>
+								</select>
+							</div>
+
+							<div class="lg:col-3 cnvs-form-group">
+								<label for="template-contactform-email">Email for your quote</label>
+								<input type="email" id="template-contactform-email" name="template-contactform-email" class="form-control required email">
+							</div>
+
+							<div class="col-12 cr-est" data-demo-result aria-live="polite">
+								<span class="cr-est-label">Your estimate</span>
+								<strong class="cr-est-total"><span data-demo-out="total" data-demo-calc="max(days - pickup, 1) * rate" data-demo-format="currency">$114</span></strong>
+								<span class="cr-est-meta">Rental days: <span data-demo-out="rentaldays" data-demo-calc="max(days - pickup, 1)" data-demo-format="int">3</span>. All-in daily rate, taxes and mileage included.</span>
+							</div>
+
+							<div class="d-none">
+								<input type="text" id="template-contactform-botcheck" name="template-contactform-botcheck" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+							</div>
+
+							<div class="col-12 cnvs-form-group mb-0">
+								<button class="button cr-btn m-0" id="cta-hero" type="submit" name="template-contactform-submit" value="submit">Find a car</button>
+								<span class="cr-note">4.8 from 2,140 reviews. Free cancellation up to 24 hours before pickup.</span>
+							</div>
+						</div>
+
+						<input type="hidden" name="prefix" value="template-contactform-">
+
+					</form>
+				</div>
+			</div>
+		</section><!-- #home end -->
+
+		<!-- Content
+		============================================= -->
+		<main id="main-content">
+		<section id="content">
+			<div class="content-wrap p-0" id="cb-main">
+
+				<!-- Fleet
+				============================================= -->
+				<section id="fleet" class="section cr-band">
+					<div class="container">
+						<h2 class="cr-h2">Six classes, one honest price</h2>
+						<p class="cr-sub">Every rate below includes taxes, airport fees and unlimited mileage.</p>
+						<div class="row g-7">
+							<div class="lg:col-4 md:col-6">
+								<article class="cr-car">
+									<img src="demos/car-rental/images/car-rental-02.webp" alt="White economy hatchback parked on a city street" width="1536" height="1024" loading="lazy">
+									<div class="cr-car-body">
+										<span class="cr-cat">Economy</span>
+										<h3>Fiat Panda</h3>
+										<p class="cr-spec"><i class="bi-people" aria-hidden="true"></i> 4 seats <i class="bi-gear" aria-hidden="true"></i> Manual</p>
+										<div class="cr-car-foot"><span class="cr-price">$38<small>/day</small></span><a href="#book" class="button cr-btn-sm" aria-label="Book the Fiat Panda">Book</a></div>
+									</div>
+								</article>
+							</div>
+
+							<div class="lg:col-4 md:col-6">
+								<article class="cr-car">
+									<img src="demos/car-rental/images/car-rental-03.webp" alt="Graphite sedan on a tree-lined boulevard" width="1536" height="1024" loading="lazy">
+									<div class="cr-car-body">
+										<span class="cr-cat">Sedan</span>
+										<h3>Toyota Camry</h3>
+										<p class="cr-spec"><i class="bi-people" aria-hidden="true"></i> 5 seats <i class="bi-gear" aria-hidden="true"></i> Automatic</p>
+										<div class="cr-car-foot"><span class="cr-price">$56<small>/day</small></span><a href="#book" class="button cr-btn-sm" aria-label="Book the Toyota Camry">Book</a></div>
+									</div>
+								</article>
+							</div>
+
+							<div class="lg:col-4 md:col-6">
+								<article class="cr-car">
+									<img src="demos/car-rental/images/car-rental-04.webp" alt="Dark green SUV at a mountain highway pull-out" width="1536" height="1024" loading="lazy">
+									<div class="cr-car-body">
+										<span class="cr-cat">SUV</span>
+										<h3>Ford Explorer</h3>
+										<p class="cr-spec"><i class="bi-people" aria-hidden="true"></i> 7 seats <i class="bi-gear" aria-hidden="true"></i> Automatic</p>
+										<div class="cr-car-foot"><span class="cr-price">$84<small>/day</small></span><a href="#book" class="button cr-btn-sm" aria-label="Book the Ford Explorer">Book</a></div>
+									</div>
+								</article>
+							</div>
+
+							<div class="lg:col-4 md:col-6">
+								<article class="cr-car">
+									<img src="demos/car-rental/images/car-rental-05.webp" alt="Black luxury saloon outside a stone hotel" width="1536" height="1024" loading="lazy">
+									<div class="cr-car-body">
+										<span class="cr-cat">Luxury</span>
+										<h3>Mercedes E-Class</h3>
+										<p class="cr-spec"><i class="bi-people" aria-hidden="true"></i> 5 seats <i class="bi-gear" aria-hidden="true"></i> Automatic</p>
+										<div class="cr-car-foot"><span class="cr-price">$139<small>/day</small></span><a href="#book" class="button cr-btn-sm" aria-label="Book the Mercedes E-Class">Book</a></div>
+									</div>
+								</article>
+							</div>
+
+							<div class="lg:col-4 md:col-6">
+								<article class="cr-car">
+									<img src="demos/car-rental/images/car-rental-06.webp" alt="White passenger van at an airport kerb" width="1536" height="1024" loading="lazy">
+									<div class="cr-car-body">
+										<span class="cr-cat">Vans</span>
+										<h3>Mercedes Vito</h3>
+										<p class="cr-spec"><i class="bi-people" aria-hidden="true"></i> 9 seats <i class="bi-gear" aria-hidden="true"></i> Automatic</p>
+										<div class="cr-car-foot"><span class="cr-price">$112<small>/day</small></span><a href="#book" class="button cr-btn-sm" aria-label="Book the Mercedes Vito">Book</a></div>
+									</div>
+								</article>
+							</div>
+
+							<div class="lg:col-4 md:col-6">
+								<article class="cr-car">
+									<img src="demos/car-rental/images/car-rental-07.webp" alt="Blue electric car at a charging bay" width="1536" height="1024" loading="lazy">
+									<div class="cr-car-body">
+										<span class="cr-cat">Electric</span>
+										<h3>Tesla Model 3</h3>
+										<p class="cr-spec"><i class="bi-people" aria-hidden="true"></i> 5 seats <i class="bi-gear" aria-hidden="true"></i> Automatic</p>
+										<div class="cr-car-foot"><span class="cr-price">$92<small>/day</small></span><a href="#book" class="button cr-btn-sm" aria-label="Book the Tesla Model 3">Book</a></div>
+									</div>
+								</article>
+							</div>
+						</div>
+					</div>
+				</section><!-- #fleet end -->
+
+				<!-- Why CanvasRoute
+				============================================= -->
+				<section id="why" class="section cr-band cr-band-dark dark">
+					<div class="container">
+						<div class="row g-5 sm:g-12 align-items-center">
+							<div class="lg:col-7">
+								<h2 class="cr-h2">No surprises at the counter</h2>
+							</div>
+							<div class="lg:col-5">
+								<figure class="cr-fig">
+									<img src="demos/car-rental/images/automotive-073-large.webp" alt="Silver sports car driving on a winding road at sunset" width="1200" height="800" loading="lazy">
+									<figcaption>Unlimited mileage, on any road you like.</figcaption>
+								</figure>
+							</div>
+						</div>
+
+						<div class="row g-7 cr-why">
+							<div class="lg:col-3 md:col-6">
+								<i class="bi-receipt" aria-hidden="true"></i>
+								<h3>No hidden fees</h3>
+								<p>Taxes, airport charges and a second driver are in the rate you booked.</p>
+							</div>
+							<div class="lg:col-3 md:col-6">
+								<i class="bi-tools" aria-hidden="true"></i>
+								<h3>Roadside assistance</h3>
+								<p>A call at 2am reaches a person. A tow, a tyre or a swap car follows.</p>
+							</div>
+							<div class="lg:col-3 md:col-6">
+								<i class="bi-geo-alt" aria-hidden="true"></i>
+								<h3>Flexible pickup</h3>
+								<p>Collect at 62 branches, or we bring the car to your hotel or office.</p>
+							</div>
+							<div class="lg:col-3 md:col-6">
+								<i class="bi-speedometer2" aria-hidden="true"></i>
+								<h3>Unlimited mileage</h3>
+								<p>Drive the coast or cross three states. The meter never charges extra.</p>
+							</div>
+						</div>
+					</div>
+				</section><!-- #why end -->
+
+				<!-- Locations
+				============================================= -->
+				<section id="locations" class="section cr-band">
+					<div class="container">
+						<div class="row g-5 sm:g-12 align-items-stretch">
+							<div class="lg:col-5">
+								<h2 class="cr-h2">62 branches, always near</h2>
+								<ul class="cr-rows">
+									<li><strong>Airport Terminal 1</strong><span>Open 24 hours</span></li>
+									<li><strong>Airport Terminal 2</strong><span>Open 24 hours</span></li>
+									<li><strong>Central Station</strong><span>6am to 11pm</span></li>
+									<li><strong>Harbour District</strong><span>7am to 9pm</span></li>
+									<li><strong>Northgate Mall</strong><span>8am to 8pm</span></li>
+								</ul>
+							</div>
+							<div class="lg:col-7">
+								<iframe data-ix="map-embed" class="cr-map" title="Map of CanvasRoute branches" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-0.25%2C51.45%2C0.05%2C51.58&amp;layer=mapnik"></iframe>
+							</div>
+						</div>
+					</div>
+				</section><!-- #locations end -->
+
+				<!-- Route Club
+				============================================= -->
+				<section id="club" class="section cr-band cr-band-dark dark">
+					<div class="container">
+						<div class="row g-5 sm:g-12">
+							<div class="lg:col-5">
+								<h2 class="cr-h2">Route Club</h2>
+								<p class="cr-sub">Every rental day earns points. Free to join, no card needed.</p>
+								<a href="#book" class="button cr-btn">Join free</a>
+								<figure class="cr-fig">
+									<img src="demos/car-rental/images/automotive-069-large.webp" alt="Red leather interior of a vintage convertible" width="1200" height="800" loading="lazy">
+									<figcaption>Gold members get the car with the best seats.</figcaption>
+								</figure>
+							</div>
+							<div class="lg:col-7">
+								<ul class="cr-rows">
+									<li><strong>Member</strong><span>Skip the counter, 1 point per $1</span></li>
+									<li><strong>Silver, 10 rentals</strong><span>Free upgrade when available, free second driver</span></li>
+									<li><strong>Gold, 25 rentals</strong><span>Guaranteed upgrade, 15% off every booking</span></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section><!-- #club end -->
+
+				<!-- Reviews
+				============================================= -->
+				<section id="reviews" class="section cr-band">
+					<div class="container">
+						<h2 class="cr-h2">4.8 from 2,140 renters</h2>
+						<div id="oc-reviews" class="owl-carousel testimonials-carousel carousel-widget" data-margin="24" data-pagi="true" data-nav="false" data-items-xs="1" data-items-md="2" data-items-lg="3">
+							<div class="oc-item">
+								<blockquote class="cr-quote">
+									<p>"The price at pickup matched my confirmation to the cent. Out the door in five minutes."</p>
+									<cite>Marta, SUV, 6 days</cite>
+								</blockquote>
+							</div>
+							<div class="oc-item">
+								<blockquote class="cr-quote">
+									<p>"Flat tyre on the coast road. A replacement car reached us within the hour."</p>
+									<cite>Daniel, Sedan, 4 days</cite>
+								</blockquote>
+							</div>
+							<div class="oc-item">
+								<blockquote class="cr-quote">
+									<p>"The electric car was fully charged and the branch showed me the nearest fast chargers."</p>
+									<cite>Priya, Electric, 3 days</cite>
+								</blockquote>
+							</div>
+							<div class="oc-item">
+								<blockquote class="cr-quote">
+									<p>"Nine of us, one van, no mileage worries on a 900 km trip."</p>
+									<cite>Tomas, Van, 5 days</cite>
+								</blockquote>
+							</div>
+						</div>
+					</div>
+				</section><!-- #reviews end -->
+
+				<!-- Business
+				============================================= -->
+				<section id="business" class="section cr-band cr-band-dark dark">
+					<div class="container">
+						<div class="row g-5 sm:g-12 align-items-center">
+							<div class="lg:col-6">
+								<img class="cr-corp" src="demos/car-rental/images/car-rental-08.webp" alt="Two business travellers receiving car keys at a rental counter" width="1536" height="1024" loading="lazy">
+							</div>
+							<div class="lg:col-6">
+								<h2 class="cr-h2">Rentals for teams</h2>
+								<p class="cr-sub">One account for every driver. Monthly invoicing, a named account manager, and rates fixed for the year.</p>
+								<ul class="cr-list">
+									<li>Central billing with cost codes per trip</li>
+									<li>Priority pickup and guaranteed fleet at 20+ vehicles</li>
+									<li>Long-term leases from 30 days</li>
+								</ul>
+								<a href="mailto:business@canvasroute.com" id="cta-close" class="button cr-btn">Request a corporate quote</a>
+							</div>
+						</div>
+					</div>
+				</section><!-- #business end -->
+
+				<!-- App
+				============================================= -->
+				<section id="app" class="section cr-band">
+					<div class="container">
+						<div class="row g-5 sm:g-12 align-items-center">
+							<div class="lg:col-6 lg:order-2">
+								<img class="cr-corp" src="demos/car-rental/images/car-rental-09.webp" alt="Hand holding a phone beside a silver sedan on a coastal road" width="1536" height="1024" loading="lazy">
+							</div>
+							<div class="lg:col-6 lg:order-1">
+								<h2 class="cr-h2">Your keys, on your phone</h2>
+								<p class="cr-sub">Book in under a minute, unlock the car at the branch and extend your trip from the road. Route Club points show up instantly.</p>
+								<div class="cr-store">
+									<a href="#book" class="button cr-btn"><i class="bi-apple" aria-hidden="true"></i> App Store</a>
+									<a href="#book" class="button cr-btn"><i class="bi-google-play" aria-hidden="true"></i> Google Play</a>
+								</div>
+								<p class="cr-note cr-note-flush">Rated 4.7 from 18,300 app reviews.</p>
+							</div>
+						</div>
+					</div>
+				</section><!-- #app end -->
+
+			</div>
+		</section><!-- #content end -->
+
+		</main><!-- #main-content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="dark">
+			<div class="container">
+
+				<div class="footer-widgets-wrap">
+					<div class="row g-5 sm:g-12 align-items-center">
+						<div class="lg:col-7">
+							<img srcset="demos/car-rental/images/logo-dark.png, demos/car-rental/images/logo-dark@2x.png 2x" class="footer-logo" src="demos/car-rental/images/logo-dark@2x.png" alt="CanvasRoute Logo">
+							<p class="cr-foot-phone">0800 442 910</p>
+							<ul class="cr-flinks cr-flinks-row">
+								<li><a href="#fleet">Fleet</a></li>
+								<li><a href="#locations">Locations</a></li>
+								<li><a href="#club">Route Club</a></li>
+								<li><a href="mailto:hello@canvasroute.com">hello@canvasroute.com</a></li>
+							</ul>
+						</div>
+						<div class="lg:col-5">
+							<div class="cr-visit">
+								<h3>Visit a branch today</h3>
+								<p>Airport Terminal 1 is open 24 hours. Central Station until 11pm.</p>
+								<a href="#locations" class="button cr-btn-sm">Get directions</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<!-- Copyrights
+			============================================= -->
+			<div id="copyrights">
+				<div class="container">
+					Copyrights &copy; 2026 CanvasRoute. All rights reserved. Built with <a href="https://1.envato.market/c/1309643/480739/4415?u=https%3A%2F%2Fthemeforest.net%2Fcart%2Fconfigure_before_adding%2F9228123" target="_blank" rel="noopener">Canvas Template</a>
+				</div>
+			</div><!-- #copyrights end -->
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script>
+		document.addEventListener('DOMContentLoaded', function () {
+			var carousel = document.getElementById('oc-reviews');
+			if (!carousel) return;
+			var label = function () {
+				carousel.querySelectorAll('.owl-dot').forEach(function (dot, i) {
+					dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+				});
+			};
+			new MutationObserver(label).observe(carousel, { childList: true, subtree: true });
+			label();
+		});
+	</script>
+	<script src="demos/car-rental/js/foundation-interact-v1.js" defer></script>
+	<script src="demos/car-rental/js/foundation-demo-v4.js" defer></script>
+
+</body>
+</html>

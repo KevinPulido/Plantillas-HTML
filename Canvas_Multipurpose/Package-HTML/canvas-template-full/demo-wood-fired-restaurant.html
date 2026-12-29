@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="description" content="Wood-fired restaurant in Austin, Texas. Dinner cooked over post oak coals and a brick oven, a Long Table at $85 a guest, a private back room for 12 to 40. Reserve a table.">
+
+	<!-- Document Title
+	============================================= -->
+	<title>Lopez Brothers Wood Fire | Wood-Fired Restaurant in Austin, TX</title>
+
+	<meta property="og:title" content="Lopez Brothers Wood Fire | Wood-Fired Restaurant in Austin, TX">
+	<meta property="og:description" content="Everything here touches fire. Post oak coals, a hand-built brick oven and one long table in Austin.">
+	<meta property="og:type" content="restaurant">
+	<meta property="og:url" content="https://example.com/">
+	<meta property="og:image" content="demos/wood-fired-restaurant/images/wood-fired-restaurant-01.webp">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#120E0B">
+	<link rel="canonical" href="https://example.com/">
+	<link rel="icon" href="https://canvasbuilder.co/canvashtml/favicon.png">
+
+	<!-- Font Imports -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap">
+
+	<!-- Core Style -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<!-- Niche Demo Style -->
+	<link rel="stylesheet" href="demos/wood-fired-restaurant/wood-fired-restaurant.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="css/custom.css">
+
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Restaurant",
+			"name": "Lopez Brothers Wood Fire",
+			"servesCuisine": "Wood-fired, live fire cooking",
+			"priceRange": "$$$",
+			"address": {
+				"@type": "PostalAddress",
+				"addressLocality": "Austin",
+				"addressRegion": "TX",
+				"addressCountry": "US"
+			},
+			"openingHours": ["Tu-Th 17:00-22:00", "Fr-Sa 17:00-23:00", "Su 16:30-21:00"],
+			"url": "https://example.com/"
+		}
+	</script>
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "FAQPage",
+			"mainEntity": [{
+					"@type": "Question",
+					"name": "Do you take walk-ins?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Yes. The fire counter keeps eight seats for walk-ins, with no minimum."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "How many does the back room seat?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "The back room seats 12 to 40, with set menus from $95 a guest."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Do you cook for vegetarians?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Yes. Coal-roasted cauliflower, sweet potato, flatbread and elote all come off the same fire."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Can I book the Long Table for a birthday?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Yes. The Long Table suits birthdays of six or more at $85 a guest."
+					}
+				}
+			]
+		}
+	</script>
+</head>
+
+<body class="stretched">
+
+	<a class="visually-hidden-focusable" href="#cb-main">Skip to content</a>
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+		<!-- Menu Panel
+		============================================= -->
+		<dialog class="drawer drawer-end lb-panel dark drawer-sheet" tabindex="-1" id="lbMenu" aria-labelledby="lbMenuLabel">
+			<div class="drawer-header">
+				<h2 class="lb-panel-title" id="lbMenuLabel">Menu</h2>
+				<button type="button" class="btn-close fg-white" data-bs-dismiss="drawer" aria-label="Close"></button>
+			</div>
+			<div class="drawer-body">
+				<nav aria-label="Main navigation">
+					<ul class="lb-panel-links">
+						<li><a href="#menu" data-bs-dismiss="drawer">Dishes</a></li>
+						<li><a href="#dine" data-bs-dismiss="drawer">Ways to dine</a></li>
+						<li><a href="#fire" data-bs-dismiss="drawer">The fire</a></li>
+						<li><a href="#private" data-bs-dismiss="drawer">Private dining</a></li>
+						<li><a href="#gallery" data-bs-dismiss="drawer">Gallery</a></li>
+						<li><a href="#reserve" data-bs-dismiss="drawer">Hours and booking</a></li>
+					</ul>
+				</nav>
+				<p class="lb-panel-hours">Tuesday to Thursday 5 to 10. Friday and Saturday 5 to 11. Sunday 4:30 to 9.</p>
+				<p class="lb-panel-city">Austin, Texas</p>
+				<a class="lb-btn" href="#reserve" data-bs-dismiss="drawer">Reserve a table</a>
+			</div>
+		</dialog><!-- #lbMenu end -->
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="transparent-header dark" data-sticky-shrink="false">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+
+						<!-- Logo
+						============================================= -->
+						<div id="logo">
+							<a href="#home" class="lb-wordmark"><span class="logo-name">Lopez Brothers</span><span class="logo-sub">Wood Fire</span></a>
+						</div><!-- #logo end -->
+
+						<div class="header-misc lb-header-misc">
+							<a class="lb-btn-ghost" href="#reserve">Reserve</a>
+							<button class="lb-menu-btn" type="button" data-bs-toggle="drawer" data-bs-target="#lbMenu" aria-controls="lbMenu" aria-label="Open menu"><span></span><span></span></button>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<!-- Hero
+		============================================= -->
+		<section id="home" class="lb-hero include-header dark min-vh-100 d-flex align-items-end" aria-label="Introduction">
+			<div class="hero-media" aria-hidden="true"><img class="lb-hero-bg hero-bg" src="demos/wood-fired-restaurant/images/wood-fired-restaurant-01.webp" alt="" width="1536" height="1024" fetchpriority="high"></div>
+			<div class="lb-hero-scrim"></div>
+			<div class="container lb-hero-grid">
+				<div class="lb-hero-copy">
+					<p class="lb-time"><span class="lb-time-t">4:30</span><i class="lb-rule" aria-hidden="true"></i><em>The fire is lit</em></p>
+					<h1 class="lb-display"><span>Everything</span> <span>here touches</span> <span>fire.</span></h1>
+					<p class="lb-lead">Post oak coals, a hand-built brick oven and one long table in Austin. Dinner from five, six nights a week.</p>
+					<div class="lb-actions">
+						<a class="lb-btn" id="cta-hero" href="#reserve">Reserve a table</a>
+						<a class="lb-link" href="#menu">See what comes off the fire</a>
+					</div>
+				</div>
+				<figure class="lb-inset hero-inset">
+					<img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-02.webp" alt="Hands in leather gloves turning a ribeye on the grill grate over coals" width="1024" height="1536" fetchpriority="high">
+					<figcaption>Post oak, turned by hand.</figcaption>
+				</figure>
+			</div>
+		</section><!-- #home end -->
+
+		<main id="main-content">
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap p-0" id="cb-main">
+
+				<!-- Welcome
+				============================================= -->
+				<section id="welcome" class="lb-band lb-welcome dark">
+					<div class="container">
+						<p class="lb-time"><span class="lb-time-t">5:00</span><i class="lb-rule" aria-hidden="true"></i><em>Doors open</em></p>
+						<h2 class="lb-h1">Two brothers.<br>One oven.</h2>
+						<p class="lb-quote lb-muted">No gas on the line, no shortcuts.</p>
+						<div class="welcome-row">
+							<div class="welcome-copy">
+								<p>Lopez Brothers is built around one idea: cook everything over post oak and live oak, and let the fire do the talking. A brick oven we run at nine hundred degrees. A grill you can feel from your seat. A long table for everyone you brought.</p>
+								<p class="lb-sign"><i class="lb-rule" aria-hidden="true"></i>The Lopez brothers</p>
+							</div>
+							<div class="lb-fig">
+								<p class="lb-fig-num"><span class="fact">900&deg;</span></p>
+								<p class="lb-fig-cap">The brick oven, run daily.</p>
+							</div>
+						</div>
+					</div>
+				</section><!-- #welcome end -->
+
+				<!-- Menu
+				============================================= -->
+				<section id="menu" class="lb-band lb-band-2 lb-menu dark">
+					<div class="lb-menu-grid">
+						<figure class="lb-menu-photo">
+							<img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-03.webp" alt="A seared ribeye resting on a metal grate in smoke" width="1024" height="1536" loading="lazy">
+							<figcaption>Post oak ribeye, sixteen ounces.</figcaption>
+						</figure>
+						<div class="lb-menu-board">
+							<p class="lb-time"><span class="lb-time-t">5:30</span><i class="lb-rule" aria-hidden="true"></i><em>First plates</em></p>
+							<h2 class="lb-h2">What comes off the fire</h2>
+							<div class="lb-board">
+								<div class="lb-board-col">
+									<h3 class="lb-board-title">To start</h3>
+									<ul class="lb-rows">
+										<li>
+											<div><strong>Ember-roasted oysters</strong><span>Chile butter and lime</span></div><b>18</b>
+										</li>
+										<li>
+											<div><strong>Blistered flatbread</strong><span>Cultured butter and smoked salt</span></div><b>9</b>
+										</li>
+										<li>
+											<div><strong>Queso fundido</strong><span>Chorizo and hot tortillas</span></div><b>16</b>
+										</li>
+									</ul>
+									<h3 class="lb-board-title">From the oven</h3>
+									<ul class="lb-rows">
+										<li>
+											<div><strong>Whole red snapper roasted over embers</strong><span>Charred lemon</span></div><b>54</b>
+										</li>
+										<li>
+											<div><strong>Half chicken</strong><span>Adobo and pickled shallots</span></div><b>32</b>
+										</li>
+										<li>
+											<div><strong>Coal-roasted cauliflower</strong><span>Tahini and dukkah</span></div><b>26</b>
+										</li>
+									</ul>
+								</div>
+								<div class="lb-board-col">
+									<h3 class="lb-board-title">Off the grill</h3>
+									<ul class="lb-rows">
+										<li>
+											<div><strong>Post oak ribeye</strong><span>Bone-marrow chimichurri</span></div><b>64</b>
+										</li>
+										<li>
+											<div><strong>Grilled hanger steak</strong><span>Charred onion and salsa negra</span></div><b>38</b>
+										</li>
+										<li>
+											<div><strong>Lamb chops</strong><span>Mint and jalape&ntilde;o</span></div><b>46</b>
+										</li>
+									</ul>
+									<h3 class="lb-board-title">Sides and sweets</h3>
+									<ul class="lb-rows">
+										<li>
+											<div><strong>Coal-roasted sweet potato</strong><span>Brown butter</span></div><b>11</b>
+										</li>
+										<li>
+											<div><strong>Elote</strong><span>Cotija and lime</span></div><b>10</b>
+										</li>
+										<li>
+											<div><strong>Burnt-honey flan</strong></div><b>12</b>
+										</li>
+										<li>
+											<div><strong>Smoked pecan tart</strong></div><b>12</b>
+										</li>
+									</ul>
+								</div>
+							</div>
+							<p class="lb-note">The fish for two changes with the market. Ask what came in this morning. Prices before tax.</p>
+							<a class="lb-link" href="#reserve">Reserve for dinner</a>
+						</div>
+					</div>
+				</section><!-- #menu end -->
+
+				<!-- Ways to Dine
+				============================================= -->
+				<section id="dine" class="lb-band lb-ash">
+					<div class="container lb-dine-grid">
+						<div class="lb-dine-table">
+							<p class="lb-time"><span class="lb-time-t">6:00</span><i class="lb-rule" aria-hidden="true"></i><em>Pick your evening</em></p>
+							<h2 class="lb-h2">Three ways to pull up a chair</h2>
+							<ul class="lb-dine-rows">
+								<li>
+									<div>
+										<h3 class="lb-dine-title">The Fire Counter</h3>
+										<p>Eight seats at the grill, close enough to feel it. Walk-ins welcome, no minimum.</p><a class="lb-link" href="#reserve">Book the counter</a>
+									</div>
+									<b>Walk-in</b>
+								</li>
+								<li>
+									<div>
+										<h3 class="lb-dine-title">The Dining Room</h3>
+										<p>A la carte. Share plates, steaks and the whole fish, tables of two to six.</p><a class="lb-link" href="#reserve">Book a table</a>
+									</div>
+									<b>From $9</b>
+								</li>
+								<li>
+									<div>
+										<h3 class="lb-dine-title">The Long Table</h3>
+										<p>Family-style for the whole table: oven bread, two fire-cooked mains, sides and dessert. Seatings at 5:30 and 8:00.</p><a class="lb-link" href="#reserve">Book the Long Table</a>
+									</div>
+									<b>$85 per guest</b>
+								</li>
+							</ul>
+						</div>
+						<figure class="lb-dine-photo">
+							<img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-04.webp" alt="A long timber table at night lit by candles" width="1024" height="1536" loading="lazy">
+							<figcaption>The Long Table, set for twelve.</figcaption>
+						</figure>
+					</div>
+				</section><!-- #dine end -->
+
+				<!-- Brothers
+				============================================= -->
+				<section id="brothers" class="lb-band lb-brothers dark">
+					<div class="container">
+						<p class="lb-time"><span class="lb-time-t">6:30</span><i class="lb-rule" aria-hidden="true"></i><em>The brothers at the pit</em></p>
+						<div class="lb-brothers-grid">
+							<figure class="lb-brothers-photo">
+								<img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-05.webp" alt="A cook in a dark apron half-lit by glowing coals" width="1024" height="1536" loading="lazy">
+							</figure>
+							<div class="lb-brothers-copy">
+								<blockquote class="lb-pull">Gas gives you heat. Oak gives you a reason to wait for dinner.</blockquote>
+								<p class="lb-attr">The Lopez brothers</p>
+								<ul class="lb-ledger">
+									<li>Fire lit at 4:30 daily</li>
+									<li>Fed by hand until the last table leaves</li>
+									<li>Every log split here</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section><!-- #brothers end -->
+
+				<!-- The Fire
+				============================================= -->
+				<section id="fire" class="lb-band lb-band-2 lb-fire dark">
+					<div class="container lb-fire-grid">
+						<div class="lb-fire-pin">
+							<p class="lb-time"><span class="lb-time-t">7:00</span><i class="lb-rule" aria-hidden="true"></i><em>The fire, in four things</em></p>
+							<h2 class="lb-h2">What goes in the coals</h2>
+							<p class="lb-lead lb-muted">Four things come through the door every day. Everything else is fire.</p>
+							<figure>
+								<img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-06.webp" alt="Split oak logs stacked beside the brick oven" width="1024" height="1536" loading="lazy">
+								<figcaption>Post oak, seasoned eighteen months.</figcaption>
+							</figure>
+						</div>
+						<ul class="lb-fire-list">
+							<li>
+								<h3 class="lb-h3">Post oak</h3>
+								<p>Cut and seasoned for eighteen months. It burns clean and sweet, and it is the only wood we cook with.</p>
+							</li>
+							<li>
+								<h3 class="lb-h3">Beef from Texas ranches</h3>
+								<p>Aged thirty days in our cooler, cut by hand each morning.</p>
+							</li>
+							<li>
+								<h3 class="lb-h3">Gulf fish, whole</h3>
+								<p>Delivered whole, scaled and roasted on the embers, head on.</p>
+							</li>
+							<li>
+								<h3 class="lb-h3">Masa made every morning</h3>
+								<p>Corn ground in-house for tortillas and the flatbread dough.</p>
+							</li>
+						</ul>
+					</div>
+				</section><!-- #fire end -->
+
+				<!-- Bar
+				============================================= -->
+				<section id="bar" class="lb-bar dark">
+					<img class="lb-bar-bg" src="demos/wood-fired-restaurant/images/wood-fired-restaurant-07.webp" alt="The lit back bar with rows of mezcal and whiskey bottles" width="1536" height="1024" loading="lazy">
+					<div class="lb-bar-scrim"></div>
+					<div class="container lb-bar-inner">
+						<div>
+							<p class="lb-time"><span class="lb-time-t">7:45</span><i class="lb-rule" aria-hidden="true"></i><em>The bar</em></p>
+							<h2 class="lb-h1">Mezcal, whiskey and something cold</h2>
+						</div>
+						<ul class="lb-points">
+							<li><b>15</b><span>Smoked old fashioned, oak-aged bourbon</span></li>
+							<li><b>22</b><span>Mezcal flight, three pours</span></li>
+							<li><b>14</b><span>Charred pineapple margarita</span></li>
+							<li><b>9</b><span>Ranch water, lime and Topo Chico</span></li>
+						</ul>
+					</div>
+				</section><!-- #bar end -->
+
+				<!-- Private Dining
+				============================================= -->
+				<section id="private" class="lb-band lb-private dark">
+					<div class="container lb-private-grid">
+						<div class="lb-private-copy">
+							<p class="lb-time"><span class="lb-time-t">8:15</span><i class="lb-rule" aria-hidden="true"></i><em>The back room</em></p>
+							<h2 class="lb-h2">The back room holds forty. The fire is in view.</h2>
+							<p>A private room with exposed beams and a long timber table, opening onto the main fire. Twelve friends or forty guests, a set menu cooked over the same coals as the dining room, and a host who stays with you all night.</p>
+							<ul class="lb-ledger">
+								<li>Seats 12 to 40</li>
+								<li>Set menus from $95 a guest</li>
+								<li>Book two to six weeks ahead</li>
+							</ul>
+							<a class="lb-btn" id="cta-private" href="#reserve">Ask about the back room</a>
+						</div>
+						<div class="lb-private-photos">
+							<img class="lb-private-up" src="demos/wood-fired-restaurant/images/wood-fired-restaurant-08.webp" alt="The private dining room with exposed beams and a candlelit table" width="1536" height="1024" loading="lazy">
+							<figure class="lb-private-low">
+								<img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-09.webp" alt="A room with reclaimed wood walls and wooden chairs" width="1536" height="1024" loading="lazy">
+								<figcaption>Reclaimed wood on every wall.</figcaption>
+							</figure>
+						</div>
+					</div>
+				</section><!-- #private end -->
+
+				<!-- Gallery
+				============================================= -->
+				<section id="gallery" class="lb-band lb-band-2 lb-gallery dark">
+					<div class="container">
+						<p class="lb-time"><span class="lb-time-t">9:00</span><i class="lb-rule" aria-hidden="true"></i><em>After dark</em></p>
+						<h2 class="lb-h2">After dark at Lopez Brothers</h2>
+						<div class="lb-masonry" data-ix="focus-gallery" data-cx="focus-gallery">
+							<div class="lb-mcol">
+								<figure><a class="lb-tile lb-r45" href="demos/wood-fired-restaurant/images/wood-fired-restaurant-10.webp" data-lightbox="image" title="Flatbread leaving the oven"><img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-10.webp" alt="Flatbread sliding out of the brick oven on a peel" width="1024" height="1536" loading="lazy"></a>
+									<figcaption><span>01</span>Flatbread leaving the oven</figcaption>
+								</figure>
+								<figure><a class="lb-tile lb-r32" href="demos/wood-fired-restaurant/images/wood-fired-restaurant-11.webp" data-lightbox="image" title="The patio table in spring"><img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-11.webp" alt="A patio table set with plates and wildflowers" width="1024" height="1536" loading="lazy"></a>
+									<figcaption><span>04</span>The patio table in spring</figcaption>
+								</figure>
+								<figure><a class="lb-tile lb-r32" href="demos/wood-fired-restaurant/images/wood-fired-restaurant-12.webp" data-lightbox="image" title="Embers, close"><img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-12.webp" alt="Glowing orange embers and white ash" width="1536" height="1024" loading="lazy"></a>
+									<figcaption><span>07</span>Embers, close</figcaption>
+								</figure>
+							</div>
+							<div class="lb-mcol lb-mcol-mid">
+								<figure><a class="lb-tile lb-r32" href="demos/wood-fired-restaurant/images/wood-fired-restaurant-13.webp" data-lightbox="image" title="The dining room at eight"><img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-13.webp" alt="The dining room at night with leather booths" width="1536" height="1024" loading="lazy"></a>
+									<figcaption><span>02</span>The dining room at eight</figcaption>
+								</figure>
+								<figure><a class="lb-tile lb-r45" href="demos/wood-fired-restaurant/images/wood-fired-restaurant-14.webp" data-lightbox="image" title="A whole snapper over the embers"><img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-14.webp" alt="A whole snapper roasting on the embers" width="1024" height="1536" loading="lazy"></a>
+									<figcaption><span>05</span>A whole snapper over the embers</figcaption>
+								</figure>
+							</div>
+							<div class="lb-mcol">
+								<figure><a class="lb-tile lb-r32" href="demos/wood-fired-restaurant/images/wood-fired-restaurant-15.webp" data-lightbox="image" title="Peppers blistering in cast iron"><img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-15.webp" alt="Peppers blistering in a cast iron pan" width="1536" height="1024" loading="lazy"></a>
+									<figcaption><span>03</span>Peppers blistering in cast iron</figcaption>
+								</figure>
+								<figure><a class="lb-tile lb-r32" href="demos/wood-fired-restaurant/images/wood-fired-restaurant-16.webp" data-lightbox="image" title="The first round"><img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-16.webp" alt="A hand lifting an amber cocktail from a tray" width="1536" height="1024" loading="lazy"></a>
+									<figcaption><span>06</span>The first round</figcaption>
+								</figure>
+								<figure><a class="lb-tile lb-r45" href="demos/wood-fired-restaurant/images/wood-fired-restaurant-17.webp" data-lightbox="image" title="The pass at nine"><img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-17.webp" alt="Plates lined up on the pass under a heat lamp" width="1024" height="1536" loading="lazy"></a>
+									<figcaption><span>08</span>The pass at nine</figcaption>
+								</figure>
+							</div>
+						</div>
+					</div>
+				</section><!-- #gallery end -->
+
+				<!-- Guest Notes
+				============================================= -->
+				<section id="notes" class="lb-band lb-notes dark">
+					<div class="container">
+						<p class="lb-time"><span class="lb-time-t">9:30</span><i class="lb-rule" aria-hidden="true"></i><em>What the table says</em></p>
+						<h2 class="lb-h2">What the table says</h2>
+						<blockquote class="lb-pull lb-pull-sm">We came for the fire and stayed for the fish. Three hours and nobody checked a phone.</blockquote>
+						<p class="lb-attr">Marisol, anniversary dinner</p>
+						<p class="lb-hint">Drag or scroll</p>
+					</div>
+					<div class="lb-rail" tabindex="0" aria-label="Guest notes">
+						<article>
+							<p>The back room was exactly right for forty of my father's friends.</p><b>Daniel, sixtieth birthday</b>
+						</article>
+						<article>
+							<p>The ribeye alone is worth the drive.</p><b>Priya, Friday date night</b>
+						</article>
+						<article>
+							<p>Sat at the counter without a booking and watched the whole thing.</p><b>Tom, walk-in</b>
+						</article>
+						<article>
+							<p>The Long Table made planning dinner for ten effortless.</p><b>Ana, family reunion</b>
+						</article>
+					</div>
+				</section><!-- #notes end -->
+
+				<!-- Reserve
+				============================================= -->
+				<section id="reserve" class="lb-band lb-band-2 lb-reserve dark">
+					<div class="container">
+						<p class="lb-time"><span class="lb-time-t">10:00</span><i class="lb-rule" aria-hidden="true"></i><em>Tomorrow's table</em></p>
+						<h2 class="lb-h1">Save a seat<br>by the fire.</h2>
+						<div class="lb-reserve-grid">
+							<div class="lb-panel-card form-widget" data-alert-type="inline" data-demo="estimate" data-demo-currency="USD" data-demo-locale="en-US">
+								<div class="form-result"></div>
+								<form class="mb-0" id="template-contactform" name="template-contactform" action="include/form.php" method="post">
+									<div class="form-process">
+										<div class="css3-spinner">
+											<div class="css3-spinner-scaler"></div>
+										</div>
+									</div>
+									<input type="hidden" name="template" value="text">
+									<input type="hidden" name="subject" value="New table request">
+									<input type="hidden" name="replyto" value="template-contactform-contact,template-contactform-name">
+									<div class="lb-fields">
+										<div class="cnvs-form-group lb-f-party">
+											<label for="template-contactform-party">Party size</label>
+											<div class="lb-stepper">
+												<button type="button" data-demo-step="guests" data-demo-by="-1" aria-label="One fewer guest">&minus;</button>
+												<input type="number" id="template-contactform-party" name="template-contactform-party" class="form-control" min="1" max="12" value="4" data-demo-in="guests">
+												<button type="button" data-demo-step="guests" data-demo-by="1" aria-label="One more guest">+</button>
+											</div>
+										</div>
+										<div class="cnvs-form-group lb-f-date">
+											<label for="template-contactform-date">Date</label>
+											<input type="date" id="template-contactform-date" name="template-contactform-date" class="form-control">
+										</div>
+									</div>
+									<fieldset class="lb-chips">
+										<legend>Time</legend>
+										<label for="template-contactform-time-1" class="btn-check"><input type="radio" name="template-contactform-time" id="template-contactform-time-1" value="5:00">5:00</label>
+										<label for="template-contactform-time-2" class="btn-check"><input type="radio" name="template-contactform-time" id="template-contactform-time-2" value="5:45">5:45</label>
+										<label for="template-contactform-time-3" class="btn-check"><input type="radio" name="template-contactform-time" id="template-contactform-time-3" value="6:30">6:30</label>
+										<label for="template-contactform-time-4" class="btn-check"><input type="radio" name="template-contactform-time" id="template-contactform-time-4" value="7:15" checked>7:15</label>
+										<label for="template-contactform-time-5" class="btn-check"><input type="radio" name="template-contactform-time" id="template-contactform-time-5" value="8:00">8:00</label>
+										<label for="template-contactform-time-6" class="btn-check"><input type="radio" name="template-contactform-time" id="template-contactform-time-6" value="8:45">8:45</label>
+									</fieldset>
+									<div class="form-field lb-switch">
+										<div class="switch"><input type="checkbox" role="switch" id="template-contactform-long" name="template-contactform-long" value="Long Table" data-demo-in="longtable" switch></div>
+										<label for="template-contactform-long">The Long Table, $85 a guest</label>
+									</div>
+									<p class="lb-result" data-demo-result aria-live="polite">
+										Table for <span data-demo-out="guests" data-demo-calc="guests" data-demo-format="int">4</span>.
+										<span data-demo-if="guests<7">The dining room.</span>
+										<span data-demo-if="guests>=7">Parties of 7 or more sit in the back room, set menus from $95 a guest. <a href="#private">See the back room</a>.</span>
+										<span data-demo-if="longtable">Long Table total: <span data-demo-out="total" data-demo-calc="guests*85" data-demo-format="currency">$340</span> before tax and drinks.</span>
+									</p>
+									<div class="lb-fields">
+										<div class="cnvs-form-group"><label for="template-contactform-name">Name <small>*</small></label><input type="text" id="template-contactform-name" name="template-contactform-name" class="form-control required"></div>
+										<div class="cnvs-form-group"><label for="template-contactform-contact">Email or phone <small>*</small></label><input type="text" id="template-contactform-contact" name="template-contactform-contact" class="form-control required"></div>
+									</div>
+									<div class="cnvs-form-group"><label for="template-contactform-notes">Allergies, occasion</label><textarea id="template-contactform-notes" name="template-contactform-notes" class="form-control" rows="3"></textarea></div>
+									<button class="lb-btn" id="cta-close" type="submit" name="template-contactform-submit">Request this table</button>
+									<p class="lb-note">We confirm by text or email, usually within the hour. This is a request, not a live availability check.</p>
+									<div class="d-none">
+										<input type="text" id="template-contactform-botcheck" name="template-contactform-botcheck" value="" tabindex="-1" autocomplete="off">
+									</div>
+									<input type="hidden" name="prefix" value="template-contactform-">
+								</form>
+							</div>
+							<div class="lb-hours">
+								<h3 class="lb-h3">Hours</h3>
+								<ul class="lb-rows lb-hours-rows">
+									<li>
+										<div><strong>Monday</strong></div><b>Closed</b>
+									</li>
+									<li>
+										<div><strong>Tuesday to Thursday</strong></div><b>5:00 to 10:00</b>
+									</li>
+									<li>
+										<div><strong>Friday and Saturday</strong></div><b>5:00 to 11:00</b>
+									</li>
+									<li>
+										<div><strong>Sunday supper</strong></div><b>4:30 to 9:00</b>
+									</li>
+								</ul>
+								<p class="lb-note">The fire is lit at 4:30 every day we are open. Walk-ins welcome at the fire counter.</p>
+							</div>
+						</div>
+						<div class="lb-know">
+							<div>
+								<h3 class="lb-h3">Do you take walk-ins?</h3>
+								<p>Yes. The fire counter keeps eight seats for walk-ins, with no minimum.</p>
+							</div>
+							<div>
+								<h3 class="lb-h3">How many does the back room seat?</h3>
+								<p>Twelve to forty, with set menus from $95 a guest.</p>
+							</div>
+							<div>
+								<h3 class="lb-h3">Do you cook for vegetarians?</h3>
+								<p>Yes. Cauliflower, sweet potato, flatbread and elote all come off the same fire.</p>
+							</div>
+							<div>
+								<h3 class="lb-h3">Can I book the Long Table for a birthday?</h3>
+								<p>Yes. It suits birthdays of six or more, family-style at $85 a guest.</p>
+							</div>
+						</div>
+					</div>
+				</section><!-- #reserve end -->
+
+			</div>
+		</section><!-- #content end -->
+
+		</main><!-- #main-content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="lb-footer dark">
+			<div class="lb-foot-photo">
+				<img src="demos/wood-fired-restaurant/images/wood-fired-restaurant-18.webp" alt="The terrace at night under string lights" width="1536" height="1024" loading="lazy">
+				<div class="lb-foot-scrim"></div>
+				<div class="container">
+					<p class="lb-h1">The last coal goes out at ten.</p>
+				</div>
+			</div>
+			<div class="lb-foot-strip">
+				<div class="container">
+					<div class="footer-widgets-wrap lb-foot-cols">
+						<div>
+							<p class="lb-h3">Lopez Brothers Wood Fire</p>
+							<p class="lb-small">Austin, Texas</p>
+						</div>
+						<p class="lb-small lb-muted">Tuesday to Thursday 5 to 10, Friday and Saturday 5 to 11, Sunday 4:30 to 9, Monday closed.</p>
+						<ul class="lb-foot-links">
+							<li><a href="#menu">Dishes</a></li>
+							<li><a href="#dine">Ways to dine</a></li>
+							<li><a href="#fire">The fire</a></li>
+							<li><a href="#private">Private dining</a></li>
+							<li><a href="#gallery">Gallery</a></li>
+							<li><a href="#reserve">Hours and booking</a></li>
+						</ul>
+						<div><a class="lb-link" href="https://instagram.com/">Instagram</a><br><a class="lb-btn" href="#reserve">Reserve a table</a></div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Copyrights
+			============================================= -->
+			<div id="copyrights">
+				<div class="container">
+					Copyrights &copy; 2026 Lopez Brothers Wood Fire. Built with <a href="https://1.envato.market/c/1309643/480739/4415?u=https%3A%2F%2Fthemeforest.net%2Fcart%2Fconfigure_before_adding%2F9228123" target="_blank" rel="noopener">Canvas Template</a>
+				</div>
+			</div><!-- #copyrights end -->
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script src="demos/wood-fired-restaurant/js/foundation-demo-v4.js" defer></script>
+	<script src="demos/wood-fired-restaurant/js/foundation-interact-v1.js" defer></script>
+
+</body>
+</html>

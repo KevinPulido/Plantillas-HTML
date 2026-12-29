@@ -1,0 +1,43 @@
+:root {
+	color-scheme: light;
+	--shadow-strength: 1;
+	--#{$prefix}link-color: var(--#{$cnvs-prefix}themecolor);
+	--#{$prefix}link-hover-color: var(--#{$cnvs-prefix}heading-color);
+	--fg-body: light-dark(#{$gray-900}, #{$gray-300});
+	--bg-body: light-dark(#{$white}, #{$gray-900});
+	--border-color: light-dark(#{$gray-300}, #{$gray-700});
+	--code-color: light-dark(#d63384, #e685b5);
+	--code-font-size: .875em;
+	--font-mono: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+	--fg-2: light-dark(rgba(#{to-rgb($gray-900)}, .75), rgba(#{to-rgb($gray-300)}, .75));
+	--#{$prefix}body-color: light-dark(#{$bs5-body-color}, #{$gray-300});
+	--#{$prefix}body-bg: light-dark(#{$bs5-body-bg}, #{$gray-900});
+	--border-color-translucent: light-dark(rgba(#{to-rgb($black)}, .175), rgba(#{to-rgb($white)}, .15));
+	--btn-input-gap: 0;
+	--btn-input-sm-gap: 0;
+	--btn-input-lg-gap: 0;
+	--btn-input-min-height: auto;
+	--btn-input-sm-min-height: auto;
+	--btn-input-lg-min-height: auto;
+	--btn-input-border-radius: .375rem;
+	--btn-input-sm-padding-x: .5rem;
+	--btn-input-sm-border-radius: .25rem;
+	--btn-input-lg-font-size: 1.25rem;
+	--btn-input-lg-border-radius: .5rem;
+}
+
+:root[data-bs-theme="dark"] {
+	color-scheme: dark;
+	--shadow-strength: 2.4;
+}
+
+.drawer {
+	--drawer-backdrop-bg: rgb(0 0 0 / 50%);
+	--drawer-backdrop-blur: 0;
+}
+
+.drawer-sheet {
+	--drawer-inset: 0;
+	--drawer-border-radius: 0;
+	--drawer-box-shadow: none;
+}

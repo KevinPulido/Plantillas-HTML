@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+
+	<meta charset="UTF-8">
+	<meta http-equiv="x-ua-compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="description" content="CanvasPearl serves hand-crafted bubble teas, matcha series, fruit teas &amp; taro drinks sourced from Taiwan, Japan and China. Visit our cafe, book event catering, or join Pearl Rewards.">
+
+	<!-- Font Imports
+	============================================= -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&amp;family=Karla:wght@400;600;700&amp;display=swap" rel="stylesheet">
+
+	<!-- Core Style
+	============================================= -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<!-- Demo Specific Stylesheet -->
+	<link rel="stylesheet" href="demos/bubble-tea/bubble-tea.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="css/custom.css">
+
+	<!-- Document Title
+	============================================= -->
+	<title>CanvasPearl - Artisan Bubble Tea &amp; Tea Shop | Canvas</title>
+
+	<meta name="robots" content="index, follow, max-image-preview:large">
+	<meta name="theme-color" content="#3A9E8A">
+	<link rel="canonical" href="demo-bubble-tea.html">
+
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Canvas">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:url" content="demo-bubble-tea.html">
+	<meta property="og:title" content="CanvasPearl - Artisan Bubble Tea &amp; Tea Shop | Canvas">
+	<meta property="og:description" content="Hand-crafted bubble teas and premium loose-leaf teas sourced from the finest gardens in Taiwan, Japan and China.">
+	<meta property="og:image" content="demos/bubble-tea/images/dccfdb70f32caf98.webp">
+
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="CanvasPearl - Artisan Bubble Tea &amp; Tea Shop | Canvas">
+	<meta name="twitter:description" content="Hand-crafted bubble teas and premium loose-leaf teas sourced from the finest gardens in Taiwan, Japan and China.">
+	<meta name="twitter:image" content="demos/bubble-tea/images/dccfdb70f32caf98.webp">
+
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "FoodEstablishment",
+	"name": "CanvasPearl",
+	"description": "Artisan bubble tea and tea shop serving hand-crafted drinks sourced from Taiwan, Japan and China.",
+	"url": "demo-bubble-tea.html",
+	"servesCuisine": ["Bubble Tea", "Asian Tea"],
+	"priceRange": "$$",
+	"address": {
+		"@type": "PostalAddress",
+		"streetAddress": "12 Jade Lane",
+		"addressLocality": "San Francisco",
+		"addressRegion": "CA",
+		"postalCode": "94103",
+		"addressCountry": "US"
+	},
+	"openingHours": ["Mo-Fr 09:00-21:00", "Sa-Su 10:00-22:00"],
+	"telephone": "+1-415-555-0198",
+	"image": "demos/bubble-tea/images/dccfdb70f32caf98.webp"
+}
+	</script>
+
+</head>
+
+<body class="stretched">
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="transparent-header dark" data-sticky-class="not-dark" data-responsive-class="not-dark">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+
+						<!-- Logo
+						============================================= -->
+						<div id="logo">
+							<a href="demo-bubble-tea.html">
+								<img class="logo-default" srcset="demos/bubble-tea/images/logo.png, demos/bubble-tea/images/logo@2x.png 2x" src="demos/bubble-tea/images/logo@2x.png" alt="CanvasPearl Logo">
+								<img class="logo-dark" srcset="demos/bubble-tea/images/logo-dark.png, demos/bubble-tea/images/logo-dark@2x.png 2x" src="demos/bubble-tea/images/logo-dark@2x.png" alt="CanvasPearl Logo">
+							</a>
+						</div><!-- #logo end -->
+
+						<div class="primary-menu-trigger">
+							<button class="cnvs-hamburger" type="button" title="Open Mobile Menu" aria-label="Open Mobile Menu">
+								<span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+							</button>
+						</div>
+
+						<div class="header-misc">
+							<a href="#menu" class="cp-btn-primary">View Menu</a>
+						</div>
+
+						<!-- Primary Navigation
+						============================================= -->
+						<nav class="primary-menu" aria-label="Main navigation">
+							<ul class="menu-container">
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#menu"><div>Menu</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#customize"><div>Customize</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#loyalty"><div>Loyalty</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#origins"><div>Our Story</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#cafe"><div>Visit</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#catering"><div>Catering</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#franchise"><div>Franchise</div></a></li>
+							</ul>
+						</nav><!-- #primary-menu end -->
+
+					</div>
+				</div>
+			</div>
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<!-- Hero
+		============================================= -->
+		<section id="home" class="cp-hero include-header">
+			<div class="cp-hero-bg" style="background-image: url('demos/bubble-tea/images/dccfdb70f32caf98.webp');"></div>
+			<div class="cp-hero-scrim"></div>
+			<div class="cp-hero-inner mx-auto" data-animate="fadeInUp">
+				<span class="cp-hero-eyebrow">Est. 2016 &mdash; Sourced from Asia</span>
+				<h1>Every Sip Tells a Story</h1>
+				<p>Hand-crafted bubble teas and rare loose-leaf brews, sourced from the high-mountain gardens of Taiwan, Japan and China, made to order with your perfect sweetness and ice.</p>
+				<div class="cp-hero-btns">
+					<a href="#menu" class="cp-btn-primary"><i class="bi-cup-straw"></i> Explore Our Menu</a>
+					<a href="#loyalty" class="cp-btn-ghost"><i class="bi-star"></i> Join Pearl Rewards</a>
+				</div>
+			</div>
+			<div class="cp-scroll-hint">
+				<span>Scroll</span>
+				<i class="bi-arrow-down"></i>
+			</div>
+		</section><!-- #home end -->
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap">
+
+				<!-- Menu
+				============================================= -->
+				<section id="menu" class="section cp-menu-section">
+					<div class="container">
+
+						<div class="text-center mb-12" data-animate="fadeInUp">
+							<span class="cp-label">Our Drinks</span>
+							<h2 class="cp-section-title">The Full Menu</h2>
+							<p class="cp-section-sub mx-auto">Six series of handcrafted drinks, each made to your exact preference. Explore classic milk teas, vibrant fruit teas, and our beloved seasonal specials.</p>
+						</div>
+
+						<div class="cp-menu-tabs" data-animate="fadeInUp" data-delay="100">
+							<button class="cp-tab active" type="button">All Drinks</button>
+							<button class="cp-tab" type="button">Classic Milk Tea</button>
+							<button class="cp-tab" type="button">Fruit Teas</button>
+							<button class="cp-tab" type="button">Matcha Series</button>
+							<button class="cp-tab" type="button">Seasonal Specials</button>
+							<button class="cp-tab" type="button">Taro</button>
+							<button class="cp-tab" type="button">Brown Sugar</button>
+						</div>
+
+						<div class="cp-menu-grid">
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="0">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/d51c8d34bd9ebd84.webp" alt="Original Pearl Milk Tea served over ice with hand-rolled tapioca pearls" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Original Pearl Milk Tea</div>
+										<div class="cp-drink-desc">Taiwan black tea with house blend creamer and hand-rolled tapioca pearls, lightly sweetened.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$6.50</span>
+											<span class="cp-drink-tag jade">Classic</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="60">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/d5cfb12bd24b0847.webp" alt="Strawberry Yakult fruit tea layered with fresh strawberry and lychee jelly" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Strawberry Yakult</div>
+										<div class="cp-drink-desc">Cold-brewed jasmine tea with fresh strawberry, lychee jelly, and a Yakult float. Refreshing and tangy.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$7.50</span>
+											<span class="cp-drink-tag">Bestseller</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="120">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/6856a629ff4c73ff.webp" alt="Ceremonial matcha latte whisked with oat milk in a tall glass" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Ceremonial Matcha Latte</div>
+										<div class="cp-drink-desc">Uji matcha whisked with oat milk, lightly sweetened with rock sugar. Served hot or iced.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$7.00</span>
+											<span class="cp-drink-tag jade">Matcha</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="180">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/63ab1d329885843c.webp" alt="Classic taro milk tea blended from real taro root with chewy pearls" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Classic Taro Milk Tea</div>
+										<div class="cp-drink-desc">Blended real taro root with creamy milk tea and chewy pearls. Naturally purple and beautifully layered.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$7.00</span>
+											<span class="cp-drink-tag jade">Taro</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="240">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/55b3c9fcdf9b0c91.webp" alt="Tiger brown sugar fresh milk with caramel streaks and warm tiger pearls" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Tiger Brown Sugar Fresh Milk</div>
+										<div class="cp-drink-desc">Slow-cooked brown sugar caramel swirled through fresh whole milk with warm tiger pearls. Our signature.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$7.50</span>
+											<span class="cp-drink-tag">Signature</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="300">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/d5cfb12bd24b0847.webp" alt="Osmanthus oolong seasonal tea scented with sun-dried osmanthus flowers" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Osmanthus Oolong</div>
+										<div class="cp-drink-desc">Aged Taiwanese oolong delicately scented with sun-dried osmanthus flowers. Autumn season exclusive.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$8.00</span>
+											<span class="cp-drink-tag">Seasonal</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="360">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/f3832bac2e9e4c49.webp" alt="Honey oolong milk tea topped with silky honey jelly" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Honey Oolong Milk Tea</div>
+										<div class="cp-drink-desc">Floral Li Shan oolong with wildflower honey, fresh whole milk, and a silky honey jelly topping.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$7.50</span>
+											<span class="cp-drink-tag jade">Classic</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="420">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/561b531991b6ae63.webp" alt="Passion mango fruit tea with hand-cut mango and popping boba" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Passion Mango Fruit Tea</div>
+										<div class="cp-drink-desc">Cold-brewed white peach tea with hand-cut Alphonso mango, passion fruit puree, and popping boba.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$8.00</span>
+											<span class="cp-drink-tag">Bestseller</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="480">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/3d2d07df0a1e4352.webp" alt="Matcha red bean latte with Hokkaido red bean paste and mochi pearls" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Matcha Red Bean Latte</div>
+										<div class="cp-drink-desc">Uji ceremonial matcha with house-cooked Hokkaido red bean paste, oat milk, and lightly sweetened chewy mochi pearls.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$8.00</span>
+											<span class="cp-drink-tag jade">Matcha</span>
+										</div>
+									</div>
+								</div>
+
+								<div class="cp-drink-card" data-animate="fadeInUp" data-delay="540">
+									<img class="cp-drink-img" src="demos/bubble-tea/images/41abc131a9a82abb.webp" alt="Brown sugar ginger milk with slow-cooked tiger pearls" loading="lazy">
+									<div class="cp-drink-body">
+										<div class="cp-drink-name">Brown Sugar Ginger Milk</div>
+										<div class="cp-drink-desc">Warm-spiced Okinawa brown sugar syrup with fresh ginger, cold whole milk, and slow-cooked tiger pearls. Winter warmer.</div>
+										<div class="cp-drink-footer">
+											<span class="cp-drink-price">$7.50</span>
+											<span class="cp-drink-tag">Winter Special</span>
+										</div>
+									</div>
+								</div>
+
+						</div>
+
+						<div class="text-center mt-12" data-animate="fadeInUp">
+							<p class="cp-section-sub cp-menu-note mx-auto">Plus Honey Oolong, Thai Classic, Roasted Brown Rice Tea, Passion Mango, Lychee Rose, Peach Jasmine, Matcha Red Bean, Hojicha, Cherry Blossom Latte, Yuzu Honey, Taro Coconut, Brown Sugar Ginger, and more.</p>
+							<a href="#social-menu" class="cp-btn-primary d-inline-flex mt-5"><i class="bi-instagram"></i> Follow for Weekly Specials</a>
+						</div>
+
+					</div>
+				</section><!-- #menu end -->
+
+				<!-- Customization
+				============================================= -->
+				<section id="customize" class="section cp-customize-section">
+					<div class="container">
+
+						<div class="text-center mb-12" data-animate="fadeInUp">
+							<span class="cp-label">Built for You</span>
+							<h2 class="cp-section-title">Your Drink, Your Way</h2>
+							<p class="cp-section-sub mx-auto">We never pre-make our drinks. Every order is freshly crafted to your sweetness, ice level, and topping combination.</p>
+						</div>
+
+						<div class="cp-custom-grid">
+
+							<div class="cp-custom-card" data-animate="fadeInUp" data-delay="0">
+								<div class="cp-custom-icon"><i class="bi-droplet-half"></i></div>
+								<div class="cp-custom-title">Sweetness Level</div>
+								<div class="cp-custom-desc">Choose from 0% to 100% sweetness in 25% increments. We use cane sugar syrup and natural fruit juices, never artificial sweeteners.</div>
+								<div class="cp-slider-track">
+									<div class="cp-slider-fill" style="width:75%;"></div>
+								</div>
+								<div class="cp-slider-labels">
+									<span>0% No Sugar</span>
+									<span>50% Half</span>
+									<span>100% Full</span>
+								</div>
+							</div>
+
+							<div class="cp-custom-card" data-animate="fadeInUp" data-delay="80">
+								<div class="cp-custom-icon"><i class="bi-snow"></i></div>
+								<div class="cp-custom-title">Ice Level</div>
+								<div class="cp-custom-desc">Control how cold and diluted your drink is. Hot drinks are also available for most of our tea series.</div>
+								<div class="cp-ice-levels">
+									<span class="cp-ice-pill">No Ice</span>
+									<span class="cp-ice-pill">Light Ice</span>
+									<span class="cp-ice-pill active">Regular</span>
+									<span class="cp-ice-pill">Extra Ice</span>
+									<span class="cp-ice-pill">Hot</span>
+									<span class="cp-ice-pill">Warm</span>
+								</div>
+							</div>
+
+							<div class="cp-custom-card" data-animate="fadeInUp" data-delay="160">
+								<div class="cp-custom-icon"><i class="bi-layers"></i></div>
+								<div class="cp-custom-title">Toppings</div>
+								<div class="cp-custom-desc">Add up to three toppings per drink. Extra toppings available at $0.75 each. All made fresh in our kitchen daily.</div>
+								<div class="cp-toppings">
+									<span class="cp-topping-chip"><i class="bi-circle-fill"></i> Tapioca Pearls</span>
+									<span class="cp-topping-chip"><i class="bi-circle-fill"></i> Pudding</span>
+									<span class="cp-topping-chip"><i class="bi-circle-fill"></i> Aloe Vera</span>
+									<span class="cp-topping-chip"><i class="bi-circle-fill"></i> Lychee Jelly</span>
+									<span class="cp-topping-chip"><i class="bi-circle-fill"></i> Red Bean</span>
+									<span class="cp-topping-chip"><i class="bi-circle-fill"></i> Coconut Jelly</span>
+									<span class="cp-topping-chip"><i class="bi-circle-fill"></i> Popping Boba</span>
+									<span class="cp-topping-chip"><i class="bi-circle-fill"></i> Taro Balls</span>
+								</div>
+							</div>
+
+						</div>
+
+					</div>
+				</section><!-- #customize end -->
+
+				<!-- Loyalty
+				============================================= -->
+				<section id="loyalty" class="section cp-loyalty-section">
+					<div class="container">
+						<div class="cp-loyalty-inner">
+
+							<div class="cp-loyalty-img-wrap" data-animate="fadeInLeft">
+								<img class="cp-loyalty-img" src="demos/bubble-tea/images/cd3065d3b1d9a79a.webp" alt="The CanvasPearl Pearl Rewards loyalty app on a smartphone" loading="lazy">
+							</div>
+
+							<div class="cp-loyalty-text" data-animate="fadeInRight">
+								<span class="cp-label">Pearl Rewards</span>
+								<h2 class="cp-section-title">Every Sip Earns Points</h2>
+								<p class="cp-section-sub">The Pearl app tracks your orders, lets you pre-customize your favorites, and rewards you the more you explore our menu.</p>
+								<ul class="cp-points-list">
+									<li class="cp-points-item">
+										<span class="cp-points-bullet"><i class="bi-cup-straw"></i></span>
+										<div class="cp-points-copy"><strong>1 Pearl per $1 spent</strong>Earn on every order in-store, takeaway, or via the app. Double Pearls on Wednesdays.</div>
+									</li>
+									<li class="cp-points-item">
+										<span class="cp-points-bullet"><i class="bi-star-fill"></i></span>
+										<div class="cp-points-copy"><strong>Redeem for Free Drinks</strong>50 Pearls = a free drink upgrade. 100 Pearls = any drink on us.</div>
+									</li>
+									<li class="cp-points-item">
+										<span class="cp-points-bullet"><i class="bi-calendar-heart"></i></span>
+										<div class="cp-points-copy"><strong>Birthday Treat</strong>A complimentary signature drink on your birthday month, automatically added.</div>
+									</li>
+									<li class="cp-points-item">
+										<span class="cp-points-bullet"><i class="bi-bell"></i></span>
+										<div class="cp-points-copy"><strong>Early Access to Seasonal Specials</strong>Pearl members get first access to new seasonal menus 48 hours before launch.</div>
+									</li>
+								</ul>
+								<div class="cp-app-badges">
+									<a href="#" class="cp-app-badge" aria-label="Download the Pearl Rewards app on the App Store"><i class="bi-apple"></i> App Store</a>
+									<a href="#" class="cp-app-badge" aria-label="Get the Pearl Rewards app on Google Play"><i class="bi-google-play"></i> Google Play</a>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</section><!-- #loyalty end -->
+
+				<!-- Origins
+				============================================= -->
+				<section id="origins" class="section cp-origins-section">
+					<div class="container">
+
+						<div class="text-center mb-12" data-animate="fadeInUp">
+							<span class="cp-label">Where Tea Begins</span>
+							<h2 class="cp-section-title">Sourced from the Source</h2>
+							<p class="cp-section-sub mx-auto">We travel to the origin. Our head tea master visits each supplier garden annually, tasting, selecting, and building relationships that span generations.</p>
+						</div>
+
+						<div class="cp-origins-grid">
+
+							<div class="cp-origin-card" data-animate="fadeInUp" data-delay="0">
+								<img class="cp-origin-img" src="demos/bubble-tea/images/46829e2677364b50.webp" alt="High mountain tea plantation terraces in Taiwan" loading="lazy">
+								<div class="cp-origin-body">
+									<span class="cp-origin-flag"><i class="bi-globe2"></i></span>
+									<div class="cp-origin-country">Taiwan</div>
+									<div class="cp-origin-title">High Mountain Oolongs</div>
+									<div class="cp-origin-desc">Our Alishan and Li Shan oolongs come from family-run gardens above 1,000m elevation in central Taiwan. The cool mist and volcanic soil create a floral, creamy sweetness that defines our signature milk teas. We visit twice yearly to select the spring and winter harvests by hand.</div>
+								</div>
+							</div>
+
+							<div class="cp-origin-card" data-animate="fadeInUp" data-delay="100">
+								<img class="cp-origin-img" src="demos/bubble-tea/images/7a8c4040a5364f0e.webp" alt="Japanese matcha being whisked during a tea ceremony" loading="lazy">
+								<div class="cp-origin-body">
+									<span class="cp-origin-flag"><i class="bi-globe2"></i></span>
+									<div class="cp-origin-country">Japan</div>
+									<div class="cp-origin-title">Ceremonial Matcha</div>
+									<div class="cp-origin-desc">Our matcha is shade-grown Tencha from the Uji region of Kyoto, stone-ground to order in small batches. Bright vegetal, deeply umami, with no bitterness. Our hojicha is roasted over charcoal in Kyoto by the same family that has been roasting tea for over 80 years.</div>
+								</div>
+							</div>
+
+							<div class="cp-origin-card" data-animate="fadeInUp" data-delay="200">
+								<img class="cp-origin-img" src="demos/bubble-tea/images/66d93e70f86d9b1e.webp" alt="Tea farm in the Wuyi Mountains of Fujian, China" loading="lazy">
+								<div class="cp-origin-body">
+									<span class="cp-origin-flag"><i class="bi-globe2"></i></span>
+									<div class="cp-origin-country">China</div>
+									<div class="cp-origin-title">Aged Oolongs and Black Teas</div>
+									<div class="cp-origin-desc">From Fujian's Wuyi Mountains we source aged Yancha oolongs with a deep mineral roast. Our black tea base for classic milk teas comes from Yunnan's Dian Hong gardens, known for their malty, honey-forward character that holds beautifully through our house milk blends.</div>
+								</div>
+							</div>
+
+						</div>
+
+					</div>
+				</section><!-- #origins end -->
+
+				<!-- Cafe &amp; Takeaway
+				============================================= -->
+				<section id="cafe" class="section cp-cafe-section">
+					<div class="container">
+						<div class="cp-cafe-inner">
+
+							<div class="cp-cafe-img-wrap" data-animate="fadeInLeft">
+								<img class="cp-cafe-img" src="demos/bubble-tea/images/882e07eba195208b.webp" alt="Interior of the CanvasPearl flagship cafe with garden-view seating" loading="lazy">
+								<div class="cp-cafe-badge"><i class="bi-wifi"></i> Free Wi-Fi</div>
+							</div>
+
+							<div data-animate="fadeInRight">
+								<span class="cp-label">Visit Us</span>
+								<h2 class="cp-section-title">Cafe Seating and Takeaway</h2>
+								<p class="cp-section-sub">Our flagship cafe on Jade Lane is designed for lingering. Settle in with a matcha latte and a book, or grab your order at the express window in under four minutes.</p>
+								<ul class="cp-feature-list">
+									<li class="cp-feature-item"><i class="bi-check-circle-fill"></i> 32-seat indoor cafe with garden-view corner seating</li>
+									<li class="cp-feature-item"><i class="bi-check-circle-fill"></i> Dedicated takeaway counter, open from 9am daily</li>
+									<li class="cp-feature-item"><i class="bi-check-circle-fill"></i> Plant-based milks (oat, almond, coconut) at no extra charge</li>
+									<li class="cp-feature-item"><i class="bi-check-circle-fill"></i> Food menu: Japanese milk bread, taro-filled mochi, and seasonal pastries</li>
+									<li class="cp-feature-item"><i class="bi-check-circle-fill"></i> Pre-order via the Pearl app for a guaranteed pick-up time</li>
+									<li class="cp-feature-item"><i class="bi-check-circle-fill"></i> Reusable cup discount: $0.50 off every visit</li>
+								</ul>
+								<div class="d-flex gap-5 flex-wrap">
+									<a href="#" class="cp-btn-primary"><i class="bi-geo-alt"></i> Get Directions</a>
+									<a href="#" class="cp-btn-primary cp-btn-ink"><i class="bi-clock"></i> See Hours</a>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</section><!-- #cafe end -->
+
+				<!-- Catering
+				============================================= -->
+				<section id="catering" class="section cp-catering-section">
+					<div class="container">
+						<div class="cp-catering-inner">
+
+							<div data-animate="fadeInLeft">
+								<span class="cp-label">Events and Catering</span>
+								<h2 class="cp-section-title">Bring CanvasPearl to Your Event</h2>
+								<p class="cp-section-sub">From intimate engagement parties to corporate product launches, we set up a full boba bar at your venue. Your guests build their own drinks, our team handles everything else.</p>
+								<div class="cp-event-types">
+									<span class="cp-event-pill">Weddings</span>
+									<span class="cp-event-pill">Corporate Events</span>
+									<span class="cp-event-pill">Baby Showers</span>
+									<span class="cp-event-pill">Birthday Parties</span>
+									<span class="cp-event-pill">Pop-ups</span>
+									<span class="cp-event-pill">School Events</span>
+									<span class="cp-event-pill">Festivals</span>
+									<span class="cp-event-pill">Product Launches</span>
+								</div>
+								<ul class="cp-feature-list mt-7">
+									<li class="cp-feature-item"><i class="bi-people-fill"></i> Minimum 30 guests, up to 500+</li>
+									<li class="cp-feature-item"><i class="bi-bag-check"></i> Custom menus with your branding on cups and seals</li>
+									<li class="cp-feature-item"><i class="bi-truck"></i> Mobile boba bar setup included in all packages</li>
+									<li class="cp-feature-item"><i class="bi-calendar-check"></i> Quotes within 24 hours, booking from 4 weeks ahead</li>
+								</ul>
+								<a href="#" class="cp-catering-cta"><i class="bi-envelope"></i> Request a Quote</a>
+							</div>
+
+							<div data-animate="fadeInRight">
+								<img class="cp-catering-img" src="demos/bubble-tea/images/e5f0c117f781ad30.webp" alt="CanvasPearl mobile boba bar set up at an event" loading="lazy">
+							</div>
+
+						</div>
+					</div>
+				</section><!-- #catering end -->
+
+				<!-- Franchise
+				============================================= -->
+				<section id="franchise" class="section cp-franchise-section dark">
+					<div class="container">
+
+						<div class="text-center mb-3" data-animate="fadeInUp">
+							<span class="cp-label">Own a CanvasPearl</span>
+							<h2 class="cp-section-title">Join the Family</h2>
+							<p class="cp-section-sub mx-auto">We are looking for passionate operators to bring CanvasPearl to new cities. With full training, a proven supplier network, and ongoing support, we grow together.</p>
+						</div>
+
+						<div class="cp-franchise-grid">
+							<div class="cp-franchise-stat" data-animate="fadeInUp" data-delay="0">
+								<span class="cp-franchise-num">14</span>
+								<span class="cp-franchise-label">Locations open</span>
+							</div>
+							<div class="cp-franchise-stat" data-animate="fadeInUp" data-delay="60">
+								<span class="cp-franchise-num">6</span>
+								<span class="cp-franchise-label">Cities across the US</span>
+							</div>
+							<div class="cp-franchise-stat" data-animate="fadeInUp" data-delay="120">
+								<span class="cp-franchise-num">4.8</span>
+								<span class="cp-franchise-label">Average star rating</span>
+							</div>
+							<div class="cp-franchise-stat" data-animate="fadeInUp" data-delay="180">
+								<span class="cp-franchise-num">92%</span>
+								<span class="cp-franchise-label">Franchisee renewal rate</span>
+							</div>
+						</div>
+
+						<div class="cp-franchise-steps" data-animate="fadeInUp" data-delay="100">
+							<div class="cp-step">
+								<div class="cp-step-num">01</div>
+								<div class="cp-step-title">Submit Interest</div>
+								<div class="cp-step-desc">Fill out our franchise inquiry form. We respond within 3 business days to share our franchise disclosure document.</div>
+							</div>
+							<div class="cp-step">
+								<div class="cp-step-num">02</div>
+								<div class="cp-step-title">Discovery Call</div>
+								<div class="cp-step-desc">A 45-minute call with our franchise team covers territory, investment levels ($95k to $165k), and what makes our model work.</div>
+							</div>
+							<div class="cp-step">
+								<div class="cp-step-num">03</div>
+								<div class="cp-step-title">Training Program</div>
+								<div class="cp-step-desc">Six weeks of in-store training at our flagship location covers tea sourcing, drink craft, operations, and team management.</div>
+							</div>
+							<div class="cp-step">
+								<div class="cp-step-num">04</div>
+								<div class="cp-step-title">Grand Opening</div>
+								<div class="cp-step-desc">Our launch team joins you on-site for your first two weeks, handling marketing, local press, and opening-day operations.</div>
+							</div>
+						</div>
+
+						<div class="text-center" data-animate="fadeInUp">
+							<a href="#" class="cp-franchise-cta"><i class="bi-arrow-up-right"></i> Start Your Franchise Journey</a>
+						</div>
+
+					</div>
+				</section><!-- #franchise end -->
+
+				<!-- Social Menu
+				============================================= -->
+				<section id="social-menu" class="section cp-social-section">
+					<div class="container">
+
+						<div class="text-center mb-12" data-animate="fadeInUp">
+							<span class="cp-label">@CanvasPearl</span>
+							<h2 class="cp-section-title">Follow Our Menu</h2>
+							<p class="cp-section-sub mx-auto">We reveal new seasonal specials and limited-run drinks on Instagram first. Over 180k followers get early access every time.</p>
+						</div>
+
+						<div class="cp-social-grid">
+							<div class="cp-social-card" data-animate="fadeInUp" data-delay="0">
+								<img class="cp-social-img" src="demos/bubble-tea/images/d51c8d34bd9ebd84.webp" alt="Classic pearl milk tea on the CanvasPearl Instagram feed" loading="lazy">
+								<div class="cp-social-overlay"><i class="bi-instagram"></i><span>View Post</span></div>
+							</div>
+							<div class="cp-social-card" data-animate="fadeInUp" data-delay="60">
+								<img class="cp-social-img" src="demos/bubble-tea/images/6856a629ff4c73ff.webp" alt="Matcha series drinks on the CanvasPearl Instagram feed" loading="lazy">
+								<div class="cp-social-overlay"><i class="bi-instagram"></i><span>View Post</span></div>
+							</div>
+							<div class="cp-social-card" data-animate="fadeInUp" data-delay="120">
+								<img class="cp-social-img" src="demos/bubble-tea/images/63ab1d329885843c.webp" alt="Taro drinks on the CanvasPearl Instagram feed" loading="lazy">
+								<div class="cp-social-overlay"><i class="bi-instagram"></i><span>View Post</span></div>
+							</div>
+							<div class="cp-social-card" data-animate="fadeInUp" data-delay="180">
+								<img class="cp-social-img" src="demos/bubble-tea/images/55b3c9fcdf9b0c91.webp" alt="Brown sugar boba on the CanvasPearl Instagram feed" loading="lazy">
+								<div class="cp-social-overlay"><i class="bi-instagram"></i><span>View Post</span></div>
+							</div>
+							<div class="cp-social-card" data-animate="fadeInUp" data-delay="240">
+								<img class="cp-social-img" src="demos/bubble-tea/images/dccfdb70f32caf98.webp" alt="Bubble tea flat lay on the CanvasPearl Instagram feed" loading="lazy">
+								<div class="cp-social-overlay"><i class="bi-instagram"></i><span>View Post</span></div>
+							</div>
+						</div>
+
+						<div class="text-center mt-7" data-animate="fadeInUp">
+							<a href="#" class="cp-instagram-cta"><i class="bi-instagram"></i> Follow @CanvasPearl</a>
+						</div>
+
+					</div>
+				</section><!-- #social-menu end -->
+
+			</div>
+		</section><!-- #content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="dark">
+			<div class="container">
+
+				<!-- Footer Widgets
+				============================================= -->
+				<div class="footer-widgets-wrap">
+					<div class="row">
+
+						<div class="lg:col-4 md:col-6 widget">
+							<div class="cp-footer-brand">
+								<img class="footer-logo" srcset="demos/bubble-tea/images/logo-dark.png, demos/bubble-tea/images/logo-dark@2x.png 2x" src="demos/bubble-tea/images/logo-dark@2x.png" alt="CanvasPearl Logo">
+								<p>Artisan bubble tea and premium loose-leaf teas sourced from the high-mountain gardens of Taiwan, Japan and China. Made to order, every time.</p>
+								<div class="cp-footer-socials">
+									<a href="#" class="cp-footer-social-link" aria-label="CanvasPearl on Instagram"><i class="bi-instagram"></i></a>
+									<a href="#" class="cp-footer-social-link" aria-label="CanvasPearl on TikTok"><i class="bi-tiktok"></i></a>
+									<a href="#" class="cp-footer-social-link" aria-label="CanvasPearl on Facebook"><i class="bi-facebook"></i></a>
+									<a href="#" class="cp-footer-social-link" aria-label="CanvasPearl on YouTube"><i class="bi-youtube"></i></a>
+								</div>
+							</div>
+						</div>
+
+						<div class="lg:col-2 md:col-3 sm:col-6 widget">
+							<h4 class="widget-title">Explore</h4>
+							<ul class="cp-footer-links">
+								<li><a href="#menu">Our Menu</a></li>
+								<li><a href="#customize">Customization Guide</a></li>
+								<li><a href="#loyalty">Pearl Rewards App</a></li>
+								<li><a href="#origins">Tea Origins</a></li>
+								<li><a href="#social-menu">Social Menu</a></li>
+							</ul>
+						</div>
+
+						<div class="lg:col-2 md:col-3 sm:col-6 widget">
+							<h4 class="widget-title">Company</h4>
+							<ul class="cp-footer-links">
+								<li><a href="#cafe">Visit Our Cafe</a></li>
+								<li><a href="#catering">Event Catering</a></li>
+								<li><a href="#franchise">Franchise</a></li>
+								<li><a href="#">Careers</a></li>
+								<li><a href="#">Wholesale Tea</a></li>
+								<li><a href="#">Press Kit</a></li>
+							</ul>
+						</div>
+
+						<div class="lg:col-4 md:col-6 widget">
+							<h4 class="widget-title">Contact and Hours</h4>
+							<div class="cp-footer-contact-item"><i class="bi-geo-alt-fill"></i> 12 Jade Lane, San Francisco, CA 94103</div>
+							<div class="cp-footer-contact-item"><i class="bi-telephone-fill"></i> +1 (415) 555-0198</div>
+							<div class="cp-footer-contact-item"><i class="bi-envelope-fill"></i> hello@canvaspearl.com</div>
+							<div class="cp-hours-grid">
+								<span class="cp-hours-day">Mon to Fri</span><span>9:00 am to 9:00 pm</span>
+								<span class="cp-hours-day">Sat to Sun</span><span>10:00 am to 10:00 pm</span>
+							</div>
+						</div>
+
+					</div>
+				</div><!-- .footer-widgets-wrap end -->
+
+			</div>
+
+			<!-- Copyrights
+			============================================= -->
+			<div id="copyrights">
+				<div class="container">
+					<span>Copyrights &copy; 2026 CanvasPearl. All rights reserved.</span>
+					<div class="cp-copyright-links">
+						<a href="#">Privacy Policy</a>
+						<a href="#">Terms</a>
+					</div>
+				</div>
+			</div><!-- #copyrights end -->
+
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+
+</body>
+</html>

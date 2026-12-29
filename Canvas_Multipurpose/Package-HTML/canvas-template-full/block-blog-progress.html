@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta http-equiv="x-ua-compatible" content="IE=edge">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="description" content="Read this Canvas blog post on choosing preview images, clean typography and consistent layouts to build a fast, professional and highly readable blog.">
+
+	<!-- Font Imports -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+
+	<!-- Core Style -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="css/custom.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- Document Title
+	============================================= -->
+	<title>Block - Blog Reading Progress | Canvas</title>
+
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#1abc9c">
+	<link rel="canonical" href="block-blog-progress.html">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Canvas">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:url" content="block-blog-progress.html">
+	<meta property="og:title" content="Block - Blog Reading Progress | Canvas">
+	<meta property="og:description" content="A fixed reading progress bar and sticky share rail that track how far through the article the reader has scrolled.">
+	<meta property="og:image" content="images/blog/full/1.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Block - Blog Reading Progress | Canvas">
+	<meta name="twitter:description" content="A fixed reading progress bar and sticky share rail that track how far through the article the reader has scrolled.">
+	<meta name="twitter:image" content="images/blog/full/1.jpg">
+
+</head>
+
+<body class="stretched">
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+		<!-- Reading Progress
+		============================================= -->
+		<div class="reading-progress">
+			<div class="reading-progress-bar" data-target=".entry-content"></div>
+		</div><!-- .reading-progress end -->
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap">
+				<div class="container">
+
+					<div class="row justify-content-center gx-12">
+
+						<!-- Share Rail
+						============================================= -->
+						<div class="lg:col-1">
+							<div class="share-rail" data-share-url="block-blog-progress.html" data-share-title="Reading Progress Block">
+								<div class="share-rail-label">Share</div>
+								<a href="#" data-share="facebook" class="social-icon si-small fg-white border-transparent rounded-circle bg-facebook m-0" title="Share on Facebook" target="_blank" rel="noopener">
+									<i class="fa-brands fa-facebook-f"></i>
+									<i class="fa-brands fa-facebook-f"></i>
+								</a>
+								<a href="#" data-share="twitter" class="social-icon si-small fg-white border-transparent rounded-circle bg-x-twitter m-0" title="Share on X" target="_blank" rel="noopener">
+									<i class="fa-brands fa-x-twitter"></i>
+									<i class="fa-brands fa-x-twitter"></i>
+								</a>
+								<a href="#" data-share="linkedin" class="social-icon si-small fg-white border-transparent rounded-circle bg-linkedin m-0" title="Share on LinkedIn" target="_blank" rel="noopener">
+									<i class="fa-brands fa-linkedin-in"></i>
+									<i class="fa-brands fa-linkedin-in"></i>
+								</a>
+								<a href="#" data-share="whatsapp" class="social-icon si-small fg-white border-transparent rounded-circle bg-whatsapp m-0" title="Share on WhatsApp" target="_blank" rel="noopener">
+									<i class="fa-brands fa-whatsapp"></i>
+									<i class="fa-brands fa-whatsapp"></i>
+								</a>
+								<a href="#" data-share="email" class="social-icon si-small fg-white border-transparent rounded-circle bg-email3 m-0" title="Share via Email">
+									<i class="fa-solid fa-envelope"></i>
+									<i class="fa-solid fa-envelope"></i>
+								</a>
+							</div>
+						</div><!-- .share-rail end -->
+
+						<div class="lg:col-10">
+
+							<header class="longread-body mb-12">
+								<span class="entry-chip mb-5">Design</span>
+								<h1 class="mb-5">Reading Progress and Share Rail</h1>
+								<p class="longread-lead mb-0">The bar at the very top of this page fills as you scroll through the article body. The share icons on the left stay with you until the article ends.</p>
+							</header>
+
+							<div class="entry-content longread-body">
+								<p class="longread-dropcap">The progress indicator measures the article element rather than the whole document, so the footer and comments do not count against the reader's sense of how much is left. This matters more than it sounds: a bar that reaches eighty percent while three screens of comments remain reads as a broken promise.</p>
+
+								<p>Reading time is calculated from the same element at two hundred and twenty five words per minute, which is a reasonable average for considered non-fiction. It is written into the page as a fallback so the number is present even before scripting runs.</p>
+
+								<h2>Behaviour worth copying</h2>
+
+								<p>Both elements only stick on desktop. On narrow viewports the share rail collapses to a horizontal row above the article and stops following the scroll, because a floating rail on a phone spends its life covering the thing you are trying to read.</p>
+
+								<p>The share links are built from the page URL and title at runtime, so the same markup can be dropped into any post without editing five href attributes by hand.</p>
+
+								<h2>Implementation notes</h2>
+
+								<p>Scroll handling is throttled through a single animation frame, and the listener is registered as passive so it never blocks scrolling on touch devices. The whole thing is a few hundred bytes of vanilla script with no dependency on the carousel or lightbox bundles.</p>
+
+								<p>If the article is shorter than the viewport the bar simply reports complete, rather than dividing by a negative number and producing something strange.</p>
+
+								<p>Keep scrolling to watch the bar fill. It reaches one hundred percent as the last paragraph of the article body leaves the top third of the screen, which is roughly the point at which a reader has actually finished rather than merely arrived.</p>
+
+								<p>That final detail is the one most implementations get wrong. Tying completion to the bottom of the document means the bar is still climbing while the reader is scrolling past a newsletter form and four related posts, long after the writing itself has ended.</p>
+							</div>
+
+						</div>
+
+						<div class="lg:col-1 d-none lg:d-block"></div>
+
+					</div>
+
+				</div>
+			</div>
+		</section><!-- #content end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- Go To Top
+	============================================= -->
+	<div id="gotoTop" class="uil uil-angle-up"></div>
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script src="js/blog.js"></script>
+
+</body>
+</html>

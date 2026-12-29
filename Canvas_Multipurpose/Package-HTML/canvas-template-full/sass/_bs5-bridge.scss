@@ -1,0 +1,149 @@
+@use 'sass:list';
+@use 'sass:map';
+@use 'sass:math';
+@use 'sass:color';
+
+@import "bootstrap/functions";
+@import "bootstrap/layout/breakpoints";
+@import "bootstrap/mixins/transition";
+@import "bootstrap/mixins/border-radius";
+
+$prefix: bs-;
+$grid-breakpoints: $breakpoints;
+
+@function to-rgb($value) {
+	@return color.channel($value, "red", $space: rgb), color.channel($value, "green", $space: rgb), color.channel($value, "blue", $space: rgb);
+}
+
+@function divide($dividend, $divisor) {
+	@return math.div($dividend, $divisor);
+}
+
+@function subtract($value1, $value2, $return-calc: true) {
+	@if $value1 == null and $value2 == null {
+		@return null;
+	}
+	@if $value1 == null {
+		@return -$value2;
+	}
+	@if $value2 == null {
+		@return $value1;
+	}
+	@if math.is-unitless($value1) == math.is-unitless($value2) and math.compatible($value1, $value2) {
+		@return $value1 - $value2;
+	}
+	@if $return-calc == true {
+		@return calc(#{$value1} - #{$value2});
+	}
+	@return $value1 + unquote(" - ") + $value2;
+}
+
+@function tint-color($color, $weight) {
+	@return color.mix(white, $color, $weight);
+}
+
+@function shade-color($color, $weight) {
+	@return color.mix(black, $color, $weight);
+}
+
+@function shift-color($color, $weight) {
+	@if $weight > 0 {
+		@return shade-color($color, $weight);
+	}
+	@return tint-color($color, -$weight);
+}
+
+@mixin gradient-bg($color: null) {
+	background-color: $color;
+	@if $enable-gradients {
+		background-image: var(--#{$prefix}gradient);
+	}
+}
+
+$gray-100: #f8f9fa;
+$gray-200: #e9ecef;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #343a40;
+$gray-900: #212529;
+
+$bs5-theme-colors: (
+	"primary": #0d6efd,
+	"secondary": #6c757d,
+	"success": #198754,
+	"info": #0dcaf0,
+	"warning": #ffc107,
+	"danger": #dc3545,
+	"light": #f8f9fa,
+	"dark": #212529
+);
+
+$danger: map.get($bs5-theme-colors, "danger");
+$warning: map.get($bs5-theme-colors, "warning");
+
+$bs5-body-bg: #fff;
+$bs5-body-color: $gray-900;
+
+@mixin bs5-root-tokens {
+	@each $name, $value in $bs5-theme-colors {
+		--#{$prefix}#{$name}: #{$value};
+		--#{$prefix}#{$name}-rgb: #{to-rgb($value)};
+	}
+	--#{$prefix}white-rgb: #{to-rgb(#fff)};
+	--#{$prefix}black-rgb: #{to-rgb(#000)};
+	--#{$prefix}body-bg: #{$bs5-body-bg};
+	--#{$prefix}body-color: #{$bs5-body-color};
+	--#{$prefix}border-radius: var(--#{$prefix}radius-4);
+	--#{$prefix}border-radius-pill: var(--#{$prefix}radius-pill);
+}
+
+@function bs5-opacity-classes($class) {
+	$selectors: ();
+	@each $step, $value in $bs5-opacity-steps {
+		$selectors: list.append($selectors, ".#{$class}-#{$step}", $separator: comma);
+	}
+	@return $selectors;
+}
+
+$border-radius: .375rem;
+$box-shadow: 0 .5rem 1rem rgba($black, .15);
+$box-shadow-sm: 0 .125rem .25rem rgba($black, .075);
+$box-shadow-lg: 0 1rem 3rem rgba($black, .175);
+
+$h5-font-size: 1.25rem;
+$h6-font-size: 1rem;
+
+$input-btn-padding-y: .375rem;
+$input-btn-padding-x: .75rem;
+$input-btn-font-family: null;
+$input-btn-font-size: 1rem;
+$input-btn-line-height: 1.5;
+$input-btn-focus-color: rgba(#0d6efd, .25);
+$input-btn-padding-y-sm: .25rem;
+$input-btn-padding-x-sm: .5rem;
+$input-btn-font-size-sm: .875rem;
+$input-btn-padding-y-lg: .5rem;
+$input-btn-padding-x-lg: 1rem;
+$input-btn-font-size-lg: 1.25rem;
+
+$input-font-weight: 400;
+$input-color: var(--bs-body-color);
+$input-bg: var(--bs-body-bg);
+$input-border-color: var(--bs-border-color);
+$input-border-width: 1px;
+$input-border-radius: $border-radius;
+$input-focus-color: $input-color;
+$input-focus-bg: $input-bg;
+$input-focus-border-color: #86b7fe;
+$input-focus-box-shadow: 0 0 0 .25rem $input-btn-focus-color;
+
+$btn-disabled-opacity: .65;
+
+$alert-bg-scale: -80%;
+$alert-border-scale: -70%;
+$alert-color-scale: 40%;
+
+$body-bg-dark: #212529;

@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta http-equiv="x-ua-compatible" content="IE=edge">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Document Title
+	============================================= -->
+	<title>Cookie-free product analytics | CanvasPulse</title>
+
+	<meta name="robots" content="index, follow">
+	<meta name="description" content="CanvasPulse is privacy-first product analytics: real-time data, custom dashboards, funnels and cohort reports with no cookies and no consent banner.">
+	<link rel="canonical" href="demo-product-analytics.html">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Cookie-free product analytics | CanvasPulse">
+	<meta property="og:description" content="Real-time data, custom dashboards, funnels and cohorts. No cookies, no consent banner.">
+	<meta property="og:url" content="demo-product-analytics.html">
+	<meta property="og:image" content="demos/product-analytics/images/product-analytics-og.webp">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Cookie-free product analytics | CanvasPulse">
+	<meta name="twitter:description" content="Real-time data, custom dashboards, funnels and cohorts. No cookies, no consent banner.">
+	<meta name="theme-color" content="#14161A">
+	<link rel="icon" href="https://canvasbuilder.co/canvashtml/favicon.png">
+
+	<!-- Font Imports -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&amp;family=Onest:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+
+	<!-- Core Style -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<!-- Niche Demos -->
+	<link rel="stylesheet" href="demos/product-analytics/product-analytics.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="css/custom.css">
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Organization",
+		"name": "CanvasPulse",
+		"url": "demo-product-analytics.html",
+		"description": "Privacy-first product analytics with no cookies."
+	}
+	</script>
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "FAQPage",
+		"mainEntity": [{
+			"@type": "Question",
+			"name": "Do I really not need a cookie banner?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Correct. We set no cookies and store nothing on the visitor's device, so there is nothing to ask consent for. Check with your own counsel for your situation."
+			}
+		}, {
+			"@type": "Question",
+			"name": "How do you count unique visitors without cookies?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "We hash the request with a salt that changes every day, so a visitor is counted once per day and cannot be linked across days."
+			}
+		}, {
+			"@type": "Question",
+			"name": "What happens at 10,000 events on the free plan?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "We keep collecting for the rest of the month and email you. Reports pause for anything over the limit until you upgrade or the month resets."
+			}
+		}, {
+			"@type": "Question",
+			"name": "Can I import my Google Analytics history?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes. Upload the export and your page views and sources appear next to new data within an hour."
+			}
+		}]
+	}
+	</script>
+
+</head>
+
+<body class="stretched">
+	<a class="visually-hidden-focusable" href="#cp-main">Skip to content</a>
+	<div id="wrapper">
+		<!-- Header
+		============================================= -->
+		<header id="header" class="dark">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+						<!-- Logo
+						============================================= -->
+						<div id="logo">
+							<a href="demo-product-analytics.html">
+								<img class="logo-default" srcset="demos/product-analytics/images/logo.png, demos/product-analytics/images/logo@2x.png 2x" src="demos/product-analytics/images/logo@2x.png" alt="CanvasPulse logo">
+								<img class="logo-dark" srcset="demos/product-analytics/images/logo-dark.png, demos/product-analytics/images/logo-dark@2x.png 2x" src="demos/product-analytics/images/logo-dark@2x.png" alt="CanvasPulse logo">
+							</a>
+						</div><!-- #logo end -->
+
+						<div class="header-misc">
+							<a href="#pricing" id="cta-header" class="button button-rounded cp-btn m-0">Start free</a>
+						</div>
+						<div class="primary-menu-trigger">
+							<button class="cnvs-hamburger" type="button" title="Open Mobile Menu">
+								<span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+							</button>
+						</div>
+
+						<!-- Primary Navigation
+						============================================= -->
+						<nav class="primary-menu" aria-label="Main navigation">
+							<ul class="menu-container">
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#features"><div>Features</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#compare"><div>Compare</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#privacy"><div>Privacy</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#pricing"><div>Pricing</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#integrations"><div>Integrations</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#faq"><div>FAQ</div></a></li>
+							</ul>
+						</nav><!-- #primary-menu end -->
+					</div>
+				</div>
+			</div><!-- #header-wrap end -->
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<main id="main-content">
+
+		<!-- Hero
+		============================================= -->
+		<section id="home" class="cp-hero dark">
+			<div class="container">
+				<div class="row align-items-center g-7 lg:g-12">
+					<div class="col-12 cp-hero-copy">
+						<h1>See what your users do. Skip the cookie banner.</h1>
+						<p class="cp-lead">Product analytics that updates as events arrive, with funnels, cohorts and dashboards your whole team can build. Nothing stored on your visitors' devices.</p>
+						<div class="cp-actions">
+							<a href="#pricing" id="cta-hero" class="button button-rounded cp-btn m-0">Start free, 10k events</a>
+							<a href="#compare" class="cp-link">See it against Google Analytics <i class="bi-arrow-right"></i></a>
+						</div>
+					</div>
+					<div class="col-12">
+						<div class="cp-dash" data-demo="scene" data-scene-label="A dashboard fills with live visitors, a traffic chart and a signup funnel, then flags where trials drop off" data-scene-hold="4000">
+							<img class="cp-dash-bg" src="demos/product-analytics/images/saas-057-large.webp" alt="Analytics dashboard with a line chart on a dark screen" width="1200" height="800" fetchpriority="high">
+							<div class="cp-dash-top">
+								<span class="cp-dash-title">Overview</span>
+								<span class="cp-live"><i></i><span data-scene="500 count:0>4218" data-scene-format="int">4,218</span> online now</span>
+							</div>
+							<div class="cp-kpis">
+								<div><small>Visitors</small><strong>182,406</strong><em>+12.4%</em></div>
+								<div><small>Signups</small><strong>6,931</strong><em>+8.1%</em></div>
+								<div><small>Conversion</small><strong>3.8%</strong><em>+0.6</em></div>
+								<div><small>Session</small><strong>4m 12s</strong><em>+9s</em></div>
+							</div>
+							<div class="cp-dash-grid">
+								<div class="cp-panel cp-panel-wide">
+									<small>Events per hour, last 24h</small>
+									<svg viewBox="0 0 400 130" preserveAspectRatio="none" class="cp-chart" aria-hidden="true">
+										<polygon class="cp-area" data-scene="900 var:--area:0>1" points="0,130 0,92 33,84 66,88 100,66 133,72 166,50 200,58 233,36 266,44 300,28 333,34 366,18 400,22 400,130" />
+										<polyline class="cp-line" data-scene="900 draw" data-scene-dur="1200" points="0,92 33,84 66,88 100,66 133,72 166,50 200,58 233,36 266,44 300,28 333,34 366,18 400,22" />
+										<polyline class="cp-line2" points="0,110 33,106 66,108 100,98 133,100 166,90 200,94 233,82 266,86 300,76 333,80 366,70 400,72" />
+									</svg>
+								</div>
+								<div class="cp-panel">
+									<small>Signup funnel</small>
+									<div data-scene="2300 in" data-scene-stagger="120">
+										<div class="cp-fn cp-fn-1"><span>Visit 182k</span></div>
+										<div class="cp-fn cp-fn-2"><span>Pricing 98k</span></div>
+										<div class="cp-fn cp-fn-3" data-scene="3300 cursor; 3700 hover; 5200 -hover"><span>Trial 38k</span></div>
+										<div class="cp-fn cp-fn-4"><span>Paid 6.9k</span></div>
+									</div>
+								</div>
+							</div>
+							<div class="cp-note" data-scene="3900 in; 4000 class:is-flag"><i class="bi-exclamation-circle"></i> 61% leave between pricing and trial</div>
+							<button type="button" class="cp-replay" data-scene-play aria-label="Replay the dashboard demo"><i class="bi-arrow-repeat"></i> Replay</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section><!-- #home end -->
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap p-0" id="cp-main">
+
+				<!-- Features
+				============================================= -->
+				<section class="cp-band cp-band-ground dark" id="features">
+					<div class="container">
+						<div class="row g-7 lg:g-12">
+							<div class="lg:col-5">
+								<div class="cp-sticky">
+									<h2>Five things your team opens it for</h2>
+									<p>No tag manager, no sampling, no consent pop-up. One script under 2 KB.</p>
+									<figure class="cp-detail cp-detail-sm">
+										<img src="demos/product-analytics/images/ai-001-large.webp" alt="Laptop showing a colorful 3D data surface dashboard" width="1200" height="800" loading="lazy">
+										<figcaption><strong>1 second</strong>From event to chart.</figcaption>
+									</figure>
+								</div>
+							</div>
+							<div class="lg:col-7">
+								<ul class="cp-rows list-unstyled">
+									<li><i class="bi-lightning-charge"></i>
+										<div>
+											<h3>Real-time data</h3>
+											<p>Events show on screen within a second. Watch a launch land or a bad deploy hurt as it happens, not tomorrow.</p>
+										</div>
+									</li>
+									<li><i class="bi-grid-1x2"></i>
+										<div>
+											<h3>Custom dashboards</h3>
+											<p>Drag charts, tables and goals into boards for product, growth and support. Share a link, no seats to buy.</p>
+										</div>
+									</li>
+									<li><i class="bi-funnel"></i>
+										<div>
+											<h3>Funnel analysis</h3>
+											<p>Define steps in any order, see where people drop off and compare by plan, country or campaign.</p>
+										</div>
+									</li>
+									<li><i class="bi-people"></i>
+										<div>
+											<h3>Cohort reports</h3>
+											<p>Group users by signup week and see which feature keeps them coming back at day 7, 30 and 90.</p>
+										</div>
+									</li>
+									<li><i class="bi-shield-check"></i>
+										<div>
+											<h3>Privacy-first, no cookies</h3>
+											<p>No cookies, no fingerprinting, no personal data stored. Visitors are counted, never followed.</p>
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section><!-- #features end -->
+
+				<!-- Product Tour
+				============================================= -->
+				<section class="cp-band cp-band-ground dark" id="tour">
+					<div class="container">
+						<h2 class="cp-center">Product tour: from install to insight in 40 seconds</h2>
+						<p class="cp-center cp-sub">Press play and watch a team build a funnel and find the leak.</p>
+						<div class="cp-tour" data-demo="scene" data-scene-label="A product tour: a user opens Funnels, builds a four step signup funnel and sees the biggest drop-off highlighted" data-scene-autoplay="false" data-scene-hold="5000">
+							<div class="cp-tour-side">
+								<span>Overview</span>
+								<span class="cp-tour-tab is-on" data-scene="1200 cursor; 1700 press">Funnels</span>
+								<span>Cohorts</span>
+								<span>Live feed</span>
+							</div>
+							<div class="cp-tour-main">
+								<div class="cp-tour-head"><strong data-scene="2200 type:Signup funnel, last 30 days">Signup funnel, last 30 days</strong></div>
+								<div class="cp-tour-steps" data-scene="2800 in" data-scene-stagger="200">
+									<div><small>Visit</small><b>182,406</b></div>
+									<div><small>Pricing</small><b>98,120</b></div>
+									<div class="cp-tour-leak" data-scene="4600 class:is-flag"><small>Trial</small><b>38,214</b></div>
+									<div><small>Paid</small><b>6,931</b></div>
+								</div>
+								<p class="cp-tour-note" data-scene="4800 in"><i class="bi-exclamation-circle"></i> 61% leave between pricing and trial</p>
+							</div>
+							<button type="button" class="cp-tour-play" data-scene-play aria-label="Play the product tour"><i class="bi-play-fill"></i><span>Play tour</span></button>
+						</div>
+					</div>
+				</section><!-- #tour end -->
+
+				<!-- Live Events
+				============================================= -->
+				<section class="cp-band cp-band-raised dark" id="live">
+					<div class="container">
+						<div class="row align-items-center g-7 lg:g-12">
+							<div class="lg:col-5">
+								<h2>Ship a release and watch it land</h2>
+								<p>Every event streams into one feed with its page, plan and country. Spot the signup that failed, or the pricing page that suddenly doubled, while you still have the release open.</p>
+								<ul class="cp-ticks list-unstyled">
+									<li><i class="bi-check2"></i> Filter the stream by plan, country or release</li>
+									<li><i class="bi-check2"></i> Pin any event to a dashboard in one click</li>
+								</ul>
+							</div>
+							<div class="lg:col-7">
+								<div class="cp-feed" data-demo="scene" data-scene-label="New events arrive one by one in a live feed and the events per minute counter climbs" data-scene-hold="3500">
+									<div class="cp-feed-top"><span>Live events</span><span class="cp-live"><i></i><span data-scene="300 count:0>1284" data-scene-format="int">1,284</span> per minute</span></div>
+									<ul class="cp-feed-list list-unstyled">
+										<li data-scene="700 open"><b>signup_completed</b><span>/pricing</span><em>Pro trial</em><time>0s</time></li>
+										<li data-scene="1500 open"><b>checkout_started</b><span>/cart</span><em>Lisbon</em><time>2s</time></li>
+										<li data-scene="2300 open"><b>invite_sent</b><span>/team</span><em>Free</em><time>5s</time></li>
+										<li class="cp-feed-warn" data-scene="3100 open; 3500 class:is-flag"><b>payment_failed</b><span>/checkout</span><em>Berlin</em><time>8s</time></li>
+									</ul>
+									<button type="button" class="cp-replay cp-replay-on" data-scene-play aria-label="Replay the live feed demo"><i class="bi-arrow-repeat"></i> Replay</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #live end -->
+
+				<!-- Cohorts
+				============================================= -->
+				<section class="cp-band cp-band-ground dark" id="cohorts">
+					<div class="container">
+						<div class="row g-7 lg:g-12 align-items-start">
+							<div class="lg:col-6">
+								<h2>See which week of users stays</h2>
+								<p>Each row is a signup week. Each column is how many came back. Darker blue means they stayed.</p>
+								<div class="cp-heat" role="img" aria-label="Cohort retention heatmap, retention falls from 100% in week 0 to around 20% by week 5, with newer cohorts holding better">
+									<div class="cp-heat-head"><span></span><span>W0</span><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span></div>
+									<div class="cp-heat-row"><span>Sep 02</span><i class="h5">100%</i><i class="h3">46%</i><i class="h2">31%</i><i class="h2">26%</i><i class="h1">21%</i><i class="h1">19%</i></div>
+									<div class="cp-heat-row"><span>Sep 09</span><i class="h5">100%</i><i class="h3">48%</i><i class="h2">33%</i><i class="h2">27%</i><i class="h1">22%</i><i class="h1">20%</i></div>
+									<div class="cp-heat-row"><span>Sep 16</span><i class="h5">100%</i><i class="h4">55%</i><i class="h3">41%</i><i class="h2">34%</i><i class="h2">30%</i><i class="h1">26%</i></div>
+									<div class="cp-heat-row"><span>Sep 23</span><i class="h5">100%</i><i class="h4">58%</i><i class="h3">44%</i><i class="h3">38%</i><i class="h2">33%</i><i class="h0">&nbsp;</i></div>
+									<div class="cp-heat-row"><span>Sep 30</span><i class="h5">100%</i><i class="h4">61%</i><i class="h3">47%</i><i class="h3">41%</i><i class="h0">&nbsp;</i><i class="h0">&nbsp;</i></div>
+								</div>
+							</div>
+							<div class="lg:col-6">
+								<div class="cp-finder" data-demo="finder" data-demo-label="Find the right report">
+									<h3>Which report answers your question?</h3>
+									<fieldset class="cp-chips">
+										<legend>What do you need to know?</legend>
+										<label class="btn-check"><input type="radio" name="goal" data-demo-in="goal" value="launch" checked><span>Did the launch work?</span></label>
+										<label class="btn-check"><input type="radio" name="goal" data-demo-in="goal" value="leak"><span>Where do trials quit?</span></label>
+										<label class="btn-check"><input type="radio" name="goal" data-demo-in="goal" value="stay"><span>Who sticks around?</span></label>
+									</fieldset>
+									<div class="cp-answer" data-demo-option data-demo-when="goal:launch"><strong>Real-time dashboard</strong>
+										<p>Compare events per minute before and after the release, split by page and country. Most teams know within ten minutes.</p>
+									</div>
+									<div class="cp-answer" data-demo-option data-demo-when="goal:leak"><strong>Funnel report</strong>
+										<p>Chart visit, pricing, trial and paid. Break the drop-off down by plan or campaign to find the exact step.</p>
+									</div>
+									<div class="cp-answer" data-demo-option data-demo-when="goal:stay"><strong>Cohort report</strong>
+										<p>Group users by signup week and track return rates at day 7, 30 and 90 for any feature.</p>
+									</div>
+									<a href="#pricing" class="button button-rounded cp-btn m-0">Start free, 10k events</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #cohorts end -->
+
+				<!-- Cohort Tour
+				============================================= -->
+				<section class="cp-band cp-band-ground dark" id="cohort-tour">
+					<div class="container">
+						<h2 class="cp-center">Cohort tour: find the week that stuck</h2>
+						<p class="cp-center cp-sub">Watch a team group signups by week and spot the release that changed retention.</p>
+						<div class="cp-tour" data-demo="scene" data-scene-label="A product tour: a user opens Cohorts, groups signups by week and sees the September 16 cohort retain better after the onboarding release" data-scene-autoplay="false" data-scene-hold="5000">
+							<div class="cp-tour-side">
+								<span>Overview</span>
+								<span>Funnels</span>
+								<span class="cp-tour-tab is-on" data-scene="1200 cursor; 1700 press">Cohorts</span>
+								<span>Live feed</span>
+							</div>
+							<div class="cp-tour-main">
+								<div class="cp-tour-head"><strong data-scene="2200 type:Weekly retention, signups since Sep 2">Weekly retention, signups since Sep 2</strong></div>
+								<div class="cp-heat cp-tour-heat" data-scene="2800 in" data-scene-stagger="250">
+									<div class="cp-heat-row"><span>Sep 02</span><i class="h5">100%</i><i class="h3">46%</i><i class="h2">31%</i><i class="h1">21%</i></div>
+									<div class="cp-heat-row"><span>Sep 09</span><i class="h5">100%</i><i class="h3">48%</i><i class="h2">33%</i><i class="h1">22%</i></div>
+									<div class="cp-heat-row cp-tour-best" data-scene="4600 class:is-flag"><span>Sep 16</span><i class="h5">100%</i><i class="h4">55%</i><i class="h3">41%</i><i class="h2">30%</i></div>
+								</div>
+								<p class="cp-tour-note cp-tour-good" data-scene="4800 in"><i class="bi-graph-up-arrow"></i> Onboarding release lifted week 1 retention by 7 points</p>
+							</div>
+							<button type="button" class="cp-tour-play" data-scene-play aria-label="Play the cohort tour"><i class="bi-play-fill"></i><span>Play tour</span></button>
+						</div>
+					</div>
+				</section><!-- #cohort-tour end -->
+
+				<!-- Compare
+				============================================= -->
+				<section class="cp-band cp-band-raised dark" id="compare">
+					<div class="container">
+						<h2 class="cp-center">CanvasPulse next to Google Analytics</h2>
+						<p class="cp-center cp-sub">The same 30 days of traffic for one 40,000-visit store, set up both ways.</p>
+						<div class="cp-table-wrap" data-cx="compare-table">
+							<table class="cp-table">
+								<thead>
+									<tr>
+										<th scope="col">What you get</th>
+										<th scope="col" class="cp-us">CanvasPulse</th>
+										<th scope="col">Google Analytics</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<th scope="row">Cookie banner needed</th>
+										<td class="cp-us">No</td>
+										<td>Yes</td>
+									</tr>
+									<tr>
+										<th scope="row">Data appears in</th>
+										<td class="cp-us">Under 1 second</td>
+										<td>Up to 24 to 48 hours</td>
+									</tr>
+									<tr>
+										<th scope="row">Script size</th>
+										<td class="cp-us">1.8 KB</td>
+										<td>About 45 KB</td>
+									</tr>
+									<tr>
+										<th scope="row">Time to first funnel</th>
+										<td class="cp-us">3 minutes</td>
+										<td>Around an hour</td>
+									</tr>
+									<tr>
+										<th scope="row">Cohort reports</th>
+										<td class="cp-us">Built in, every paid plan</td>
+										<td>Limited, needs exports</td>
+									</tr>
+									<tr>
+										<th scope="row">Where data lives</th>
+										<td class="cp-us">EU servers, your choice</td>
+										<td>Shared with ad products</td>
+									</tr>
+									<tr>
+										<th scope="row">Sampling on large reports</th>
+										<td class="cp-us">Never</td>
+										<td>Often</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+						<figure class="cp-detail">
+							<img src="demos/product-analytics/images/finance-050-large.webp" alt="Finger pointing at a laptop showing a price chart" width="1200" height="800" loading="lazy">
+							<figcaption><strong>45 KB to 1.8 KB</strong>The script your visitors download shrinks by 96%, and pages load faster for it.</figcaption>
+						</figure>
+					</div>
+				</section><!-- #compare end -->
+
+				<!-- Privacy
+				============================================= -->
+				<section class="cp-band cp-drench dark" id="privacy">
+					<div class="container">
+						<div class="row align-items-center g-7 lg:g-12">
+							<div class="lg:col-6">
+								<h2>Compliant because there is nothing to consent to</h2>
+								<p>We never set a cookie or store an identifier on a device. IP addresses are hashed with a salt that rotates daily, then discarded. Your legal team gets a data processing agreement on day one.</p>
+							</div>
+							<div class="lg:col-6">
+								<div class="row g-5">
+									<div class="col-6">
+										<div class="cp-badge"><i class="bi-patch-check"></i><strong>GDPR</strong><span>EU data residency</span></div>
+									</div>
+									<div class="col-6">
+										<div class="cp-badge"><i class="bi-patch-check"></i><strong>CCPA</strong><span>No sale of data</span></div>
+									</div>
+									<div class="col-6">
+										<div class="cp-badge"><i class="bi-ban"></i><strong>0 cookies</strong><span>No banner required</span></div>
+									</div>
+									<div class="col-6">
+										<div class="cp-badge"><i class="bi-eye-slash"></i><strong>No profiles</strong><span>Visitors stay anonymous</span></div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<figure class="cp-wide-fig">
+							<img src="demos/product-analytics/images/finance-002-large.webp" alt="Colleagues reviewing numbers together at office monitors" width="1200" height="800" loading="lazy">
+							<figcaption><strong>Signed DPA on day one</strong>Your legal team reviews it before the first event.</figcaption>
+						</figure>
+					</div>
+				</section><!-- #privacy end -->
+
+				<!-- Pricing
+				============================================= -->
+				<section class="cp-band cp-band-raised dark" id="pricing">
+					<div class="container">
+						<h2 class="cp-center">Pricing that follows your events</h2>
+						<p class="cp-center cp-sub">No seat fees. No credit card for the free plan.</p>
+						<div class="cp-est" data-demo="estimate" data-demo-currency="USD" data-demo-locale="en-US">
+							<label for="est-events">Monthly events <strong><span data-demo-out="events" data-demo-calc="events" data-demo-format="int">250</span>k</strong></label>
+							<input type="range" id="est-events" class="cp-range" data-demo-in="events" min="10" max="5000" step="10" value="250">
+							<div class="cp-est-out"><span>Estimated Pro price</span><strong data-demo-out="price" data-demo-calc="(events>10)*29*ceil(events/1000)" data-demo-format="currency">$29</strong><small>per month. Estimate only, final price on your invoice.</small></div>
+						</div>
+						<div class="pricing-tenure-switcher cp-tenure d-flex align-items-center justify-content-center mb-7 dark" data-container="#pricing-switch">
+							<span class="pts-switch pts-false col-auto">Monthly</span>
+							<div class="pts-switcher col-auto">
+								<div class="cnvs-switch mx-5">
+									<input id="switch-toggle-pricing-tenure" class="switch-toggle switch-toggle-round" type="checkbox">
+									<label for="switch-toggle-pricing-tenure" class="mb-0"></label>
+								</div>
+							</div>
+							<span class="pts-switch pts-true col-auto">Yearly <em class="cp-save">Save 20%</em></span>
+						</div>
+						<div class="row g-7 align-items-center" id="pricing-switch">
+							<div class="lg:col-4">
+								<div class="cp-plan">
+									<h3>Free</h3>
+									<div class="cp-price">$0<span>/mo</span></div>
+									<p>For side projects and early products.</p>
+									<ul class="list-unstyled">
+										<li><i class="bi-check2"></i> Up to 10,000 events a month</li>
+										<li><i class="bi-check2"></i> 1 dashboard</li>
+										<li><i class="bi-check2"></i> 6 months of history</li>
+									</ul>
+									<a href="#cta" class="button button-rounded cp-btn-ghost m-0">Start free</a>
+								</div>
+							</div>
+							<div class="lg:col-4">
+								<div class="cp-plan cp-plan-main">
+									<h3>Pro</h3>
+									<div class="cp-price">
+										<div class="pts-content pts-content-false">$29<span>/mo</span></div>
+										<div class="pts-content pts-content-true">$23<span>/mo, billed $276 yearly</span></div>
+									</div>
+									<p>For product teams that ship weekly.</p>
+									<ul class="list-unstyled">
+										<li><i class="bi-check2"></i> 1 million events a month</li>
+										<li><i class="bi-check2"></i> Unlimited dashboards</li>
+										<li><i class="bi-check2"></i> Funnels and cohort reports</li>
+										<li><i class="bi-check2"></i> 24 months of history</li>
+									</ul>
+									<a href="#cta" class="button button-rounded cp-btn m-0">Start Pro trial</a>
+								</div>
+							</div>
+							<div class="lg:col-4">
+								<div class="cp-plan">
+									<h3>Enterprise</h3>
+									<div class="cp-price">Custom</div>
+									<p>For regulated and high-volume companies.</p>
+									<ul class="list-unstyled">
+										<li><i class="bi-check2"></i> Unlimited events</li>
+										<li><i class="bi-check2"></i> SSO and audit log</li>
+										<li><i class="bi-check2"></i> Signed DPA, dedicated region</li>
+									</ul>
+									<a href="#enterprise" class="button button-rounded cp-btn-ghost m-0">Talk to sales</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #pricing end -->
+
+				<!-- Enterprise
+				============================================= -->
+				<section class="cp-band cp-band-ground dark" id="enterprise">
+					<div class="container">
+						<div class="row g-7 lg:g-12">
+							<div class="lg:col-5">
+								<h2>Talk to us about Enterprise</h2>
+								<p>Tell us your event volume and where your data must live. A solutions engineer replies within one business day with a plan and a signed DPA.</p>
+								<ul class="cp-ticks list-unstyled">
+									<li><i class="bi-check2"></i> SSO, audit log and dedicated region</li>
+									<li><i class="bi-check2"></i> Volume pricing above 50 million events</li>
+								</ul>
+							</div>
+							<div class="lg:col-7">
+								<div class="form-widget cp-form" data-alert-type="inline">
+									<div class="form-result"></div>
+									<form class="mb-0" id="template-contactform" name="template-contactform" action="include/form.php" method="post">
+										<div class="form-process">
+											<div class="css3-spinner">
+												<div class="css3-spinner-scaler"></div>
+											</div>
+										</div>
+										<input type="hidden" name="prefix" value="template-contactform-">
+										<input type="hidden" name="template" value="text">
+										<input type="hidden" name="subject" value="New Enterprise enquiry">
+										<input type="hidden" name="replyto" value="template-contactform-email,template-contactform-name">
+										<div class="row g-5">
+											<div class="md:col-6 cnvs-form-group">
+												<label for="template-contactform-name">Name <small>*</small></label>
+												<input type="text" id="template-contactform-name" name="template-contactform-name" class="form-control required">
+											</div>
+											<div class="md:col-6 cnvs-form-group">
+												<label for="template-contactform-email">Work email <small>*</small></label>
+												<input type="email" id="template-contactform-email" name="template-contactform-email" class="form-control required email">
+											</div>
+											<div class="md:col-6 cnvs-form-group">
+												<label for="template-contactform-company">Company</label>
+												<input type="text" id="template-contactform-company" name="template-contactform-company" class="form-control">
+											</div>
+											<div class="md:col-6 cnvs-form-group">
+												<label for="template-contactform-volume">Monthly events</label>
+												<select id="template-contactform-volume" name="template-contactform-volume" class="form-control">
+													<option>Under 10 million</option>
+													<option>10 to 50 million</option>
+													<option>50 to 500 million</option>
+													<option>Over 500 million</option>
+												</select>
+											</div>
+											<div class="col-12 cnvs-form-group">
+												<label for="template-contactform-message">What do you need? <small>*</small></label>
+												<textarea id="template-contactform-message" name="template-contactform-message" class="form-control required" rows="5"></textarea>
+											</div>
+											<div class="col-12 cnvs-form-group mb-0">
+												<button class="button button-rounded cp-btn m-0" type="submit" id="template-contactform-submit" name="template-contactform-submit" value="submit">Contact sales</button>
+											</div>
+										</div>
+										<div class="d-none">
+											<input type="text" id="template-contactform-botcheck" name="template-contactform-botcheck" value="" tabindex="-1" autocomplete="off">
+										</div>
+									</form>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #enterprise end -->
+
+				<!-- Integrations
+				============================================= -->
+				<section class="cp-band cp-band-raised dark" id="integrations">
+					<div class="container">
+						<div class="row g-7 lg:g-12">
+							<div class="lg:col-4">
+								<h2>Send events from the tools you already run</h2>
+								<p>Install a 1 KB script, or stream events from your backend and warehouse. Most teams are live in under ten minutes.</p>
+								<a class="button button-rounded cp-btn-ghost m-0" href="#faq">Read the docs</a>
+							</div>
+							<div class="lg:col-8">
+								<ul class="cp-int-list">
+									<li><strong>Websites</strong><span>Script tag, Next.js, Astro, WordPress, Shopify, Webflow</span></li>
+									<li><strong>Backends</strong><span>REST events API, Node, Python, Go, Ruby, PHP</span></li>
+									<li><strong>Warehouses</strong><span>BigQuery, Snowflake, Postgres, S3 export every hour</span></li>
+									<li><strong>Alerts</strong><span>Slack, email digests, webhooks when a funnel step drops</span></li>
+									<li><strong>Billing</strong><span>Stripe revenue matched to the campaigns that earned it</span></li>
+								</ul>
+							</div>
+						</div>
+						<div class="row g-7 mt-3 cp-int-proof">
+							<div class="lg:col-8">
+								<figure class="cp-int-photo">
+									<img src="demos/product-analytics/images/saas-057-large.webp" alt="Analytics dashboard with a line chart on a dark screen" width="1200" height="800" loading="lazy">
+								</figure>
+							</div>
+							<div class="lg:col-4">
+								<div class="cp-int-card">
+									<strong>9 min</strong>
+									<p>Median time from signup to the first event on the dashboard, across 1,240 teams.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #integrations end -->
+
+				<!-- Migration
+				============================================= -->
+				<section class="cp-band cp-band-ground dark" id="migrate">
+					<div class="container">
+						<div class="row g-7 lg:g-12">
+							<div class="lg:col-5">
+								<div class="cp-migrate-sticky">
+									<h2>Move from Google Analytics in an afternoon</h2>
+									<p>Most teams are live the same day. You keep running both tools side by side until the numbers match, then switch the old one off.</p>
+									<a href="#pricing" class="button button-rounded cp-btn m-0">Start free, 10k events</a>
+									<figure class="cp-migrate-card">
+										<b>3 hours</b>
+										<figcaption>Average time from first script tag to a matched dashboard, across the last 200 teams that moved over.</figcaption>
+									</figure>
+								</div>
+							</div>
+							<div class="lg:col-7">
+								<ol class="cp-migrate list-unstyled">
+									<li>
+										<h3>Paste one script tag</h3>
+										<p>A single line under 1 KB. No cookie banner to add, so no consent code to maintain.</p>
+									</li>
+									<li>
+										<h3>Map your goals as events</h3>
+										<p>Name each conversion once. We suggest names from your existing page paths, and you can rename them later.</p>
+									</li>
+									<li>
+										<h3>Import your history</h3>
+										<p>Upload an export of the last 14 months of traffic so your charts start with context instead of a blank week.</p>
+									</li>
+									<li>
+										<h3>Compare, then switch off</h3>
+										<p>Run both tools for two weeks. When daily visits agree within a few percent, remove the old tag.</p>
+									</li>
+								</ol>
+							</div>
+						</div>
+					</div>
+				</section><!-- #migrate end -->
+
+				<!-- Changelog
+				============================================= -->
+				<section class="cp-band cp-band-raised dark" id="changelog">
+					<div class="container">
+						<div class="row g-7 lg:g-12">
+							<div class="lg:col-4">
+								<h2>What shipped lately</h2>
+								<p>We release every other week. Here are the last four updates.</p>
+							</div>
+							<div class="lg:col-8">
+								<ol class="cp-log">
+									<li>
+										<time datetime="2026-10-27">Oct 27, 2026</time>
+										<div>
+											<h3>Funnels with branching steps</h3>
+											<p>Split a funnel at any step and compare both paths side by side.</p>
+										</div>
+									</li>
+									<li>
+										<time datetime="2026-10-13">Oct 13, 2026</time>
+										<div>
+											<h3>Hourly warehouse export</h3>
+											<p>Raw events now land in BigQuery and Snowflake every hour instead of daily.</p>
+										</div>
+									</li>
+									<li>
+										<time datetime="2026-09-29">Sep 29, 2026</time>
+										<div>
+											<h3>Cohort retention by plan</h3>
+											<p>Filter any retention grid by plan, country or first campaign.</p>
+										</div>
+									</li>
+									<li>
+										<time datetime="2026-09-15">Sep 15, 2026</time>
+										<div>
+											<h3>Slack alerts for traffic drops</h3>
+											<p>Get a message when a page loses more than a third of its visitors in an hour.</p>
+										</div>
+									</li>
+								</ol>
+							</div>
+						</div>
+						<figure class="cp-wide-fig">
+							<img src="demos/product-analytics/images/saas-040-large.webp" alt="Two teammates working together at a laptop by a window" width="1200" height="800" loading="lazy">
+							<figcaption><strong>26 releases</strong>in the last 12 months</figcaption>
+						</figure>
+					</div>
+				</section><!-- #changelog end -->
+
+				<!-- Results
+				============================================= -->
+				<section class="cp-band cp-band-raised dark" id="results">
+					<div class="container">
+						<h2>What teams changed after the first month</h2>
+						<dl class="cp-results">
+							<div>
+								<dt>31%</dt>
+								<dd><strong>Trial drop-off removed at one form field</strong>Tilework found it on day one and shipped the fix that afternoon.</dd>
+							</div>
+							<div>
+								<dt>+14%</dt>
+								<dd><strong>Signups after deleting the cookie banner</strong>Parcelo measured it over the 6 weeks that followed.</dd>
+							</div>
+							<div>
+								<dt>90 days</dt>
+								<dd><strong>Retention for users of the new import tool</strong>Ledgerly saw it in the cohort grid and doubled the investment.</dd>
+							</div>
+							<div>
+								<dt>41 KB</dt>
+								<dd><strong>Less script on every page view</strong>Median saving across the 1,240 teams who switched from Google Analytics.</dd>
+							</div>
+						</dl>
+					</div>
+				</section><!-- #results end -->
+
+				<!-- Customers
+				============================================= -->
+				<section class="cp-band cp-band-ground dark" id="customers">
+					<div class="container">
+						<h2>Product teams that stopped guessing</h2>
+						<div class="row g-7 mt-3">
+							<div class="lg:col-4">
+								<figure class="cp-quote">
+									<blockquote>"We found the step where 31% of trials quit in our first afternoon. It was a single form field."</blockquote>
+									<figcaption><img src="demos/product-analytics/images/product-analytics-01.webp" alt="Portrait of Marta Lindqvist, product manager at Tilework" width="56" height="56" loading="lazy"><span><strong>Marta Lindqvist</strong>Product manager, Tilework</span></figcaption>
+								</figure>
+							</div>
+							<div class="lg:col-4">
+								<figure class="cp-quote">
+									<blockquote>"Legal signed off in a day because there is no consent flow to audit. Our banner is gone and signups rose."</blockquote>
+									<figcaption><img src="demos/product-analytics/images/product-analytics-02.webp" alt="Portrait of Daniel Okafor, head of growth at Parcelo" width="56" height="56" loading="lazy"><span><strong>Daniel Okafor</strong>Head of growth, Parcelo</span></figcaption>
+								</figure>
+							</div>
+							<div class="lg:col-4">
+								<figure class="cp-quote">
+									<blockquote>"Cohorts told us the new import tool kept people for 90 days. We stopped debating and doubled down."</blockquote>
+									<figcaption><img src="demos/product-analytics/images/product-analytics-03.webp" alt="Portrait of Ravi Menon, engineering lead at Ledgerly" width="56" height="56" loading="lazy"><span><strong>Ravi Menon</strong>Engineering lead, Ledgerly</span></figcaption>
+								</figure>
+							</div>
+						</div>
+					</div>
+				</section><!-- #customers end -->
+
+				<!-- FAQ
+				============================================= -->
+				<section class="cp-band cp-band-raised dark" id="faq">
+					<div class="container">
+						<div class="row g-7 lg:g-12">
+							<div class="lg:col-4">
+								<h2>Questions before you install</h2>
+							</div>
+							<div class="lg:col-8">
+								<div class="toggle faq">
+									<div class="toggle-header">
+										<div class="toggle-icon"><i class="toggle-closed bi-plus-circle"></i><i class="toggle-open bi-dash-circle"></i></div>
+										<div class="toggle-title ps-1">Do I really not need a cookie banner?</div>
+									</div>
+									<div class="toggle-content">Correct. We set no cookies and store nothing on the visitor's device, so there is nothing to ask consent for. Check with your own counsel for your situation.</div>
+								</div>
+								<div class="toggle faq">
+									<div class="toggle-header">
+										<div class="toggle-icon"><i class="toggle-closed bi-plus-circle"></i><i class="toggle-open bi-dash-circle"></i></div>
+										<div class="toggle-title ps-1">How do you count unique visitors without cookies?</div>
+									</div>
+									<div class="toggle-content">We hash the request with a salt that changes every day, so a visitor is counted once per day and cannot be linked across days.</div>
+								</div>
+								<div class="toggle faq">
+									<div class="toggle-header">
+										<div class="toggle-icon"><i class="toggle-closed bi-plus-circle"></i><i class="toggle-open bi-dash-circle"></i></div>
+										<div class="toggle-title ps-1">What happens at 10,000 events on the free plan?</div>
+									</div>
+									<div class="toggle-content">We keep collecting for the rest of the month and email you. Reports pause for anything over the limit until you upgrade or the month resets.</div>
+								</div>
+								<div class="toggle faq">
+									<div class="toggle-header">
+										<div class="toggle-icon"><i class="toggle-closed bi-plus-circle"></i><i class="toggle-open bi-dash-circle"></i></div>
+										<div class="toggle-title ps-1">Can I import my Google Analytics history?</div>
+									</div>
+									<div class="toggle-content">Yes. Upload the export and your page views and sources appear next to new data within an hour.</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #faq end -->
+
+				<!-- Call to Action
+				============================================= -->
+				<section class="cp-band cp-cta dark" id="cta">
+					<div class="container">
+						<div class="row align-items-center g-7 lg:g-12">
+							<div class="lg:col-6">
+								<h2>Install in three minutes. Watch the first event land.</h2>
+								<div class="cp-cta-row">
+									<a href="#pricing" id="cta-close" class="button button-rounded cp-btn-light m-0">Start free, 10k events</a>
+									<p>No card needed.</p>
+								</div>
+							</div>
+							<div class="lg:col-6">
+								<figure class="cp-cta-media">
+									<img src="demos/product-analytics/images/saas-057-large.webp" alt="Analytics dashboard with a line chart on a dark screen" width="1200" height="800" loading="lazy">
+									<figcaption><strong>1.8 KB</strong><span>script, installed in 3 minutes</span></figcaption>
+								</figure>
+							</div>
+						</div>
+					</div>
+				</section><!-- #cta end -->
+
+			</div>
+		</section><!-- #content end -->
+
+		</main><!-- #main-content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="dark">
+			<div class="cp-ticker" aria-hidden="true">
+				<div class="cp-ticker-track"><span>No cookies. No banner. Real-time events. Funnels. Cohorts. Free to 10k events.</span><span>No cookies. No banner. Real-time events. Funnels. Cohorts. Free to 10k events.</span></div>
+			</div>
+			<div class="container">
+				<div class="footer-widgets-wrap">
+					<div class="row g-7">
+						<div class="md:col-5">
+							<img srcset="demos/product-analytics/images/logo-dark.png, demos/product-analytics/images/logo-dark@2x.png 2x" class="footer-logo" src="demos/product-analytics/images/logo-dark@2x.png" alt="CanvasPulse logo">
+							<p class="cp-foot-line">Cookie-free product analytics</p>
+							<p class="cp-status"><i></i> All systems normal</p>
+							<a href="#pricing" class="button button-rounded cp-btn m-0">Start free</a>
+						</div>
+						<div class="col-6 md:col-3">
+							<h3>Product</h3>
+							<ul class="list-unstyled">
+								<li><a href="#features">Features</a></li>
+								<li><a href="#cohorts">Cohorts</a></li>
+								<li><a href="#compare">Compare</a></li>
+								<li><a href="#pricing">Pricing</a></li>
+							</ul>
+						</div>
+						<div class="col-6 md:col-4">
+							<h3>Trust</h3>
+							<ul class="list-unstyled">
+								<li><a href="#privacy">GDPR and CCPA</a></li>
+								<li><a href="#faq">FAQ</a></li>
+								<li><a href="#cta">Get started</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Copyrights
+			============================================= -->
+			<div id="copyrights">
+				<div class="container">
+					Copyrights &copy; 2026 CanvasPulse. All rights reserved. Built with <a href="https://1.envato.market/c/1309643/480739/4415?u=https%3A%2F%2Fthemeforest.net%2Fcart%2Fconfigure_before_adding%2F9228123" target="_blank" rel="noopener">Canvas Template</a>
+				</div>
+			</div><!-- #copyrights end -->
+
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script src="demos/product-analytics/js/foundation-demo-v4.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Metas -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <meta name="keywords" content="HTML5 Template Iteck Multi-Purpose themeforest" />
+    <meta name="description" content="Iteck - Multi-Purpose HTML5 Template" />
+    <meta name="author" content="" />
+
+    <!-- Title  -->
+    <title>Iteck</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/img/fav.png" title="Favicon" sizes="16x16" />
+
+    <!-- ====== bootstrap icons cdn ====== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css" integrity="sha512-ZnR2wlLbSbr8/c9AgLg3jQPAattCUImNsae6NHYnS9KrIwRdcY9DxFotXhNAKIKbAXlRnujIqUWoXXwqyFOeIQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- bootstrap 5 -->
+    <link rel="stylesheet" href="assets/css/lib/bootstrap.min.css">
+
+    <!-- ====== font family ====== -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/lib/all.min.css" />
+    <link rel="stylesheet" href="assets/css/lib/animate.css" />
+    <link rel="stylesheet" href="assets/css/lib/jquery.fancybox.css" />
+    <link rel="stylesheet" href="assets/css/lib/lity.css" />
+    <link rel="stylesheet" href="assets/css/lib/swiper.min.css" />
+    <!-- ====== global style ====== -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+    <!-- ====== start loading page ====== -->
+    <!-- <div id="preloader">
+    </div> -->
+    <!-- ---------- loader ---------- -->
+    <div id="preloader">
+        <div id="loading-wrapper" class="show">
+            <div id="loading-text"> <img src="assets/img/logo_loading.png" alt=""> </div>
+            <div id="loading-content"></div>
+        </div>
+    </div>
+    <!-- ====== end loading page ====== -->
+
+
+    <!-- ====== start navbar ====== -->
+    <nav class="navbar navbar-expand-lg style-17 position-absolute w-100">
+        <div class="container container-custom">
+            <a class="navbar-brand" href="#">
+                <img src="assets/img/logo_17.svg" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav m-auto mb-2 mb-lg-0 text-uppercase">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active dropdown-toggle" href="#" id="navbarDropdown1" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Homes
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown1">
+                            <li><a class="dropdown-item" href="index.html"> Landing Preview  </a></li>
+                            <li><a class="dropdown-item" href="home-it-solutions2.html"> Creative It Solutions  </a></li>
+                            <li><a class="dropdown-item" href="home-data-analysis.html"> Data Analysis </a></li>
+                            <li><a class="dropdown-item" href="home-app-landing.html"> App Landing </a></li>
+                            <li><a class="dropdown-item" href="home-saas-technology.html"> Saas Technology </a></li>
+                            <li><a class="dropdown-item" href="home-marketing-startup.html"> Marketing Startup </a></li>
+                            <li><a class="dropdown-item" href="home-it-solutions.html"> It Solution </a></li>
+                            <li><a class="dropdown-item" href="home-software-company.html"> Software Company </a></li>
+                            <li><a class="dropdown-item" href="home-digital-agency.html"> Digital Agency </a></li>
+                            <li><a class="dropdown-item" href="home-shop-modern.html"> Modern Shop </a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            pages
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown1">
+                            <li><a class="dropdown-item" href="page-about.html">about</a></li>
+                            <li><a class="dropdown-item" href="page-services.html">services</a></li>
+                            <li><a class="dropdown-item" href="page-contact-2.html">Contact</a></li>
+                            <li><a class="dropdown-item" href="page-404-2.html.html">404 error</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page-portfolio-5.html">
+                            portfolio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page-blog-5.html">
+                            Blog
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page-contact-5.html">
+                            contact
+                        </a>
+                    </li>
+                </ul>
+                <div class="nav-side">
+                    <div class="d-flex ps-4">
+                        <a href="#" class="search-icon me-5">
+                            <i class="bi bi-search"></i>
+                        </a>
+                        <div class="dropdown">
+                            <button
+                                class="icon-35 dropdown-toggle p-0 border-0 bg-transparent rounded-circle img-cover text-white"
+                                type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="assets/img/lang.png" alt="">
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                <li><a class="dropdown-item" href="#">English</a></li>
+                                <li><a class="dropdown-item" href="#">Arabic</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- ====== end navbar ====== -->
+
+
+    <!-- ====== start header ====== -->
+    <header class="tc-header-st17">
+        <div class="container">
+            <div class="content">
+                <div class="row justify-content-between">
+                    <div class="col-lg-7">
+                        <div class="info">
+                            <h6> <img src="assets/img/avatars.png" alt="" class="avts me-2"> <span class="txt"> Trusted by 3000+ Peoples </span> </h6>
+                            <h1> AI Crafting Your <span class="fw-300"> Creative </span> Vision </h1>
+                            <div class="text col-lg-11"> These titles aim to evoke the power and potential of AI in transforming the creative process. Let me know if you'd like refine any of these or explore other directions! </div>
+                            <a href="#" class="butn bg-orange4 text-white rounded-pill mt-50"> <span> Get Started </span> </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="imgs">
+                            <img src="assets/img/hero1.svg" alt="">
+                            <img src="assets/img/hero2.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="btn-wrapper">
+                    <a href="#" class="btn-circle mx-auto"> <span> <i class="fas fa-play me-2"></i> How It Works? </span> </a>
+                </div>
+            </div>
+        </div>
+        <img src="assets/img/header_bg.png" alt="" class="bg">
+    </header>
+    <!-- ====== end header ====== -->
+
+
+    <!--Contents-->
+    <main>
+
+
+        <!-- ====== start features ====== -->
+        <section class="tc-features-st17">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="feature-card wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="icon">
+                                <img src="assets/img/icons/gpt.svg" alt="">
+                            </div>
+                            <div class="info">
+                                <h6 class="fsz-24"> Iteck Powered by <span class="color-orange4"> Open AI </span> </h6>
+                                <div class="text fs-14px pt-30 mt-30 border-top color-666"> Creating title for an AI-powered graphic generation tool. </div>
+                            </div>
+                            <img src="assets/img/ft_bg1.jpg" alt="" class="bg">
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="feature-card pb-0 wow fadeInUp" data-wow-delay="0.2s">
+                            <h6 class="fsz-24"> Advanced <span class="fst-italic fw-300"> Dashboard </span> </h6>
+                            <div class="img">
+                                <img src="assets/img/ft1.png" alt="">
+                            </div>
+                            <img src="assets/img/ft_bg1.jpg" alt="" class="bg">
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="feature-card dark-card wow fadeInUp" data-wow-delay="0.3s">
+                            <div class="icon">
+                                <img src="assets/img/icons/ft2.svg" alt="">
+                            </div>
+                            <!-- <div class="img">
+                                <img src="assets/img/ft3.png" alt="">
+                            </div> -->
+                            <div class="bars">
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                                <div class="bar"></div>
+                              </div>
+                            <div class="info">
+                                <h6 class="fsz-24"> Voice Support </h6>
+                                <div class="text fs-14px pt-30 mt-30 border-top"> Creating title for an AI-powered graphic generation tool. </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="feature-card justify-content-start wow fadeInUp" data-wow-delay="0.4s">
+                            <div class="icon-wrapper d-flex">
+                                <div class="icon">
+                                    <img src="assets/img/icons/ai.svg" alt="">
+                                </div>
+                                <h6 class="fsz-24 text-capitalize mt-2"> Creative <br> AI Idea </h6>
+                            </div>
+                            <div class="info">
+                                <div class="text fs-14px pt-30 mt-30 border-top color-666"> Creating title for an AI-powered graphic generation tool. </div>
+                            </div>
+                            <img src="assets/img/ft_bg2.jpg" alt="" class="bg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ====== end features ====== -->
+
+
+        <!-- ====== start about ====== -->
+        <section class="tc-about-st17">
+            <div class="container">
+                <div class="row align-items-end">
+                    <div class="col-lg-6">
+                        <div class="main-img wow zoomIn" data-wow-delay="0.1s">
+                            <img src="assets/img/ab1.jpg" alt="" class="img-cover">
+                        </div>
+                        <div class="ab-cards">
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="item wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="tag"> <span class="circle"></span> <span class="txt"> Ai Solution </span> </div>
+                                        <div class="cont mt-30">
+                                            <h6 class="fsz-24 text-uppercase"> Design Tools </h6>
+                                            <p class="fsz-14 color-666 mt-2"> Creating title for an AI-powered. </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="item wow fadeInUp" data-wow-delay="0.2s">
+                                        <div class="tag"> <span class="circle"></span> <span class="txt"> Ai Solution </span> </div>
+                                        <div class="cont mt-30">
+                                            <h6 class="fsz-24 text-uppercase"> Consulting </h6>
+                                            <p class="fsz-14 color-666 mt-2"> Creating title for an AI-powered. </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="info col-lg-10">
+                            <div class="section-head style-16">
+                                <h6 class="sub-title"> Awesome Features </h6>
+                                <h2> Neural Networks Developer Tools </h2>
+                            </div>
+                            <div class="text fs-16px color-666"> Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Ut finibus nisl mi, sed venenatis lectus into congue at. Curabitur semper tellus ac consectetur. </div>
+                        </div>
+                        <div class="sub-img wow zoomIn" data-wow-delay="0.1s">
+                            <img src="assets/img/ab2.jpg" alt="" class="img-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img src="assets/img/about_bg.png" alt="" class="dots">
+        </section>
+        <!-- ====== end about ====== -->
+
+
+        <!-- ====== start portfolio ====== -->
+        <section class="tc-portfolio-st17">
+            <div class="container">
+                <div class="section-head style-16 mb-30 text-center">
+                    <h6 class="sub-title mx-auto"> Ai Latest Cases </h6>
+                    <h2> Case Study For Ai Creative </h2>
+                </div>
+                <div class="cards">
+                    <div class="row">
+                        <div class="col-lg-4 colmn">
+                            <a href="#" class="card-item wow fadeInUp" data-wow-delay="0.1s">
+                                <div class="img">
+                                    <img src="assets/img/works/1.jpg" alt="">
+                                </div>
+                                <div class="info">
+                                    <h6> Robot AI Ton </h6>
+                                    <p> Creative </p>
+                                </div>
+                            </a>
+                            <a href="#" class="card-item wow fadeInUp" data-wow-delay="0.1s">
+                                <div class="img">
+                                    <img src="assets/img/works/2.jpg" alt="">
+                                </div>
+                                <div class="info">
+                                    <h6> Robot AI Ton </h6>
+                                    <p> Creative </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 colmn">
+                            <a href="#" class="card-item wow fadeInUp" data-wow-delay="0.2s">
+                                <div class="img">
+                                    <img src="assets/img/works/3.jpg" alt="">
+                                </div>
+                                <div class="info">
+                                    <h6> Robot AI Ton </h6>
+                                    <p> Creative </p>
+                                </div>
+                            </a>
+                            <a href="#" class="card-item wow fadeInUp" data-wow-delay="0.2s">
+                                <div class="img">
+                                    <img src="assets/img/works/4.jpg" alt="">
+                                </div>
+                                <div class="info">
+                                    <h6> Robot AI Ton </h6>
+                                    <p> Creative </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 colmn">
+                            <a href="#" class="card-item wow fadeInUp" data-wow-delay="0.3s">
+                                <div class="img">
+                                    <img src="assets/img/works/5.jpg" alt="">
+                                </div>
+                                <div class="info">
+                                    <h6> Robot AI Ton </h6>
+                                    <p> Creative </p>
+                                </div>
+                            </a>
+                            <a href="#" class="card-item wow fadeInUp" data-wow-delay="0.3s">
+                                <div class="img">
+                                    <img src="assets/img/works/6.jpg" alt="">
+                                </div>
+                                <div class="info">
+                                    <h6> Robot AI Ton </h6>
+                                    <p> Creative </p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="#" class="butn bg-orange4 text-white rounded-pill mt-50"> <span> View All Cases </span> </a>
+                </div>
+                <div class="social-wrapper">
+                    <div class="row align-items-center">
+                        <div class="col-lg-5">
+                            <h6> Join The Community </h6>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="social-icons text-lg-end">
+                                <a href="#"> <i class="fab fa-x-twitter"></i> </a>
+                                <a href="#"> <i class="fab fa-instagram"></i> </a>
+                                <a href="#"> <i class="fab fa-whatsapp"></i> </a>
+                                <a href="#"> <i class="fab fa-tiktok"></i> </a>
+                                <a href="#"> <i class="fab fa-snapchat-ghost"></i> </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img src="assets/img/work_shap1.png" alt="" class="shap1">
+            <img src="assets/img/section_foot.png" alt="" class="foot-shap">
+        </section>
+        <!-- ====== end portfolio ====== -->
+
+
+        <!-- ====== start process ====== -->
+        <section class="tc-process-st17">
+            <div class="container">
+                <h2 class="lg-title"> process section </h2>
+                <div class="cards">
+                    <div class="row gx-5">
+                        <div class="col-lg-3">
+                            <div class="process-card wow fadeInUp" data-wow-delay="0.1s">
+                                <span class="num"> 1 </span>
+                                <h4> Open Dashboard </h4>
+                                <div class="text"> Lorem Ipsum is simply dummy text of the printing and typesetting. </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3">
+                            <div class="process-card wow fadeInUp" data-wow-delay="0.2s">
+                                <span class="num"> 2 </span>
+                                <h4> AI Generate </h4>
+                                <div class="text"> Lorem Ipsum is simply dummy text of the printing and typesetting. </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3">
+                            <div class="process-card wow fadeInUp" data-wow-delay="0.3s">
+                                <span class="num"> 3 </span>
+                                <h4> AI Artwork </h4>
+                                <div class="text"> Lorem Ipsum is simply dummy text of the printing and typesetting. </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3">
+                            <div class="process-card wow fadeInUp" data-wow-delay="0.4s">
+                                <span class="num"> 4 </span>
+                                <h4> Output AI </h4>
+                                <div class="text"> Lorem Ipsum is simply dummy text of the printing and typesetting. </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ====== end process ====== -->
+
+
+        <!-- ====== start choose ====== -->
+        <section class="tc-choose-st17">
+            <div class="container-fluid">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <div class="img">
+                            <img src="assets/img/ch_lins.png" alt="" class="rotate-center">
+                            <img src="assets/img/ch_circs.png" alt="" class="rotate-center reverse bubbles">
+                            <img src="assets/img/ch_icons.png" alt="" class="rotate-center icons">
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="info">
+                            <div class="section-head style-16 mb-30">
+                                <h6 class="sub-title"> Lifetime Free Update </h6>
+                                <h2> Best Of Our Success Favorite <span class="fw-normal color-orange4 fst-italic"> Platforms </span> </h2>
+                            </div>
+                            <div class="text"> Creating a hero title for an AI-powered graphic generation tool to our requires a balance of creativity and clarit. Here are some good ideas. These titles aim to evoke the power and potential. </div>
+                            <ul class="check-list">
+                                <li> <span class="icon me-3"> <i class="fal fa-check"></i> </span> <span class="text"> AI-powered Content creation </span> </li>
+                                <li> <span class="icon me-3"> <i class="fal fa-check"></i> </span> <span class="text"> Copywriting tool that generates marketing </span> </li>
+                                <li> <span class="icon me-3"> <i class="fal fa-check"></i> </span> <span class="text"> AI digital marketing </span> </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ====== end choose ====== -->
+
+
+        <!-- ====== start testimonials ====== -->
+        <section class="tc-testimonials-st17">
+            <div class="container">
+                <div class="title-wrapper mb-5">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="section-head style-16">
+                                <h6 class="sub-title"> Our Testimonials </h6>
+                                <h2> What Client Says? </h2>
+                            </div>
+                        </div>
+                        <div class="arrows ms-lg-auto mt-5 mt-lg-0 mb-30">
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-slider">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="testi-card">
+                                <div class="date fs-16px color-666">
+                                    <img src="assets/img/icons/comma.svg" alt="" class="comma me-2">
+                                    <span class="txt"> Jul 13, 2021 </span>
+                                </div>
+                                <div class="main-txt fs-14px color-666 my-4 lh-6"> Phasellus eros lectus, ultricies ut nisl inleulemo rhoncusem. Maecenas molestgrie design medi maturity srrategy. Pharetra urtnna sapien into ultrices vel consequat ultrices praesent risus. Lorem porttitor libero. </div>
+                                <div class="user-wrapper">
+                                    <div class="avatar">
+                                        <img src="assets/img/testi/1.jpg" alt="">
+                                    </div>
+                                    <div class="cont">
+                                        <h6> Tawam Rahman </h6>
+                                        <small> Support Consultant </small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testi-card">
+                                <div class="date fs-16px color-666">
+                                    <img src="assets/img/icons/comma.svg" alt="" class="comma me-2">
+                                    <span class="txt"> Jul 13, 2021 </span>
+                                </div>
+                                <div class="main-txt fs-14px color-666 my-4 lh-6"> Phasellus eros lectus, ultricies ut nisl inleulemo rhoncusem. Maecenas molestgrie design medi maturity srrategy. Pharetra urtnna sapien into ultrices vel consequat ultrices praesent risus. Lorem porttitor libero. </div>
+                                <div class="user-wrapper">
+                                    <div class="avatar">
+                                        <img src="assets/img/testi/2.jpg" alt="">
+                                    </div>
+                                    <div class="cont">
+                                        <h6> Tawam Rahman </h6>
+                                        <small> Support Consultant </small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="testi-card">
+                                <div class="date fs-16px color-666">
+                                    <img src="assets/img/icons/comma.svg" alt="" class="comma me-2">
+                                    <span class="txt"> Jul 13, 2021 </span>
+                                </div>
+                                <div class="main-txt fs-14px color-666 my-4 lh-6"> Phasellus eros lectus, ultricies ut nisl inleulemo rhoncusem. Maecenas molestgrie design medi maturity srrategy. Pharetra urtnna sapien into ultrices vel consequat ultrices praesent risus. Lorem porttitor libero. </div>
+                                <div class="user-wrapper">
+                                    <div class="avatar">
+                                        <img src="assets/img/testi/3.jpg" alt="">
+                                    </div>
+                                    <div class="cont">
+                                        <h6> Tawam Rahman </h6>
+                                        <small> Support Consultant </small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img src="assets/img/section_foot.png" alt="" class="foot-shap">
+        </section>
+        <!-- ====== end testimonials ====== -->
+
+
+        <!-- ====== start blog ====== -->
+        <section class="tc-blog-st17">
+            <div class="container">
+                <div class="section-head style-16 mb-4 text-center">
+                    <h6 class="sub-title mx-auto"> News And Blogs  </h6>
+                    <h2> Latest News & Trends </h2>
+                </div>
+                <div class="posts">
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <a href="#" class="post-card wow fadeInUp" data-wow-delay="0.1s">
+                                <div class="img">
+                                    <img src="assets/img/blog/1.jpg" alt="">
+                                </div>
+                                <div class="info">
+                                    <div class="date-wrapper">
+                                        <span class="tag"> Digital Studio </span>
+                                        <span class="date"> 24 Jun 2024 </span>
+                                    </div>
+                                    <h5 class="title"> How to Build a Strong AI Brand Identity. </h5>
+                                </div>
+                                <div class="tags">
+                                    <span class="tag"> AI </span>
+                                    <span class="tag"> Animation </span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4">
+                            <a href="#" class="post-card wow fadeInUp" data-wow-delay="0.2s">
+                                <div class="img">
+                                    <img src="assets/img/blog/2.jpg" alt="">
+                                </div>
+                                <div class="info">
+                                    <div class="date-wrapper">
+                                        <span class="tag"> Digital Studio </span>
+                                        <span class="date"> 24 Jun 2024 </span>
+                                    </div>
+                                    <h5 class="title"> How AI is Transforming the Future of Business. </h5>
+                                </div>
+                                <div class="tags">
+                                    <span class="tag"> Content </span>
+                                    <span class="tag"> Creative </span>
+                                    <span class="tag"> AI </span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-4">
+                            <a href="#" class="post-card wow fadeInUp" data-wow-delay="0.3s">
+                                <div class="img">
+                                    <img src="assets/img/blog/3.jpg" alt="">
+                                </div>
+                                <div class="info">
+                                    <div class="date-wrapper">
+                                        <span class="tag"> Digital Studio </span>
+                                        <span class="date"> 24 Jun 2024 </span>
+                                    </div>
+                                    <h5 class="title"> The Role of AI SaaS in Enhancing Cybersecurity. </h5>
+                                </div>
+                                <div class="tags">
+                                    <span class="tag"> AI </span>
+                                    <span class="tag"> Animation </span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="#" class="butn bg-orange4 text-white rounded-pill mt-50"> <span> View more posts </span> </a>
+                </div>
+            </div>
+        </section>
+        <!-- ====== end blog ====== -->
+
+
+        <!-- ====== start instagram ====== -->
+        <section class="tc-instagram-st17">
+            <div class="instagram-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a href="#" class="item">
+                            <img src="assets/img/instagram/1.jpg" alt="" class="img-cover">
+                            <span class="icon"> <i class="fab fa-instagram"></i> </span>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="#" class="item">
+                            <img src="assets/img/instagram/2.jpg" alt="" class="img-cover">
+                            <span class="icon"> <i class="fab fa-instagram"></i> </span>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="#" class="item">
+                            <img src="assets/img/instagram/3.jpg" alt="" class="img-cover">
+                            <span class="icon"> <i class="fab fa-instagram"></i> </span>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="#" class="item">
+                            <img src="assets/img/instagram/4.jpg" alt="" class="img-cover">
+                            <span class="icon"> <i class="fab fa-instagram"></i> </span>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="#" class="item">
+                            <img src="assets/img/instagram/5.jpg" alt="" class="img-cover">
+                            <span class="icon"> <i class="fab fa-instagram"></i> </span>
+                        </a>
+                    </div>
+                    <div class="swiper-slide">
+                        <a href="#" class="item">
+                            <img src="assets/img/instagram/2.jpg" alt="" class="img-cover">
+                            <span class="icon"> <i class="fab fa-instagram"></i> </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ====== end instagram ====== -->
+
+
+    </main>
+    <!--End-Contents-->
+
+
+    <!-- ====== start footer ====== -->
+    <footer class="tc-footer-st17">
+        <div class="container">
+            <div class="row gx-0 justify-content-between">
+                <div class="col-lg-3 col-sm-6">
+                    <div class="foot-info pe-lg-5">
+                        <a href="#" class="foot-logo">
+                            <img src="assets/img/logo_17.svg" alt="" class="logo">
+                        </a>
+                        <div class="text fs-16px color-999 my-3"> AI tools can create unique visual either inoful based on input. </div>
+                        <h6> <a href="#" class="fs-16px fw-500 text-decoration-underline"> contact@iteck.ai </a> </h6>
+                        <a href="#" class="butn bg-orange4 text-white rounded-pill mt-30"> <span> Generate Now </span> </a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="links-group mt-5 mt-lg-0">
+                        <div class="foot-title">
+                            Navigation
+                        </div>
+                        <ul>
+                            <li>
+                                <a href="#">Home</a>
+                            </li>
+                            <li>
+                                <a href="#">About Us</a>
+                            </li>
+                            <li>
+                                <a href="#">Services</a>
+                            </li>
+                            <li>
+                                <a href="#">Page</a>
+                            </li>
+                            <li>
+                                <a href="#">Blog</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="links-group mt-5 mt-lg-0">
+                        <div class="foot-title">
+                            Services
+                        </div>
+                        <ul>
+                            <li>
+                                <a href="#">Content Writing</a>
+                            </li>
+                            <li>
+                                <a href="#">SEO Services</a>
+                            </li>
+                            <li>
+                                <a href="#">Brain Storming</a>
+                            </li>
+                            <li>
+                                <a href="#">Podcast Script</a>
+                            </li>
+                            <li>
+                                <a href="#">Email Marketing</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="foot-newsletter mt-5 mt-lg-0">
+                        <div class="foot-title">
+                            Newsletter
+                        </div>
+                        <small class="color-666">Register now to get latest updates on <br> promotions & coupons. </small>
+                        <form action="contact.php" class="form mt-30" method="post">
+                            <div class="form-group">
+                                <input type="text" placeholder="Enter your email">
+                                <button> <i class="fal fa-paper-plane"></i> </button>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                                <label class="form-check-label" for="flexCheckDefault">
+                                    I Agree with the terms and conditions
+                                </label>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="foot">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <small class="fs-16px color-999">
+                            All Rights Reserved. Designed by
+                            <a href="https://themeforest.net/user/themescamp" class="fw-bold text-decoration-underline text-dark">ThemesCamp</a>
+                            2024
+                        </small>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="foot-links text-lg-end mt-4 mt-lg-0">
+                            <a href="#"> Terms of Service </a>
+                            <a href="#"> Privacy policy </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- ====== end footer ====== -->
+     
+
+    <!-- ====== start to top button ====== -->
+    <a href="#" class="to_top bg-gray rounded-circle icon-40 d-inline-flex align-items-center justify-content-center">
+        <i class="bi bi-chevron-up fs-6 text-dark"></i>
+    </a>
+    <!-- ====== end to top button ====== -->
+
+    <!-- ====== request ====== -->
+    <script src="assets/js/lib/jquery-3.0.0.min.js"></script>
+    <script src="assets/js/lib/jquery-migrate-3.0.0.min.js"></script>
+    <script src="assets/js/lib/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/lib/wow.min.js"></script>
+    <script src="assets/js/lib/jquery.fancybox.js"></script>
+    <script src="assets/js/lib/lity.js"></script>
+    <script src="assets/js/lib/swiper.min.js"></script>
+    <script src="assets/js/lib/jquery.waypoints.min.js"></script>
+    <script src="assets/js/lib/jquery.counterup.js"></script>
+    <!-- <script src="assets/js/lib/pace.js"></script> -->
+    <script src="assets/js/lib/scrollIt.min.js"></script>
+    <script src="assets/js/lib/gsap.min.js"></script>
+    <script src="assets/js/lib/matter.js"></script>
+    <script src="assets/js/lib/throwable.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

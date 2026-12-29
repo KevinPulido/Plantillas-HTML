@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="description" content="Ember is an AI personal coaching app with daily check-ins, habit tracking with AI nudges, journaling prompts and plans that adapt. CBT-based. Free to start.">
+
+	<!-- Document Title
+	============================================= -->
+	<title>Ember: AI Personal Coaching App for Daily Check-ins and Habits</title>
+
+	<meta property="og:title" content="Ember: AI Personal Coaching App">
+	<meta property="og:description" content="Your personal coach, always available. AI coaching that adapts to you.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://example.com/">
+	<meta property="og:image" content="demos/ai-coaching-app/images/ai-coaching-app-01.webp">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#FFA463">
+	<link rel="canonical" href="https://example.com/">
+	<link rel="icon" href="https://canvasbuilder.co/canvashtml/favicon.png">
+
+	<!-- Font Imports -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Red+Hat+Display:wght@500;600;700&display=swap">
+
+	<!-- Core Style -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<!-- Niche Demo Style -->
+	<link rel="stylesheet" href="demos/ai-coaching-app/ai-coaching-app.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="css/custom.css">
+
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "Organization",
+	"name": "Ember",
+	"url": "https://example.com/",
+	"description": "AI personal coaching app with daily check-ins, habit tracking and plans that adapt."
+}
+	</script>
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "FAQPage",
+	"mainEntity": [{
+			"@type": "Question",
+			"name": "Is Ember free?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes. Free covers basic tracking. Pro is $14.99 a month and Premium + Human Coach is $79 a month."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Is it based on CBT?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes. Ember uses CBT-based techniques and the ICF coaching methodology."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How is it different from a habit tracker?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "A tracker records what you did. Ember asks why, notices patterns and rewrites your plan."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Can I upgrade to a human coach?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes, any time, with Premium."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Is Ember therapy?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "No. It is coaching for goals and habits; for mental health care, see a professional."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Are my journal entries private?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Your entries are yours. A coach sees only what you choose to share."
+			}
+		}
+	]
+}
+	</script>
+</head>
+
+<body class="stretched">
+
+	<a class="visually-hidden-focusable" href="#cb-main">Skip to content</a>
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="transparent-header" data-sticky-class="not-dark">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+
+						<!-- Logo
+						============================================= -->
+						<div id="logo">
+							<a href="#home">
+								<img class="logo-default" srcset="demos/ai-coaching-app/images/logo.png, demos/ai-coaching-app/images/logo@2x.png 2x" src="demos/ai-coaching-app/images/logo@2x.png" alt="Ember">
+								<img class="logo-dark" srcset="demos/ai-coaching-app/images/logo-dark.png, demos/ai-coaching-app/images/logo-dark@2x.png 2x" src="demos/ai-coaching-app/images/logo-dark@2x.png" alt="Ember">
+							</a>
+						</div><!-- #logo end -->
+
+						<div class="header-misc">
+							<a href="#cta-hero" class="em-pill em-pill-sm">Get the app</a>
+						</div>
+
+						<div class="primary-menu-trigger">
+							<button class="cnvs-hamburger" type="button" title="Open Mobile Menu" aria-label="Open mobile menu">
+								<span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+							</button>
+						</div>
+
+						<!-- Primary Navigation
+						============================================= -->
+						<nav class="primary-menu" aria-label="Main navigation">
+							<ul class="menu-container">
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#features"><div>Features</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#method"><div>Method</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#stories"><div>Stories</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#pricing"><div>Pricing</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#faq"><div>FAQ</div></a></li>
+							</ul>
+						</nav><!-- .primary-menu end -->
+
+					</div>
+				</div>
+			</div>
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<!-- Hero
+		============================================= -->
+		<section id="home" class="em-hero include-header" aria-label="Introduction">
+			<div class="container em-hero-inner">
+				<span class="em-chip"><i class="em-dot" aria-hidden="true"></i>Ember, your AI coach</span>
+				<h1 class="em-h1">
+					<span class="em-h1-small">Your personal coach,</span>
+					<span class="em-giant" data-animate="fadeInUp">Always Available</span>
+				</h1>
+				<div class="em-hero-stage">
+					<div class="em-hero-copy">
+						<p class="em-lead">AI coaching that adapts to you: daily check-ins, habits and plans that change when your week does.</p>
+						<a id="cta-hero" href="#pricing" class="em-pill">Get the app free</a>
+						<a href="#a-day" class="em-link">See a day with Ember</a>
+					</div>
+					<figure class="em-hero-media" role="img" aria-label="Ember app, Today screen: 2 of 3 goals">
+						<div class="em-phone em-phone-hero">
+							<div class="em-screen">
+								<div class="em-greet">Good morning, Maya</div>
+								<img class="em-screen-img" src="demos/ai-coaching-app/images/ai-coaching-app-01.webp" alt="Maya by her window at sunrise" width="240" height="96" fetchpriority="high">
+								<div class="em-ring" style="--p:67"><b>2 of 3</b><span>goals</span></div>
+								<ul class="em-goals">
+									<li class="done"><i class="bi-check-lg" aria-hidden="true"></i>Drink water first</li>
+									<li class="done"><i class="bi-check-lg" aria-hidden="true"></i>10-minute walk</li>
+									<li><i class="bi-circle" aria-hidden="true"></i>Plan tomorrow</li>
+								</ul>
+								<div class="em-mood"><span>Energy</span><i class="em-slider"><b></b></i></div>
+								<div class="em-tabs"><i class="bi-sun" aria-hidden="true"></i><i class="bi-check2-square" aria-hidden="true"></i><i class="bi-journal-text" aria-hidden="true"></i><i class="bi-list-check" aria-hidden="true"></i><i class="bi-graph-up" aria-hidden="true"></i></div>
+							</div>
+						</div>
+						<div class="em-float em-float-streak"><i class="bi-fire" aria-hidden="true"></i><strong>12-day streak</strong><span>Your longest this year</span></div>
+						<div class="em-float em-float-nudge"><span class="em-label">AI nudge</span>You write best at 7:30. Want a 3-minute prompt?</div>
+					</figure>
+				</div>
+			</div>
+		</section><!-- #home end -->
+
+		<main id="cb-main">
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap p-0">
+
+				<!-- Reviews
+				============================================= -->
+				<section id="reviews" class="em-proof">
+					<div class="container em-proof-row">
+						<div class="em-proof-lead">
+							<div class="em-display">4.7</div>
+							<div class="em-stars" role="img" aria-label="4.7 out of 5 stars"><i class="bi-star-fill" aria-hidden="true"></i><i class="bi-star-fill" aria-hidden="true"></i><i class="bi-star-fill" aria-hidden="true"></i><i class="bi-star-fill" aria-hidden="true"></i><i class="bi-star-fill" aria-hidden="true"></i></div>
+							<p class="em-small">on the App Store, from 20,000+ reviews</p>
+						</div>
+						<div class="em-ticker" role="marquee" aria-label="Ember at a glance">
+							<ul class="em-ticker-track">
+								<li>CBT-based</li>
+								<li>ICF coaching methodology</li>
+								<li>Free to start</li>
+								<li>Human coach on request</li>
+								<li>20,000+ reviews</li>
+								<li aria-hidden="true">CBT-based</li>
+								<li aria-hidden="true">ICF coaching methodology</li>
+								<li aria-hidden="true">Free to start</li>
+								<li aria-hidden="true">Human coach on request</li>
+								<li aria-hidden="true">20,000+ reviews</li>
+							</ul>
+						</div>
+					</div>
+				</section><!-- #reviews end -->
+
+				<!-- Why Ember
+				============================================= -->
+				<section id="why" class="em-statement">
+					<div class="container">
+						<h2 class="em-statement-h">You don't need more motivation. You need <img src="demos/ai-coaching-app/images/ai-coaching-app-02.webp" alt="Hands checking a daily goal on a phone" width="160" height="120" loading="lazy"> someone to notice, <img src="demos/ai-coaching-app/images/ai-coaching-app-03.webp" alt="A woman writing in her journal" width="160" height="120" loading="lazy"> to ask, <img src="demos/ai-coaching-app/images/ai-coaching-app-04.webp" alt="A walk at golden hour" width="160" height="120" loading="lazy"> to adjust the plan.</h2>
+						<div class="row g-5 md:g-12 em-statement-row">
+							<div class="md:col-4">
+								<p class="em-lead em-rule">For people who start strong and drift.</p>
+							</div>
+							<div class="md:col-4">
+								<p class="em-lead em-rule">For people carrying too much.</p>
+							</div>
+							<div class="md:col-4">
+								<p class="em-lead em-rule">For people who want a coach, just not on a Tuesday at 4pm.</p>
+							</div>
+						</div>
+					</div>
+				</section><!-- #why end -->
+
+				<!-- Features
+				============================================= -->
+				<section id="features" class="em-features">
+					<div class="container">
+						<span class="em-chip"><i class="em-dot" aria-hidden="true"></i>What's inside</span>
+						<h2 class="em-h2">Everything a coach does between sessions</h2>
+						<div class="em-bento">
+							<article class="em-tile em-tile-lead">
+								<h3 class="em-h3">Personalised action plans</h3>
+								<p>Three steps a week, rewritten when your week changes.</p>
+								<ul class="em-plan">
+									<li><b>Mon 4</b>Plan the week with Ember</li>
+									<li><b>Wed 6</b>Three 20-minute focus blocks</li>
+									<li class="adj"><b>Fri 8</b>Moved to Sat 9 <em>adjusted by Ember</em></li>
+								</ul>
+							</article>
+							<article class="em-tile">
+								<h3 class="em-h3">Daily goal check-ins</h3>
+								<p>Three questions, one minute, every morning.</p>
+								<div class="em-ticks"><i class="bi-check-circle-fill" aria-hidden="true"></i><i class="bi-check-circle-fill" aria-hidden="true"></i><i class="bi-circle" aria-hidden="true"></i></div>
+							</article>
+							<article class="em-tile">
+								<h3 class="em-h3">Habit tracking with AI nudges</h3>
+								<p>Nudges that arrive when you tend to slip.</p>
+								<div class="em-streak"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></div>
+							</article>
+							<article class="em-tile">
+								<h3 class="em-h3">Reflective journaling prompts</h3>
+								<p class="em-prompt">What went better than you expected today?</p>
+							</article>
+							<article class="em-tile">
+								<h3 class="em-h3">Progress visualisation</h3>
+								<p>See the trend, not just today.</p>
+								<svg class="em-spark" viewBox="0 0 160 50" role="img" aria-label="Rising progress line">
+									<polyline points="2,44 30,38 56,40 84,26 112,22 140,10 158,6" />
+								</svg>
+							</article>
+							<article class="em-tile">
+								<h3 class="em-h3">Mood and energy logging</h3>
+								<p>A five-step dial that takes five seconds.</p>
+								<div class="em-dial"><i></i><i></i><i></i><i class="on"></i><i></i></div>
+							</article>
+							<article class="em-tile">
+								<h3 class="em-h3">Video coaching modules</h3>
+								<p>On demand, five to ten minutes each.</p>
+								<div class="em-thumb"><i class="bi-play-fill" aria-hidden="true"></i></div>
+							</article>
+							<article class="em-tile em-tile-wide">
+								<h3 class="em-h3">1-on-1 human coach</h3>
+								<p>A certified coach on top of everything Ember does.</p>
+								<a href="#human-coach" class="em-link">See how it works</a>
+							</article>
+						</div>
+					</div>
+				</section><!-- #features end -->
+
+				<!-- A Day with Ember
+				============================================= -->
+				<section id="a-day" class="em-day">
+					<div class="container">
+						<span class="em-chip"><i class="em-dot" aria-hidden="true"></i>See it working</span>
+						<h2 class="em-h2">A day with Ember</h2>
+						<div class="em-chips" role="tablist" aria-label="Moments in the day">
+							<button class="em-tchip active" role="tab" aria-selected="true" data-day="0" type="button">7:40 Check-in</button>
+							<button class="em-tchip" role="tab" aria-selected="false" data-day="1" type="button">12:30 Nudge</button>
+							<button class="em-tchip" role="tab" aria-selected="false" data-day="2" type="button">18:00 Mood</button>
+							<button class="em-tchip" role="tab" aria-selected="false" data-day="3" type="button">21:30 Journal</button>
+						</div>
+						<div class="em-day-stage" id="day-stage" data-active="0" data-demo="scene" data-scene-label="A day with Ember: check-in, nudge, mood log and journal prompt" data-scene-autoplay="false">
+							<div class="em-notes em-notes-l">
+								<p class="em-note" data-for="0">Ember asks three questions, then sets the day's goals from your answers.</p>
+								<p class="em-note" data-for="1">Ember sees you skip lunch walks on busy Tuesdays, so it asks before you do.</p>
+							</div>
+							<div class="em-phone em-phone-big">
+								<div class="em-screen">
+									<div class="em-pane" data-pane="0">
+										<div class="em-greet">Good morning, Maya</div>
+										<ul class="em-goals">
+											<li class="done"><i class="bi-check-lg" aria-hidden="true"></i>Drink water first</li>
+											<li><i class="bi-circle" aria-hidden="true"></i>10-minute walk</li>
+											<li><i class="bi-circle" aria-hidden="true"></i>Plan tomorrow</li>
+										</ul>
+									</div>
+									<div class="em-pane" data-pane="1"><span class="em-label">AI nudge</span>
+										<div class="em-bubble">Lunch break soon. Walk for 10 minutes?</div>
+										<div class="em-btnrow"><b>Yes, remind me</b><i>Not today</i></div>
+									</div>
+									<div class="em-pane" data-pane="2">
+										<div class="em-greet">How are you now?</div>
+										<div class="em-dial em-dial-big"><i></i><i></i><i></i><i class="on"></i><i></i></div>
+										<p class="em-small">Energy 4 of 5</p>
+									</div>
+									<div class="em-pane" data-pane="3"><span class="em-label">Journal prompt</span>
+										<div class="em-bubble">What went better than you expected today?</div>
+										<div class="em-lines"><i></i><i></i><i></i></div>
+									</div>
+								</div>
+							</div>
+							<div class="em-notes em-notes-r">
+								<p class="em-note" data-for="2">A five-second log. Ember compares it with your sleep and your skipped goals.</p>
+								<p class="em-note" data-for="3">One prompt, chosen from today's mood, never a blank page.</p>
+							</div>
+						</div>
+						<p class="em-lead em-learned" id="day-learned" aria-live="polite">What Ember learned: you do best when the day starts with one small win.</p>
+					</div>
+				</section><!-- #a-day end -->
+
+				<!-- Method
+				============================================= -->
+				<section id="method" class="em-method dark">
+					<div class="container">
+						<span class="em-chip em-chip-ink"><i class="em-dot" aria-hidden="true"></i>The method</span>
+						<h2 class="em-h1">Coaching built on CBT and the ICF method</h2>
+						<ol class="em-steps">
+							<li><span class="em-display">1</span>
+								<h3 class="em-h3">Listen</h3>
+								<p>Daily check-ins and mood logs show how you really are.</p>
+							</li>
+							<li><span class="em-display">2</span>
+								<h3 class="em-h3">Understand</h3>
+								<p>CBT-based questions spot the thoughts that stall you.</p>
+							</li>
+							<li><span class="em-display">3</span>
+								<h3 class="em-h3">Adapt</h3>
+								<p>Your plan is rewritten when your week changes.</p>
+							</li>
+							<li><span class="em-display">4</span>
+								<h3 class="em-h3">Grow</h3>
+								<p>Progress you can see, and a human coach when you want one.</p>
+							</li>
+						</ol>
+						<div class="row g-5 md:g-7">
+							<div class="md:col-6">
+								<div class="em-badge dark">
+									<h3 class="em-h3">CBT-based</h3>
+									<p>Cognitive behavioural techniques for noticing and reframing unhelpful thoughts.</p>
+								</div>
+							</div>
+							<div class="md:col-6">
+								<div class="em-badge dark">
+									<h3 class="em-h3">ICF coaching methodology</h3>
+									<p>Powerful questions and your own goals at the centre.</p>
+								</div>
+							</div>
+						</div>
+						<p class="em-small em-note-ink">Ember is coaching, not therapy.</p>
+					</div>
+				</section><!-- #method end -->
+
+				<!-- Results
+				============================================= -->
+				<section id="results" class="em-results">
+					<div class="container">
+						<h2 class="em-h2">What changes after 90 days</h2>
+						<div class="row g-0 em-figs">
+							<div class="md:col-4">
+								<div class="em-fig">
+									<div class="em-display">73%</div>
+									<p>still check in after 90 days</p>
+								</div>
+							</div>
+							<div class="md:col-4">
+								<div class="em-fig">
+									<div class="em-display">4 in 5</div>
+									<p>hit their first goal within 30 days</p>
+								</div>
+							</div>
+							<div class="md:col-4">
+								<div class="em-fig">
+									<div class="em-display">68%</div>
+									<p>report better energy by week six</p>
+								</div>
+							</div>
+						</div>
+						<p class="em-small em-muted">Source: Ember member survey</p>
+						<svg class="em-chart" viewBox="0 0 800 200" role="img" aria-label="Consistency rising over twelve weeks">
+							<path class="area" d="M0,170 C100,160 160,140 260,125 C380,105 460,110 560,70 C660,40 740,28 800,20 L800,200 L0,200 Z" />
+							<path class="line" d="M0,170 C100,160 160,140 260,125 C380,105 460,110 560,70 C660,40 740,28 800,20" />
+						</svg>
+						<div class="em-chart-axis"><span>Week 1</span><span>Week 12</span></div>
+					</div>
+				</section><!-- #results end -->
+
+				<!-- Stories
+				============================================= -->
+				<section id="stories" class="em-stories">
+					<div class="container">
+						<span class="em-chip"><i class="em-dot" aria-hidden="true"></i>20,000 reviews, 4.7 stars</span>
+						<h2 class="em-h2">Real people. Real turnarounds.</h2>
+						<div class="row g-5 md:g-7 em-story-row">
+							<article class="md:col-4 em-story">
+								<figure><img src="demos/ai-coaching-app/images/ai-coaching-app-05.webp" alt="Maya at her kitchen table in morning light" width="640" height="960" loading="lazy">
+									<figcaption><span class="em-giant-n">112</span>day streak</figcaption>
+								</figure>
+								<h3 class="em-h3">Maya, product manager</h3>
+								<p class="em-from">Burnt out → morning routine back</p>
+								<p>"Ember noticed I only skipped goals on Thursdays. We moved the hard stuff and the streak held."</p>
+							</article>
+							<article class="md:col-4 em-story">
+								<figure><img src="demos/ai-coaching-app/images/ai-coaching-app-06.webp" alt="Dev tying his running shoes by a window" width="640" height="960" loading="lazy">
+									<figcaption><span class="em-giant-n">3x</span>workouts a week</figcaption>
+								</figure>
+								<h3 class="em-h3">Dev, first-time founder</h3>
+								<p class="em-from">Skipped everything → three sessions a week</p>
+								<p>"It never made me feel behind. It just made the next step smaller until I did it."</p>
+							</article>
+							<article class="md:col-4 em-story">
+								<figure><img src="demos/ai-coaching-app/images/ai-coaching-app-07.webp" alt="Lena laughing on her sofa with a notebook" width="640" height="960" loading="lazy">
+									<figcaption><span class="em-giant-n">6</span>weeks to feeling like myself</figcaption>
+								</figure>
+								<h3 class="em-h3">Lena, back from parental leave</h3>
+								<p class="em-from">Overwhelmed → one clear plan</p>
+								<p>"The journal prompts gave me words for it. The plan gave me one thing to do each day."</p>
+							</article>
+						</div>
+					</div>
+				</section><!-- #stories end -->
+
+				<!-- Human Coach
+				============================================= -->
+				<section id="human-coach" class="em-human">
+					<div class="container">
+						<div class="row align-items-center g-7 lg:g-12">
+							<div class="lg:col-5">
+								<span class="em-chip"><i class="em-dot" aria-hidden="true"></i>1-on-1 human coach</span>
+								<h2 class="em-h1">When you want a person too</h2>
+								<p class="em-lead">A real coach who starts from the plan Ember built with you.</p>
+								<ul class="em-rows">
+									<li>Matched to your goals</li>
+									<li>Sees only what you share</li>
+									<li>Sessions follow the ICF coaching methodology</li>
+								</ul>
+								<p class="em-h3">Premium + Human Coach, $79 a month</p>
+								<a href="#pricing" class="em-pill">See the plans</a>
+							</div>
+							<div class="lg:col-7 em-bleed">
+								<img src="demos/ai-coaching-app/images/ai-coaching-app-08.webp" alt="A coach and client reviewing an action plan on a tablet" width="1536" height="1024" loading="lazy">
+								<div class="em-card em-card-note">Your coach starts from the plan Ember built with you</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #human-coach end -->
+
+				<!-- Pricing
+				============================================= -->
+				<section id="pricing" class="em-pricing">
+					<div class="container">
+						<h2 class="em-h2 text-center">Start free. Grow when you're ready.</h2>
+						<div class="row g-5 lg:g-7 em-plans align-items-start" data-cx="compare-table">
+							<div class="lg:col-4">
+								<div class="em-plan-col">
+									<h3 class="em-h3">Free</h3>
+									<div class="em-display">$0</div>
+									<p class="em-who">For basic tracking.</p>
+									<a href="#cta-close" class="em-link">Start free</a>
+									<ul class="em-feat">
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Daily goal check-ins</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Habit tracking</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Mood and energy logging</li>
+										<li class="n"><i class="bi-dash" aria-hidden="true"></i>AI nudges</li>
+										<li class="n"><i class="bi-dash" aria-hidden="true"></i>Personalised action plans</li>
+										<li class="n"><i class="bi-dash" aria-hidden="true"></i>Reflective journaling prompts</li>
+										<li class="n"><i class="bi-dash" aria-hidden="true"></i>Progress visualisation</li>
+										<li class="n"><i class="bi-dash" aria-hidden="true"></i>Video coaching modules</li>
+										<li class="n"><i class="bi-dash" aria-hidden="true"></i>1-on-1 human coach</li>
+									</ul>
+								</div>
+							</div>
+							<div class="lg:col-4">
+								<div class="em-plan-col em-plan-pro">
+									<span class="em-chip em-chip-acc">Recommended</span>
+									<h3 class="em-h3">Pro</h3>
+									<div class="em-display">$14.99<small>/mo</small></div>
+									<p class="em-who">Full AI coaching, every day.</p>
+									<a id="cta-pricing" href="#cta-close" class="em-pill">Try Pro</a>
+									<ul class="em-feat">
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Daily goal check-ins</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Habit tracking</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Mood and energy logging</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>AI nudges</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Personalised action plans</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Reflective journaling prompts</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Progress visualisation</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Video coaching modules</li>
+										<li class="n"><i class="bi-dash" aria-hidden="true"></i>1-on-1 human coach</li>
+									</ul>
+								</div>
+							</div>
+							<div class="lg:col-4">
+								<div class="em-plan-col">
+									<h3 class="em-h3">Premium + Human Coach</h3>
+									<div class="em-display">$79<small>/mo</small></div>
+									<p class="em-who">Everything in Pro with a coach of your own.</p>
+									<a href="#cta-close" class="em-pill">Meet your coach</a>
+									<ul class="em-feat">
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Daily goal check-ins</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Habit tracking</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Mood and energy logging</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>AI nudges</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Personalised action plans</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Reflective journaling prompts</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Progress visualisation</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>Video coaching modules</li>
+										<li class="y"><i class="bi-check-lg" aria-hidden="true"></i>1-on-1 human coach</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #pricing end -->
+
+				<!-- FAQ
+				============================================= -->
+				<section id="faq" class="em-faq">
+					<div class="container">
+						<div class="row g-7 lg:g-12">
+							<div class="lg:col-4">
+								<div class="em-faq-side">
+									<h2 class="em-h2">Questions people ask before they start</h2>
+									<p class="em-muted">Short answers. If yours isn't here, ask in the app.</p>
+									<figure class="em-faq-photo"><img src="demos/ai-coaching-app/images/ai-coaching-app-09.webp" alt="A person reading a notebook with tea at a sunny kitchen counter" width="640" height="480" loading="lazy">
+										<figcaption class="em-card">Ember is coaching, not therapy.</figcaption>
+									</figure>
+								</div>
+							</div>
+							<div class="lg:col-8">
+								<div class="em-qa">
+									<h3 class="em-h3">Is Ember free?</h3>
+									<p>Yes. Free covers basic tracking. Pro is $14.99 a month and Premium + Human Coach is $79 a month.</p>
+								</div>
+								<div class="em-qa">
+									<h3 class="em-h3">Is it based on CBT?</h3>
+									<p>Yes. Ember uses CBT-based techniques and the ICF coaching methodology.</p>
+								</div>
+								<div class="em-qa">
+									<h3 class="em-h3">How is it different from a habit tracker?</h3>
+									<p>A tracker records what you did. Ember asks why, notices patterns and rewrites your plan.</p>
+								</div>
+								<div class="em-qa">
+									<h3 class="em-h3">Can I upgrade to a human coach?</h3>
+									<p>Yes, any time, with Premium.</p>
+								</div>
+								<div class="em-qa">
+									<h3 class="em-h3">Is Ember therapy?</h3>
+									<p>No. It is coaching for goals and habits; for mental health care, see a professional.</p>
+								</div>
+								<div class="em-qa">
+									<h3 class="em-h3">Are my journal entries private?</h3>
+									<p>Your entries are yours. A coach sees only what you choose to share.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #faq end -->
+
+				<!-- Get the App
+				============================================= -->
+				<section id="get" class="em-close">
+					<div class="container">
+						<div class="row g-7 lg:g-12 align-items-start">
+							<div class="lg:col-6 em-close-copy">
+								<h2 class="em-display">Your coach is already awake.</h2>
+								<p class="em-lead">Free to start. Pro from $14.99 a month.</p>
+								<div class="em-actions">
+									<a id="cta-close" href="#" class="em-pill"><i class="bi-apple" aria-hidden="true"></i>Download on the App Store</a>
+									<a id="cta-close-play" href="#" class="em-pill"><i class="bi-google-play" aria-hidden="true"></i>Get it on Google Play</a>
+								</div>
+							</div>
+							<div class="lg:col-6 em-close-media">
+								<figure class="em-close-photo"><img src="demos/ai-coaching-app/images/ai-coaching-app-10.webp" alt="A woman holding her phone by a sunlit window at sunrise" width="1024" height="1536" loading="lazy"></figure>
+								<div class="em-close-panel"><strong>4.7 on the App Store</strong>
+									<p>from 20,000+ reviews. Today: 3 goals, 1 breath, 1 line in your journal.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #get end -->
+
+			</div>
+		</section><!-- #content end -->
+
+		</main><!-- #cb-main end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="dark">
+			<div class="container">
+
+				<!-- Footer Widgets
+				============================================= -->
+				<div class="footer-widgets-wrap">
+					<div class="row g-0 em-doors">
+						<div class="md:col-4 em-door">
+							<h3 class="em-h2">Get the app</h3>
+							<p>iPhone and Android. Free to start.</p>
+							<div class="em-actions"><a href="#cta-close" class="em-pill em-pill-inv">App Store</a><a href="#cta-close-play" class="em-pill em-pill-inv">Google Play</a></div>
+						</div>
+						<div class="md:col-4 em-door">
+							<h3 class="em-h2">Meet a human coach</h3>
+							<p>Premium pairs you with a coach for $79 a month.</p><a href="#pricing" class="em-link">See the plans</a>
+						</div>
+						<div class="md:col-4 em-door">
+							<h3 class="em-h2">See how it works</h3>
+							<p>A day with Ember, the method, the stories.</p><a href="#method" class="em-link">Read the method</a>
+						</div>
+					</div>
+					<div class="row em-practical">
+						<div class="lg:col-7">
+							<nav class="em-flinks" aria-label="Footer"><a href="#features">Features</a><a href="#method">Method</a><a href="#stories">Stories</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#">Privacy</a><a href="#">Terms</a></nav>
+						</div>
+						<div class="lg:col-3 col-6"><a href="#faq" class="em-link">Email support</a>
+							<p class="em-small">Available on iPhone and Android</p>
+						</div>
+						<div class="lg:col-2 col-6">
+							<div class="em-flinks em-social"><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">LinkedIn</a></div>
+						</div>
+					</div>
+					<div class="em-wordmark-row">
+						<div class="em-wordmark" aria-hidden="true" data-word="ember"></div>
+						<svg class="em-seal" viewBox="0 0 120 120" role="img" aria-label="CBT-based and ICF coaching methodology">
+							<defs>
+								<path id="seal" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+							</defs><text>
+								<textPath href="#seal">CBT-based and ICF coaching methodology · </textPath>
+							</text>
+						</svg>
+					</div>
+				</div><!-- .footer-widgets-wrap end -->
+
+			</div>
+
+			<!-- Copyrights
+			============================================= -->
+			<div id="copyrights">
+				<div class="container">
+					Copyrights &copy; 2026 Ember. Built with <a href="https://1.envato.market/c/1309643/480739/4415?u=https%3A%2F%2Fthemeforest.net%2Fcart%2Fconfigure_before_adding%2F9228123" target="_blank" rel="noopener">Canvas Template</a>
+				</div>
+			</div><!-- #copyrights end -->
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script src="demos/ai-coaching-app/js/foundation-demo-v4.js" defer></script>
+	<script>
+		(function() {
+			var stage = document.getElementById('day-stage');
+			if (!stage) return;
+			var chips = document.querySelectorAll('.em-tchip'),
+				learned = document.getElementById('day-learned');
+			var texts = ['you do best when the day starts with one small win.', 'busy Tuesdays are when lunch walks slip, so nudges move earlier.', 'your energy dips at 4 and recovers by 6, so hard tasks go before lunch.', 'you write the most when the prompt is one question, not a blank page.'];
+			var cur = 0,
+				timer = null,
+				reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+			function show(i) {
+				cur = i;
+				stage.setAttribute('data-active', i);
+				learned.textContent = 'What Ember learned: ' + texts[i];
+				chips.forEach(function(c, k) {
+					c.classList.toggle('active', k === i);
+					c.setAttribute('aria-selected', k === i);
+				});
+			}
+			chips.forEach(function(c, k) {
+				c.addEventListener('click', function() {
+					clearInterval(timer);
+					timer = null;
+					show(k);
+				});
+			});
+			if (!reduce) {
+				timer = setInterval(function() {
+					show((cur + 1) % 4);
+				}, 5000);
+			}
+		})();
+	</script>
+</body>
+</html>

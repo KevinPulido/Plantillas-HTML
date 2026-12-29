@@ -1,0 +1,1720 @@
+/* Canvas: Apex Perform */
+
+@layer custom {
+:root {
+  /* theme (Canvas live colour picker) */
+  --cnvs-themecolor: #FF6A00;
+  --cnvs-themecolor-rgb: 255, 106, 0;
+
+  /* palette */
+  --c-ground: #0B0B0D;
+  --c-ground-2: #141418;
+  --c-ink: #FFFFFF;
+  --c-muted: #A5A5AE;
+  --c-accent: #FF6A00;
+  --c-accent-deep: #D25200;
+  --c-line: #2A2A31;
+  --c-paper: #F4F4F5;
+
+  /* spacing scale */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 96px;
+  --space-7: 120px;
+  --space-8: 160px;
+
+  /* bands */
+  --band: var(--space-7);
+  --band-compact: var(--space-5);
+  --gutter: var(--space-3);
+
+  /* type scale */
+  --fs-display: clamp(3.2rem, 9vw, 7.5rem);
+  --fs-h1: clamp(2.4rem, 6vw, 5rem);
+  --fs-h2: clamp(1.9rem, 3.6vw, 3.1rem);
+  --fs-h2-sm: clamp(1.6rem, 2.6vw, 2.2rem);
+  --fs-h3: 1.25rem;
+  --fs-lead: 1.15rem;
+  --fs-body: 1rem;
+  --fs-small: 0.9375rem;
+  --fs-label: 0.78rem;
+
+  /* radius */
+  --radius-s: 4px;
+  --radius-m: 8px;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+
+  --cnvs-body-font: "Archivo", "Helvetica Neue", sans-serif;
+  --cnvs-primary-font: "Archivo", "Helvetica Neue", sans-serif;
+  --cnvs-secondary-font: "Big Shoulders Display", "Arial Narrow", sans-serif;
+}
+
+/* --------------------------------------------------------------------------
+   Base
+   -------------------------------------------------------------------------- */
+
+html { scroll-behavior: smooth; }
+
+body.apex-body {
+  background-color: var(--c-ground);
+  color: var(--c-ink);
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-body);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+#content,
+.content-wrap {
+  background-color: var(--c-ground);
+  color: var(--c-ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--cnvs-secondary-font);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--c-ink);
+  text-wrap: balance;
+}
+
+p { text-wrap: pretty; }
+
+a { color: var(--c-accent); }
+a:hover { color: var(--c-accent); }
+
+::selection { background: var(--c-accent); color: var(--c-ground); }
+
+:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Header — dark in every state, hairline orange rule under the bar
+   -------------------------------------------------------------------------- */
+
+#header,
+#header .header-wrap,
+#header-wrap {
+  background-color: var(--c-ground);
+}
+
+#header.dark {
+  --cnvs-header-sticky-bg: var(--c-ground);
+  --cnvs-header-bg: var(--c-ground);
+}
+
+#header .header-row {
+  border-bottom: 1px solid rgba(var(--cnvs-themecolor-rgb), 0.45);
+}
+
+#header .cnvs-menu-link > div {
+  font-family: var(--cnvs-secondary-font);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+@media (min-width: 992px) {
+  .is-expanded-menu #header .header-row {
+    flex-wrap: nowrap;
+  }
+}
+
+@media (max-width: 991.98px) {
+  #header-wrap,
+  #header .header-wrap {
+    background-color: var(--c-ground);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Buttons
+   -------------------------------------------------------------------------- */
+
+.btn-apex {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--c-accent);
+  border-radius: var(--radius-m);
+  background-color: var(--c-accent);
+  color: var(--c-ground);
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition: transform 160ms var(--ease-out), background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+}
+
+.btn-apex:hover,
+.btn-apex:focus {
+  background-color: var(--c-accent-deep);
+  border-color: var(--c-accent-deep);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.btn-apex:active { transform: scale(0.97); }
+
+.btn-apex-sm {
+  min-height: 42px;
+  padding: 10px var(--space-2);
+  font-size: var(--fs-label);
+}
+
+.btn-apex-lg {
+  min-height: 56px;
+  padding: var(--space-2) var(--space-4);
+}
+
+.btn-apex-ghost {
+  background-color: transparent;
+  border-color: var(--c-line);
+  color: var(--c-ink);
+}
+
+.btn-apex-ghost:hover {
+  background-color: transparent;
+  border-color: var(--c-accent);
+  color: var(--c-accent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-apex:hover { transform: translateY(-2px); }
+}
+
+.apex-textlink {
+  color: var(--c-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  font-weight: 600;
+}
+
+.apex-textlink:hover { text-decoration-thickness: 2px; }
+
+/* --------------------------------------------------------------------------
+   Shared type helpers
+   -------------------------------------------------------------------------- */
+
+.apex-eyebrow {
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-label);
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-accent);
+  margin: 0 0 var(--space-2);
+}
+
+.apex-h2 {
+  font-size: var(--fs-h2);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+.apex-h2-sm { font-size: var(--fs-h2-sm); }
+
+.apex-lead {
+  font-size: var(--fs-lead);
+  line-height: 1.6;
+  color: var(--c-muted);
+  max-width: 62ch;
+  margin: var(--space-3) 0 0;
+}
+
+.apex-section-head { margin-bottom: var(--space-6); }
+
+.apex-figure {
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h1);
+  line-height: 0.92;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+  margin: var(--space-2) 0 0;
+}
+
+.apex-figure-xl {
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-display);
+  line-height: 0.86;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--c-accent);
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Bands
+   -------------------------------------------------------------------------- */
+
+.apex-band {
+  padding-top: var(--band);
+  padding-bottom: var(--band);
+  background-color: var(--c-ground);
+  color: var(--c-ink);
+}
+
+.apex-band-alt { background-color: var(--c-ground-2); }
+
+.apex-spine-band {
+  position: relative;
+  border-left: 3px solid var(--c-accent);
+}
+
+@media (max-width: 575.98px) {
+  :root {
+    --band: var(--space-5);
+    --band-compact: var(--space-4);
+    --gutter: var(--space-2);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   1. Hero
+   -------------------------------------------------------------------------- */
+
+.apex-hero {
+  position: relative;
+  display: block;
+  min-height: 640px;
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-7);
+  background-color: var(--c-ground);
+  color: var(--c-ink);
+  overflow: hidden;
+}
+
+.apex-hero-photo {
+  position: absolute;
+  inset: 0;
+  background-image: url("images/sports-coaching-01.webp");
+  background-size: cover;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+}
+
+.apex-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(11, 11, 13, 0.94) 0%, rgba(11, 11, 13, 0.86) 38%, rgba(11, 11, 13, 0.42) 72%, rgba(11, 11, 13, 0.18) 100%);
+}
+
+.apex-hero-spine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 3px;
+  background-color: var(--c-accent);
+  z-index: 2;
+}
+
+.apex-hero-word {
+  position: absolute;
+  top: 50%;
+  right: 2%;
+  transform: translateY(-50%);
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-display);
+  font-weight: 900;
+  line-height: 0.8;
+  letter-spacing: -0.02em;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--c-accent);
+  opacity: 0.42;
+  white-space: nowrap;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.apex-hero-inner {
+  position: relative;
+  z-index: 3;
+  max-width: 1320px;
+}
+
+.apex-hero-title {
+  font-size: var(--fs-h1);
+  line-height: 0.92;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--c-ink);
+  margin: 0;
+  max-width: 14ch;
+}
+
+.apex-hero-sub {
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h2);
+  line-height: 1.02;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--c-ink);
+  margin: var(--space-3) 0 0;
+  max-width: 24ch;
+}
+
+.apex-hero-lead {
+  font-size: var(--fs-lead);
+  line-height: 1.6;
+  color: var(--c-muted);
+  max-width: 52ch;
+  margin: var(--space-4) 0 0;
+}
+
+.apex-hero-inner .btn-apex { margin-top: var(--space-5); }
+
+/* hero fact row, fills the right-hand zone of the first screen */
+.apex-hero-facts {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-6) 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gutter);
+  max-width: 640px;
+}
+
+.apex-hero-fact {
+  padding-top: var(--space-2);
+  border-top: 2px solid var(--c-accent);
+}
+
+.apex-hero-fact-num {
+  display: block;
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h2);
+  line-height: 1;
+  font-weight: 700;
+  color: var(--c-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.apex-hero-fact-label {
+  display: block;
+  font-size: var(--fs-small);
+  line-height: 1.4;
+  color: var(--c-muted);
+  margin-top: 6px;
+}
+
+@media (max-width: 575.98px) {
+  .apex-hero-facts { grid-template-columns: 1fr; gap: var(--space-2); }
+}
+
+/* header-overlap compensation for the transparent header + include-header hero */
+@media (min-width: 992px) {
+  .is-expanded-menu .apex-hero .apex-hero-inner {
+    padding-top: calc(var(--cnvs-header-height, 100px) + var(--space-6));
+  }
+}
+
+@media (max-width: 991.98px) {
+  .apex-hero {
+    min-height: 0;
+    padding-top: var(--space-7);
+  }
+  .apex-hero-word {
+    right: 4%;
+    opacity: 0.28;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .apex-hero-word { display: none; }
+  .apex-hero-inner .btn-apex {
+    width: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. Credentials — bento
+   -------------------------------------------------------------------------- */
+
+/* bento recipe (data-cx="bento"), tokens swapped in */
+[data-cx="bento"] {
+  display: grid;
+  gap: var(--gutter);
+  grid-template-columns: 1fr;
+}
+
+[data-cx="bento"] .cx-tile {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 240px;
+  padding: var(--space-3);
+  border-radius: var(--radius-m);
+  background: var(--c-ground);
+  color: var(--c-ink);
+  text-decoration: none;
+  border: 1px solid var(--c-line);
+  transition: transform 400ms cubic-bezier(.2,.7,.2,1), box-shadow 400ms;
+}
+
+[data-cx="bento"] .cx-tile > img,
+[data-cx="bento"] .cx-tile > video {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms cubic-bezier(.2,.7,.2,1);
+}
+
+[data-cx="bento"] .cx-tile:has(> img) { color: #FFFFFF; }
+
+[data-cx="bento"] .cx-tile:has(> img)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to top, rgba(11,11,13,0.92) 12%, rgba(11,11,13,0.55) 52%, rgba(11,11,13,0.18) 100%);
+}
+
+[data-cx="bento"] .cx-big {
+  font-size: var(--fs-h1);
+  line-height: 0.92;
+  margin: var(--space-2) 0 0;
+  color: var(--c-accent);
+}
+
+[data-cx="bento"] .cx-tile:is(:hover, :focus-visible) {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 40px -28px rgba(0,0,0,0.55);
+}
+
+[data-cx="bento"] .cx-tile:is(:hover, :focus-visible) > img { transform: scale(1.05); }
+
+[data-cx="bento"] .cx-tile-more {
+  max-height: 0;
+  opacity: 0;
+  margin: 0;
+  overflow: clip;
+  transition: max-height 400ms, opacity 300ms, margin 300ms;
+}
+
+[data-cx="bento"] .cx-tile:is(:hover, :focus-visible) .cx-tile-more {
+  max-height: 8em;
+  opacity: 1;
+  margin-top: var(--space-2);
+}
+
+@media (min-width: 768px) { [data-cx="bento"] { grid-template-columns: repeat(2, 1fr); } }
+
+@media (min-width: 992px) {
+  [data-cx="bento"] {
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: minmax(220px, auto);
+  }
+  [data-cx="bento"] .cx-w2 { grid-column: span 2; }
+  [data-cx="bento"] .cx-h2 { grid-row: span 2; }
+}
+
+@media (hover: none) {
+  [data-cx="bento"] .cx-tile-more {
+    max-height: none;
+    opacity: 1;
+    margin-top: var(--space-2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-cx="bento"] *,
+  [data-cx="bento"] .cx-tile { transition: none !important; }
+}
+
+.apex-bento {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gutter);
+}
+
+.apex-cred {
+  display: block;
+  text-decoration: none;
+  color: var(--c-ink);
+}
+
+.apex-cred-body { position: relative; z-index: 2; }
+
+.apex-cred-step1 { margin-top: var(--space-4); }
+.apex-cred-step2 { margin-top: var(--space-6); }
+
+.apex-cred-tag {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-accent);
+  margin: 0 0 var(--space-1);
+}
+
+.apex-cred-name {
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--c-ink);
+  margin: var(--space-2) 0 0;
+}
+
+[data-cx="bento"] .cx-tile:has(> img) .apex-cred-name { color: #FFFFFF; }
+
+.apex-cred-copy {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: var(--space-2) 0 0;
+  max-width: 52ch;
+}
+
+[data-cx="bento"] .cx-tile:has(> img) .apex-cred-copy { color: #DEDEE4; }
+
+.apex-cred-lead .apex-cred-copy { max-width: 44ch; }
+
+@media (max-width: 991.98px) {
+  [data-cx="bento"] .cx-tile { min-height: 200px; }
+}
+
+/* --------------------------------------------------------------------------
+   3. Services
+   -------------------------------------------------------------------------- */
+
+.apex-feature {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: var(--space-5);
+  align-items: center;
+  padding: var(--space-4);
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius-m);
+  background-color: var(--c-ground-2);
+  margin-bottom: var(--space-5);
+}
+
+.apex-feature-media { margin: 0; }
+.apex-feature-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-s);
+}
+
+.apex-feature-title {
+  font-size: var(--fs-h2);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: -0.015em;
+  margin: var(--space-1) 0 0;
+}
+
+.apex-feature-price {
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h1);
+  line-height: 0.92;
+  font-weight: 700;
+  color: var(--c-accent);
+  margin: var(--space-3) 0 0;
+}
+
+.apex-feature-copy {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  max-width: 58ch;
+  margin: var(--space-3) 0 0;
+}
+
+.apex-feature-body .apex-textlink {
+  display: inline-block;
+  margin-top: var(--space-3);
+}
+
+.apex-pricelist { margin-top: 0; }
+
+.apex-pricerow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--c-line);
+}
+
+.apex-pricerow-main { max-width: 68ch; }
+
+.apex-pricerow-title {
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--c-ink);
+  margin: 0;
+}
+
+.apex-pricerow-copy {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: var(--space-1) 0 0;
+}
+
+.apex-pricerow-price {
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--c-ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  margin: 0;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.apex-pricerow-unit {
+  display: block;
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-small);
+  font-weight: 400;
+  color: var(--c-muted);
+  font-variant-numeric: normal;
+}
+
+.apex-finenote {
+  font-size: var(--fs-small);
+  color: var(--c-muted);
+  margin: var(--space-4) 0 0;
+}
+
+@media (max-width: 991.98px) {
+  .apex-feature { grid-template-columns: 1fr; gap: var(--space-3); }
+}
+
+@media (max-width: 575.98px) {
+  .apex-pricerow { flex-direction: column; gap: var(--space-2); }
+  .apex-pricerow-price { text-align: left; }
+}
+
+/* --------------------------------------------------------------------------
+   4. Metrics — compare-table across four tracking domains
+   -------------------------------------------------------------------------- */
+
+.apex-metrics {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.apex-metrics-figure {
+  padding: var(--space-4) 0 0;
+  border-top: 2px solid var(--c-accent);
+}
+
+.apex-metrics-lead {
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+  color: var(--c-ink);
+  margin: var(--space-3) 0 0;
+  max-width: 24ch;
+}
+
+.apex-metrics-note {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: var(--space-2) 0 0;
+  max-width: 30ch;
+}
+
+.apex-scoretable { width: 100%; }
+
+.apex-score-head,
+.apex-score-row {
+  display: grid;
+  grid-template-columns: 1.3fr 1.6fr 0.9fr;
+  gap: var(--space-2);
+  align-items: baseline;
+}
+
+.apex-score-head {
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--c-line);
+}
+
+.apex-score-head span {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-muted);
+}
+
+.apex-score-row {
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--c-line);
+}
+
+.apex-score-col-name {
+  font-size: var(--fs-body);
+  color: var(--c-ink);
+  font-weight: 500;
+}
+
+.apex-score-col-measure {
+  font-size: var(--fs-small);
+  color: var(--c-muted);
+}
+
+.apex-score-col-target {
+  font-size: var(--fs-small);
+  color: var(--c-accent);
+}
+
+.apex-worked {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: var(--space-4) 0 0;
+  max-width: 68ch;
+}
+
+.apex-worked-label {
+  display: inline-block;
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-accent);
+  margin-right: var(--space-1);
+}
+
+/* compare-table recipe (data-cx="compare-table"), tokens swapped in */
+.apex-domains-wrap { margin-top: var(--space-5); }
+
+.apex-table-caption {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-muted);
+  text-align: left;
+  padding-bottom: var(--space-2);
+  caption-side: top;
+}
+
+[data-cx="compare-table"] .cx-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--fs-body);
+}
+
+[data-cx="compare-table"] :is(th, td) {
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  border-bottom: 1px solid var(--c-line);
+  transition: background-color 200ms;
+  font-size: var(--fs-small);
+  color: var(--c-muted);
+}
+
+[data-cx="compare-table"] thead th {
+  position: sticky;
+  top: var(--cnvs-header-height-shrink, 64px);
+  z-index: 1;
+  background: var(--c-ground-2);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--c-ink);
+  vertical-align: bottom;
+}
+
+[data-cx="compare-table"] tbody th {
+  font-weight: 600;
+  color: var(--c-ink);
+}
+
+[data-cx="compare-table"] .is-pick {
+  background: color-mix(in srgb, var(--c-accent) 9%, transparent);
+  color: var(--c-ink);
+}
+
+[data-cx="compare-table"] thead .is-pick {
+  background: color-mix(in srgb, var(--c-accent) 16%, var(--c-ground-2));
+}
+
+[data-cx="compare-table"] .cx-pick-tag {
+  display: block;
+  font-size: var(--fs-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+}
+
+[data-cx="compare-table"] tbody tr:hover :is(th, td) { background: var(--c-ground); }
+
+[data-cx="compare-table"]:has(td:nth-child(2):hover) :is(td, th):nth-child(2),
+[data-cx="compare-table"]:has(td:nth-child(3):hover) :is(td, th):nth-child(3),
+[data-cx="compare-table"]:has(td:nth-child(4):hover) :is(td, th):nth-child(4),
+[data-cx="compare-table"]:has(td:nth-child(5):hover) :is(td, th):nth-child(5) {
+  background: color-mix(in srgb, var(--c-accent) 14%, transparent);
+}
+
+@media (max-width: 767.98px) {
+  [data-cx="compare-table"] { overflow-x: auto; }
+  [data-cx="compare-table"] .cx-table { min-width: 560px; }
+  [data-cx="compare-table"] thead th { position: static; }
+  [data-cx="compare-table"] tbody th { position: sticky; left: 0; background: var(--c-ground-2); }
+}
+
+@media (max-width: 991.98px) {
+  .apex-metrics { grid-template-columns: 1fr; gap: var(--space-4); }
+  .apex-metrics-note { max-width: none; }
+}
+
+@media (max-width: 575.98px) {
+  .apex-score-head { display: none; }
+  .apex-score-row { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* --------------------------------------------------------------------------
+   5. Sports directory
+   -------------------------------------------------------------------------- */
+
+.apex-directory {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--gutter);
+}
+
+.apex-directory-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.apex-direntry {
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--c-line);
+}
+
+.apex-direntry-num {
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-accent);
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+
+.apex-direntry-name {
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h2-sm);
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--c-ink);
+  margin: var(--space-1) 0 0;
+}
+
+.apex-direntry-copy {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: var(--space-1) 0 0;
+  max-width: 46ch;
+}
+
+.apex-direntry-note {
+  font-size: var(--fs-small);
+  color: var(--c-accent);
+  margin: var(--space-2) 0 0;
+}
+
+@media (max-width: 767.98px) {
+  .apex-directory { grid-template-columns: 1fr; }
+}
+
+/* --------------------------------------------------------------------------
+   6. Philosophy
+   -------------------------------------------------------------------------- */
+
+.apex-philosophy {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.apex-philosophy-copy .apex-lead { margin-bottom: var(--space-5); }
+
+.apex-principles { margin: 0; }
+
+.apex-principle {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--c-line);
+}
+
+.apex-principle-num {
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  color: var(--c-accent);
+  margin: 0;
+  flex-shrink: 0;
+  width: 2.4ch;
+}
+
+.apex-principle-title {
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--c-ink);
+  margin: 0;
+}
+
+.apex-principle-copy {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: var(--space-1) 0 0;
+  max-width: 58ch;
+}
+
+.apex-quote {
+  margin: var(--space-5) 0 0;
+  padding: var(--space-1) 0 var(--space-1) var(--space-3);
+  border-left: 2px solid var(--c-accent);
+}
+
+.apex-quote p {
+  font-size: var(--fs-lead);
+  line-height: 1.55;
+  color: var(--c-ink);
+  margin: 0;
+  max-width: 52ch;
+}
+
+.apex-quote cite {
+  display: block;
+  font-style: normal;
+  font-size: var(--fs-small);
+  color: var(--c-muted);
+  margin-top: var(--space-2);
+}
+
+.apex-portrait {
+  margin: var(--space-6) 0 0;
+}
+
+.apex-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-m);
+}
+
+.apex-portrait figcaption {
+  font-size: var(--fs-small);
+  color: var(--c-muted);
+  margin-top: var(--space-2);
+}
+
+@media (max-width: 991.98px) {
+  .apex-philosophy { grid-template-columns: 1fr; gap: var(--space-4); }
+  .apex-portrait { margin-top: 0; order: -1; }
+  .apex-portrait img { aspect-ratio: 16 / 9; }
+}
+
+/* --------------------------------------------------------------------------
+   7. Methodology — sticky-steps
+   -------------------------------------------------------------------------- */
+
+.apex-method {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.apex-method-aside {
+  position: sticky;
+  top: calc(var(--cnvs-header-height, 100px) + var(--space-3));
+}
+
+.apex-method-index-label {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-muted);
+  margin: 0 0 var(--space-2);
+}
+
+.apex-method-index-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--c-line);
+}
+
+.apex-method-index-item {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  padding: var(--space-2) 0 var(--space-2) var(--space-2);
+  border-bottom: 1px solid var(--c-line);
+  border-left: 2px solid transparent;
+  transition: border-color 200ms var(--ease-out), color 200ms var(--ease-out);
+}
+
+.apex-method-index-item:has(> [aria-current="true"]) {
+  border-left-color: var(--c-accent);
+}
+
+.apex-method-index-num {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  color: var(--c-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.apex-method-index-name {
+  font-size: var(--fs-body);
+  color: var(--c-muted);
+}
+
+.apex-method-index-item:has(> [aria-current="true"]) .apex-method-index-name {
+  color: var(--c-ink);
+  font-weight: 600;
+}
+
+.apex-method-note {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: var(--space-3) 0 0;
+  max-width: 34ch;
+}
+
+.apex-method-stages { position: relative; }
+
+.apex-method-stage {
+  display: flex;
+  gap: var(--space-4);
+  padding: var(--space-5) 0;
+  border-top: 1px solid var(--c-line);
+}
+
+.apex-method-stage:first-child { padding-top: 0; border-top: 0; }
+
+.apex-method-stage-num {
+  position: relative;
+  z-index: 1;
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h2);
+  line-height: 1;
+  font-weight: 700;
+  color: var(--c-accent);
+  margin: 0;
+  flex-shrink: 0;
+  width: 2.6ch;
+  background-color: var(--c-ground);
+}
+
+.apex-method-stage-title {
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--c-ink);
+  margin: 0;
+}
+
+.apex-method-stage-copy {
+  font-size: var(--fs-body);
+  line-height: 1.65;
+  color: var(--c-muted);
+  margin: var(--space-1) 0 0;
+  max-width: 62ch;
+}
+
+@media (max-width: 991.98px) {
+  .apex-method { grid-template-columns: 1fr; gap: var(--space-4); }
+  .apex-method-aside { position: static; }
+  .apex-method-note { max-width: none; }
+}
+
+/* --------------------------------------------------------------------------
+   8. Testimonials weave
+   -------------------------------------------------------------------------- */
+
+.apex-weave {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--gutter);
+  align-items: stretch;
+}
+
+.apex-story {
+  grid-column: span 5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--space-4);
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius-m);
+  background-color: var(--c-ground);
+}
+
+.apex-story:nth-of-type(3) { grid-column: span 4; }
+.apex-story:nth-of-type(5) { grid-column: span 6; }
+
+.apex-story-photo {
+  grid-column: span 3;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+  min-height: 220px;
+}
+
+.apex-story-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.apex-story-quote {
+  font-size: var(--fs-lead);
+  line-height: 1.55;
+  color: var(--c-ink);
+  margin: 0 0 var(--space-4);
+}
+
+.apex-story-meta { margin: 0; }
+
+.apex-story-name {
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--c-ink);
+  margin: 0;
+}
+
+.apex-story-detail {
+  font-size: var(--fs-small);
+  color: var(--c-muted);
+  margin: 2px 0 0;
+}
+
+.apex-story-metric {
+  font-size: var(--fs-small);
+  color: var(--c-accent);
+  margin: var(--space-1) 0 0;
+}
+
+@media (max-width: 991.98px) {
+  .apex-story,
+  .apex-story:nth-of-type(3),
+  .apex-story:nth-of-type(5),
+  .apex-story-photo { grid-column: span 6; }
+}
+
+@media (max-width: 575.98px) {
+  .apex-story,
+  .apex-story:nth-of-type(3),
+  .apex-story:nth-of-type(5),
+  .apex-story-photo { grid-column: span 12; }
+  .apex-story-photo { min-height: 260px; }
+}
+
+/* --------------------------------------------------------------------------
+   9. Booking board + form
+   -------------------------------------------------------------------------- */
+
+.apex-booking {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.apex-board {
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius-m);
+  background-color: var(--c-ground-2);
+  overflow: hidden;
+}
+
+.apex-board-title {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-ground);
+  background-color: var(--c-accent);
+  padding: var(--space-2) var(--space-3);
+  margin: 0;
+}
+
+.apex-board-rows { padding: 0 var(--space-3); }
+
+.apex-board-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--c-line);
+}
+
+.apex-board-type {
+  font-size: var(--fs-body);
+  color: var(--c-ink);
+  font-weight: 500;
+}
+
+.apex-board-time {
+  font-size: var(--fs-small);
+  color: var(--c-muted);
+}
+
+.apex-board-slots {
+  font-size: var(--fs-small);
+  color: var(--c-accent);
+}
+
+.apex-board-hours {
+  padding: var(--space-3);
+  margin-top: var(--space-2);
+  border-top: 1px solid var(--c-line);
+}
+
+.apex-board-hours-title {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-muted);
+  margin: 0 0 var(--space-2);
+}
+
+.apex-board-hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-size: var(--fs-small);
+  color: var(--c-muted);
+  padding: 4px 0;
+  border-top: 1px solid var(--c-line);
+}
+
+.apex-formpanel {
+  position: relative;
+  margin-left: calc(var(--space-4) * -2);
+  padding: var(--space-4);
+  border-radius: var(--radius-m);
+  background-color: var(--c-paper);
+  color: var(--c-ground);
+}
+
+.apex-formpanel-lead {
+  font-size: var(--fs-lead);
+  line-height: 1.55;
+  color: var(--c-ground);
+  margin: 0;
+  max-width: 46ch;
+}
+
+.apex-formsteps {
+  counter-reset: apexstep;
+  list-style: none;
+  padding: 0;
+  margin: var(--space-3) 0 var(--space-4);
+}
+
+.apex-formsteps li {
+  counter-increment: apexstep;
+  position: relative;
+  padding-left: var(--space-3);
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  color: var(--c-ground);
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.apex-formsteps li::before {
+  content: counter(apexstep, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 4px;
+  font-size: var(--fs-label);
+  font-weight: 700;
+  color: var(--c-accent-deep);
+}
+
+.apex-formpanel .cnvs-form-group { margin-bottom: var(--space-2); }
+
+.apex-formpanel label {
+  display: block;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--c-ground);
+  margin-bottom: 6px;
+}
+
+.apex-formpanel .form-control:where(:not(.form-select)) {
+  height: 52px;
+  padding: 12px var(--space-2);
+  background-color: #FFFFFF;
+  border: 1px solid #C9C9CF;
+  border-radius: var(--radius-m);
+  color: var(--c-ground);
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-body);
+}
+
+.apex-formpanel textarea.form-control:where(:not(.form-select)) {
+  height: auto;
+  min-height: 120px;
+}
+
+.apex-formpanel .form-control:where(:not(.form-select)):focus {
+  border-color: var(--c-accent-deep);
+  box-shadow: none;
+  outline: none;
+}
+
+.apex-formpanel .form-control:where(:not(.form-select))::placeholder { color: #6B6B72; }
+
+.apex-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--c-accent);
+  border-radius: var(--radius-m);
+  background-color: var(--c-accent);
+  color: var(--c-ground);
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  box-shadow: none;
+  transition: transform 160ms var(--ease-out), background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+}
+
+.apex-submit:hover,
+.apex-submit:focus {
+  background-color: var(--c-accent-deep);
+  border-color: var(--c-accent-deep);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 991.98px) {
+  .apex-booking { grid-template-columns: 1fr; }
+  .apex-formpanel { margin-left: 0; }
+}
+
+/* --------------------------------------------------------------------------
+   10. FAQ
+   -------------------------------------------------------------------------- */
+
+.apex-faq {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.apex-postcard {
+  position: relative;
+  z-index: 1;
+  margin-right: calc(var(--space-4) * -2);
+  padding: var(--space-4);
+  border: 1px solid var(--c-line);
+  border-top: 2px solid var(--c-accent);
+  border-radius: var(--radius-m);
+  background-color: var(--c-ground);
+}
+
+.apex-postcard-copy {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: var(--space-3) 0 0;
+}
+
+.apex-postcard-sign {
+  font-size: var(--fs-small);
+  color: var(--c-ink);
+  margin: var(--space-4) 0 0;
+  font-weight: 600;
+}
+
+.apex-postcard-role {
+  display: block;
+  font-weight: 400;
+  color: var(--c-muted);
+  margin-top: 2px;
+}
+
+.apex-faq-list { position: relative; z-index: 0; }
+
+.apex-toggle {
+  border-top: 1px solid var(--c-line);
+}
+
+.apex-toggle .toggle-header {
+  padding: var(--space-3) 0;
+}
+
+.apex-toggle .toggle-title {
+  font-family: var(--cnvs-body-font);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--c-ink);
+}
+
+.apex-toggle .toggle-icon { color: var(--c-accent); }
+
+.apex-toggle .toggle-content {
+  padding: 0 0 var(--space-3) 0;
+}
+
+.apex-toggle .toggle-content p {
+  font-size: var(--fs-body);
+  line-height: 1.65;
+  color: var(--c-muted);
+  max-width: 68ch;
+  margin: 0;
+}
+
+@media (max-width: 991.98px) {
+  .apex-faq { grid-template-columns: 1fr; }
+  .apex-postcard { margin-right: 0; }
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+
+#footer {
+  --cnvs-footer-bg: var(--c-ground);
+  background-color: var(--c-ground);
+  color: var(--c-ink);
+  padding-top: var(--band-compact);
+}
+
+.apex-footer-grid {
+  display: grid;
+  grid-template-columns: 6fr 6fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.apex-feeboard {
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius-m);
+  overflow: hidden;
+  background-color: var(--c-ground-2);
+}
+
+.apex-feeboard-title {
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--c-ground);
+  background-color: var(--c-accent);
+  padding: var(--space-2) var(--space-3);
+  margin: 0;
+}
+
+.apex-feeboard-rows { padding: 0 var(--space-3) var(--space-2); }
+
+.apex-feeboard-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+  border-top: 1px solid var(--c-line);
+  font-size: var(--fs-body);
+  color: var(--c-ink);
+}
+
+.apex-feeboard-price {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--c-ink);
+  white-space: nowrap;
+}
+
+.apex-footercontact-title {
+  font-family: var(--cnvs-secondary-font);
+  font-size: var(--fs-h2-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--c-ink);
+  margin: 0 0 var(--space-2);
+}
+
+.apex-footercontact-address {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: 0 0 var(--space-2);
+}
+
+.apex-footercontact-line {
+  font-size: var(--fs-small);
+  margin: 0 0 4px;
+}
+
+.apex-footercontact-line a { color: var(--c-ink); }
+.apex-footercontact-line a:hover { color: var(--c-accent); }
+
+.apex-footercontact-hours {
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--c-muted);
+  margin: var(--space-2) 0 0;
+  max-width: 42ch;
+}
+
+.apex-social {
+  display: flex;
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+}
+
+.apex-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius-m);
+  color: var(--c-ink);
+  text-decoration: none;
+  transition: border-color 180ms var(--ease-out), color 180ms var(--ease-out);
+}
+
+.apex-social-link:hover {
+  border-color: var(--c-accent);
+  color: var(--c-accent);
+}
+
+#footer #copyrights {
+  background-color: var(--c-ground);
+  border-top: 1px solid var(--c-line);
+}
+
+.apex-copyright-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  font-size: var(--fs-small);
+  color: var(--c-muted);
+}
+
+.apex-copyright-row a {
+  color: var(--c-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.apex-copyright-row a:hover { color: var(--c-accent); }
+
+@media (max-width: 767.98px) {
+  .apex-footer-grid { grid-template-columns: 1fr; }
+  .apex-copyright-row { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
+
+/* --------------------------------------------------------------------------
+   Motion
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Stage index: the scroll spy marks the stage in view (aria-current). */
+.apex-method-index-link { display: flex; flex: 1; align-items: baseline; gap: var(--space-2); color: inherit; text-decoration: none; }
+.apex-method-index-link:hover .apex-method-index-name { color: var(--c-ink); }
+
+/* Columns stay in their own grid track: no panel slides over its neighbour. */
+.apex-booking .apex-formpanel { margin-left: 0; }
+.apex-faq .apex-postcard { margin-right: 0; }
+
+/* ---- inline overrides ---- */
+:where(img[width][height]){height:auto}
+
+:is(.content-wrap,.section):has([data-cx]){overflow-x:clip;overflow-y:visible}
+
+.content-wrap {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.section {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+}

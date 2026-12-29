@@ -1,0 +1,152 @@
+$enable-shadows: false;
+$enable-gradients: false;
+$enable-smooth-scroll: true;
+
+$breakpoints: (
+	xs: 0,
+	sm: 576px,
+	md: 768px,
+	lg: 992px,
+	xl: 1200px,
+	2xl: 1400px
+);
+
+$container-max-widths: (
+	sm: 540px,
+	md: 720px,
+	lg: 960px,
+	xl: 1140px,
+	2xl: 1320px
+);
+
+$theme-colors: (
+	"primary": (
+		"base": #0d6efd,
+		"fg": #0d6efd,
+		"fg-emphasis": #052c65,
+		"bg": #0d6efd,
+		"bg-subtle": #cfe2ff,
+		"bg-muted": #9ec5fe,
+		"border": #0d6efd,
+		"focus-ring": color-mix(in srgb, #0d6efd 25%, transparent),
+		"contrast": #fff
+	),
+	"secondary": (
+		"base": #6c757d,
+		"fg": #6c757d,
+		"fg-emphasis": #2b2f32,
+		"bg": #6c757d,
+		"bg-subtle": #e2e3e5,
+		"bg-muted": #c4c8cb,
+		"border": #6c757d,
+		"focus-ring": color-mix(in srgb, #6c757d 25%, transparent),
+		"contrast": #fff
+	),
+	"success": (
+		"base": #198754,
+		"fg": #198754,
+		"fg-emphasis": #0a3622,
+		"bg": #198754,
+		"bg-subtle": #d1e7dd,
+		"bg-muted": #a3cfbb,
+		"border": #198754,
+		"focus-ring": color-mix(in srgb, #198754 25%, transparent),
+		"contrast": #fff
+	),
+	"info": (
+		"base": #0dcaf0,
+		"fg": #0dcaf0,
+		"fg-emphasis": #055160,
+		"bg": #0dcaf0,
+		"bg-subtle": #cff4fc,
+		"bg-muted": #9eeaf9,
+		"border": #0dcaf0,
+		"focus-ring": color-mix(in srgb, #0dcaf0 25%, transparent),
+		"contrast": #000
+	),
+	"warning": (
+		"base": #ffc107,
+		"fg": #ffc107,
+		"fg-emphasis": #664d03,
+		"bg": #ffc107,
+		"bg-subtle": #fff3cd,
+		"bg-muted": #ffe69c,
+		"border": #ffc107,
+		"focus-ring": color-mix(in srgb, #ffc107 25%, transparent),
+		"contrast": #000
+	),
+	"danger": (
+		"base": #dc3545,
+		"fg": #dc3545,
+		"fg-emphasis": #58151c,
+		"bg": #dc3545,
+		"bg-subtle": #f8d7da,
+		"bg-muted": #f1aeb5,
+		"border": #dc3545,
+		"focus-ring": color-mix(in srgb, #dc3545 25%, transparent),
+		"contrast": #fff
+	),
+	"light": (
+		"base": #f8f9fa,
+		"fg": #f8f9fa,
+		"fg-emphasis": #495057,
+		"bg": #f8f9fa,
+		"bg-subtle": #fcfcfd,
+		"bg-muted": #e9ecef,
+		"border": #f8f9fa,
+		"focus-ring": color-mix(in srgb, #f8f9fa 25%, transparent),
+		"contrast": #000
+	),
+	"dark": (
+		"base": #212529,
+		"fg": #212529,
+		"fg-emphasis": #495057,
+		"bg": #212529,
+		"bg-subtle": #ced4da,
+		"bg-muted": #adb5bd,
+		"border": #212529,
+		"focus-ring": color-mix(in srgb, #212529 25%, transparent),
+		"contrast": #fff
+	)
+);
+
+$grid-columns: 12;
+$grid-row-columns: 6;
+$spacer: 1rem;
+
+$spacers: (
+	20: $spacer * 5,
+);
+
+$util-opacity: (
+	25: .25,
+	75: .75
+);
+
+$bs5-opacity-steps: (
+	10: .1,
+	20: .2,
+	25: .25,
+	30: .3,
+	40: .4,
+	50: .5,
+	60: .6,
+	70: .7,
+	75: .75,
+	80: .8,
+	90: .9,
+	100: 1
+);
+
+$utilities: (
+	"bs5-bg-opacity": (
+		property: "--bg-opacity",
+		class: bg-opacity,
+		values: $bs5-opacity-steps
+	),
+	"bs5-text-opacity": (
+		property: "--text-opacity",
+		class: fg-opacity,
+		values: $bs5-opacity-steps
+	)
+);

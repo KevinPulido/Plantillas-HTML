@@ -1,0 +1,78 @@
+.navbar {
+	--navbar-min-height: 0;
+	--navbar-brand-padding-y: .3125rem;
+	--navbar-brand-font-size: 1.25rem;
+	--navbar-brand-font-weight: 400;
+	--navbar-nav-link-padding-x: .5rem;
+	--navbar-toggler-padding-y: .25rem;
+	--navbar-toggler-padding-x: .75rem;
+	--navbar-toggler-font-size: 1.25rem;
+	--navbar-toggler-border-radius: .375rem;
+	--navbar-toggler-icon-size: 1.5em;
+}
+
+.navbar-nav {
+	--nav-gap: 0;
+	--nav-link-gap: 0;
+	--nav-link-padding-x: 0;
+	--nav-link-padding-y: .5rem;
+	--nav-link-border-width: 0;
+}
+
+@each $breakpoint in sm, md, lg, xl, xxl {
+	@include media-breakpoint-up($breakpoint) {
+		.#{$breakpoint}\:navbar-expand {
+			flex-wrap: nowrap;
+			justify-content: flex-start;
+
+			> .container,
+			> .container-fluid {
+				flex-wrap: nowrap;
+				justify-content: flex-start;
+			}
+
+			.navbar-nav {
+				--nav-link-padding-x: var(--navbar-nav-link-padding-x);
+				flex-direction: row;
+			}
+
+			.navbar-toggler {
+				display: none !important;
+			}
+
+			[class*="drawer"] {
+				position: static !important;
+				inset: auto !important;
+				z-index: auto;
+				display: flex !important;
+				flex-grow: 1;
+				width: auto !important;
+				max-width: none !important;
+				height: auto !important;
+				max-height: none !important;
+				padding: 0;
+				margin: 0;
+				overflow: visible !important;
+				visibility: visible !important;
+				background-color: transparent !important;
+				border: 0 !important;
+				transform: none !important;
+				box-shadow: none;
+				transition: none;
+
+				.drawer-header {
+					display: none !important;
+				}
+
+				.drawer-body {
+					display: flex;
+					flex-grow: 1;
+					flex-direction: row;
+					align-items: center;
+					padding: 0;
+					overflow-y: visible;
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,1006 @@
+/* Canvas: Marketly */
+
+@layer custom {
+:root {
+  --cnvs-themecolor: #F26B2B;
+  --cnvs-themecolor-rgb: 242, 107, 43;
+  --cnvs-themecolor-hover: #D8511B;
+
+  --cnvs-body-font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --cnvs-primary-font: "Inter", sans-serif;
+  --cnvs-secondary-font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --mq-bg: #FFFFFF;
+  --mq-surface: #F8F4EE;
+  --mq-surface-2: #F1ECE3;
+  --mq-ink: #14171F;
+  --mq-ink-2: #2A2E38;
+  --mq-muted: #6B7280;
+  --mq-border: #E5E1D8;
+  --mq-border-strong: #D8D2C4;
+  --mq-accent: #F26B2B;
+  --mq-accent-hover: #D8511B;
+  --mq-accent-soft: #FDE9DC;
+  --mq-navy: #0E1A33;
+  --mq-navy-2: #182547;
+  --mq-on-dark: #FFFFFF;
+  --mq-on-dark-muted: rgba(255,255,255,0.72);
+
+  --mq-radius: 12px;
+  --mq-radius-sm: 8px;
+  --mq-radius-lg: 20px;
+  --mq-shadow-sm: 0 1px 0 rgba(20,23,31,0.04);
+  --mq-shadow-md: 0 6px 18px rgba(20,23,31,0.08);
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+html, body { font-family: var(--cnvs-body-font); }
+body {
+  color: var(--mq-ink);
+  background: var(--mq-bg);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 { font-family: var(--cnvs-body-font); color: var(--mq-ink); text-wrap: balance; }
+h1 { letter-spacing: -0.025em; }
+h2 { letter-spacing: -0.02em; }
+
+a { color: var(--mq-ink); transition: color 160ms var(--ease-out); }
+a:hover { color: var(--mq-accent); }
+
+.marketly-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--mq-accent);
+  margin-bottom: 0.75rem;
+}
+.marketly-eyebrow-light { color: var(--mq-accent-soft); }
+
+.marketly-h2 {
+  font-size: clamp(1.6rem, 2.4vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--mq-ink);
+}
+.marketly-h2-light { color: var(--mq-on-dark); }
+.marketly-h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+  color: var(--mq-ink);
+}
+
+.marketly-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  color: var(--mq-ink);
+  text-decoration: none;
+}
+.marketly-link-arrow i { transition: transform 180ms var(--ease-out); }
+.marketly-link-arrow:hover { color: var(--mq-accent); }
+.marketly-link-arrow:hover i { transform: translateX(3px); }
+
+/* ── Header ─────────────────────────────────── */
+#header { background: #FFFFFF; border-bottom: 1px solid var(--mq-border); }
+#header.header-stick { box-shadow: 0 1px 0 rgba(20,23,31,0.04); }
+#header .header-row { align-items: center; }
+.marketly-signin {
+  font-weight: 600;
+  color: var(--mq-ink);
+  text-decoration: none;
+  margin-right: 0.75rem;
+  padding: 0.4rem 0.2rem;
+}
+.marketly-signin:hover { color: var(--mq-accent); }
+
+.marketly-cta {
+  background: var(--mq-accent);
+  color: #FFFFFF !important;
+  font-weight: 700;
+  border: 0;
+  padding: 0.7rem 1.25rem;
+  border-radius: 999px;
+  letter-spacing: 0;
+  transition: background 160ms var(--ease-out), transform 160ms var(--ease-out);
+}
+.marketly-cta:hover { background: var(--mq-accent-hover); color: #FFFFFF !important; }
+.marketly-cta:active { transform: scale(0.97); }
+
+#header .cnvs-menu-link { color: var(--mq-ink); font-weight: 600; }
+#header .cnvs-menu-link:hover { color: var(--mq-accent); }
+#header .cnvs-menu-link.active { color: var(--mq-accent); }
+
+/* ── Hero ──────────────────────────────────────────── */
+.marketly-hero {
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--mq-surface) 100%);
+  padding: 3.5rem 0 2.5rem;
+}
+.marketly-hero-stack { padding: 1rem 0 2rem; }
+.marketly-kicker {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--mq-accent);
+  background: var(--mq-accent-soft);
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+}
+.marketly-hero-h1 {
+  font-size: clamp(2.2rem, 4.8vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin: 0 0 1rem;
+  color: var(--mq-ink);
+  text-wrap: balance;
+}
+.marketly-hero-sub {
+  font-size: 1.18rem;
+  color: var(--mq-muted);
+  margin: 0 auto 1.75rem;
+  max-width: 620px;
+  line-height: 1.55;
+}
+.marketly-hero-ctas {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+.marketly-btn-primary {
+  background: var(--mq-accent);
+  color: #FFFFFF !important;
+  font-weight: 700;
+  border: 0;
+  padding: 0.95rem 1.6rem;
+  border-radius: 999px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: background 160ms var(--ease-out), transform 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
+  box-shadow: 0 4px 14px rgba(242,107,43,0.28);
+}
+.marketly-btn-primary:hover { background: var(--mq-accent-hover); color: #FFFFFF !important; transform: translateY(-1px); }
+.marketly-btn-primary:active { transform: scale(0.97); }
+.marketly-btn-outline {
+  background: #FFFFFF;
+  color: var(--mq-ink) !important;
+  font-weight: 700;
+  border: 1.5px solid var(--mq-border-strong);
+  padding: 0.92rem 1.6rem;
+  border-radius: 999px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: border-color 160ms var(--ease-out), background 160ms var(--ease-out), color 160ms var(--ease-out);
+}
+.marketly-btn-outline:hover { border-color: var(--mq-ink); color: var(--mq-ink) !important; background: #FFFFFF; }
+.marketly-btn-light {
+  background: #FFFFFF;
+  color: var(--mq-ink) !important;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+}
+.marketly-btn-light:hover { background: var(--mq-surface); color: var(--mq-ink) !important; }
+
+/* ── Search ────────────────────────────────────────── */
+.marketly-search {
+  display: flex;
+  align-items: stretch;
+  max-width: 680px;
+  margin: 0 auto 1.25rem;
+  background: #FFFFFF;
+  border: 1.5px solid var(--mq-border);
+  border-radius: 999px;
+  padding: 0.4rem 0.4rem 0.4rem 1rem;
+  gap: 0.5rem;
+  box-shadow: var(--mq-shadow-md);
+  transition: border-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
+}
+.marketly-search:focus-within { border-color: var(--mq-accent); box-shadow: 0 0 0 4px rgba(242,107,43,0.12), var(--mq-shadow-md); }
+.marketly-search-cat {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding-right: 0.85rem;
+  border-right: 1px solid var(--mq-border);
+  color: var(--mq-muted);
+}
+.marketly-search-cat select {
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-weight: 600;
+  color: var(--mq-ink);
+  font-size: 0.95rem;
+  padding: 0.55rem 0.25rem;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+.marketly-search-input {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--mq-ink);
+  padding: 0.55rem 0.5rem;
+  outline: none;
+  min-width: 0;
+}
+.marketly-search-input::placeholder { color: var(--mq-muted); }
+.marketly-search-btn {
+  background: var(--mq-accent);
+  color: #FFFFFF;
+  border: 0;
+  font-weight: 700;
+  padding: 0.7rem 1.5rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: background 160ms var(--ease-out);
+}
+.marketly-search-btn:hover { background: var(--mq-accent-hover); }
+
+.marketly-quicklinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  font-size: 0.92rem;
+  color: var(--mq-muted);
+}
+.marketly-quicklinks a {
+  color: var(--mq-ink);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.6);
+  border: 1px solid var(--mq-border);
+  transition: color 160ms var(--ease-out), border-color 160ms var(--ease-out), background 160ms var(--ease-out);
+}
+.marketly-quicklinks a:hover { color: var(--mq-accent); border-color: var(--mq-accent); background: #FFFFFF; }
+.marketly-quicklinks-label { color: var(--mq-muted); }
+
+/* ── Featured deal strip ───────────────────────────── */
+.marketly-dealstrip {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--mq-border);
+}
+.marketly-dealstrip-track {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0.5rem 0.25rem 0.75rem;
+  margin: 0 -0.5rem;
+}
+.marketly-dealstrip-track::-webkit-scrollbar { height: 6px; }
+.marketly-dealstrip-track::-webkit-scrollbar-thumb { background: var(--mq-border-strong); border-radius: 3px; }
+.marketly-deal-card {
+  flex: 0 0 240px;
+  scroll-snap-align: start;
+  background: #FFFFFF;
+  border: 1px solid var(--mq-border);
+  border-radius: var(--mq-radius);
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--mq-ink);
+  transition: transform 180ms var(--ease-out), border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+  display: flex;
+  flex-direction: column;
+}
+.marketly-deal-card:hover { transform: translateY(-3px); border-color: var(--mq-accent); box-shadow: 0 10px 24px rgba(20,23,31,0.08); }
+.mdc-img {
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--mq-surface);
+}
+.mdc-body { padding: 0.75rem 0.9rem 0.9rem; }
+.mdc-seller {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--mq-muted);
+  margin-bottom: 0.25rem;
+}
+.mdc-title {
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin: 0 0 0.4rem;
+  line-height: 1.3;
+  color: var(--mq-ink);
+}
+.mdc-price { display: flex; gap: 0.45rem; align-items: baseline; }
+.mdc-price s { color: var(--mq-muted); font-size: 0.85rem; font-weight: 500; }
+.mdc-price span { color: var(--mq-accent); font-weight: 800; font-size: 1.05rem; }
+
+/* ── Section rhythm ────────────────────────────────── */
+.marketly-section { padding: 4.5rem 0; }
+.marketly-section-light { background: var(--mq-surface); }
+.marketly-section-cream { background: var(--mq-surface); }
+
+.sec-compact { padding-block: 2.5rem; }
+.sec-default { padding-block: 5rem; }
+
+/* ── Categories bento ──────────────────────────────── */
+.marketly-bento {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+.marketly-bento .marketly-cat-feature { grid-column: span 2; grid-row: span 2; }
+.marketly-cat-card {
+  display: block;
+  background: #FFFFFF;
+  border: 1.5px solid var(--mq-border);
+  border-radius: var(--mq-radius);
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--mq-ink);
+  min-height: 200px;
+  transition: border-color 180ms var(--ease-out), transform 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+  position: relative;
+}
+@media (max-width: 991.98px) {
+  .marketly-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .marketly-bento .marketly-cat-feature { grid-column: span 2; grid-row: auto; }
+}
+@media (max-width: 575.98px) {
+  .marketly-bento { grid-template-columns: 1fr; }
+  .marketly-bento .marketly-cat-feature { grid-column: auto; }
+}
+.marketly-cat-card:hover { border-color: var(--mq-accent); transform: translateY(-2px); box-shadow: 0 8px 18px rgba(20,23,31,0.06); }
+.marketly-cat-card .mcc-inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.1rem 1.15rem;
+  position: relative;
+}
+.marketly-cat-feature .mcc-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1rem;
+  align-items: end;
+  padding: 1.4rem 1.4rem;
+  background-color: var(--mq-surface);
+}
+.marketly-cat-feature .mcc-text { z-index: 2; }
+.marketly-cat-feature .mcc-art {
+  position: relative;
+  inset: auto;
+  height: 78%;
+  align-self: end;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  z-index: 1;
+  opacity: 0.95;
+}
+.marketly-cat-feature::before { display: none; }
+.marketly-cat-feature .mcc-inner > * { position: relative; z-index: 1; color: #14171F; }
+.marketly-cat-feature .mcc-title { color: #14171F; font-size: 1.6rem; }
+.marketly-cat-feature .mcc-count { color: #4B5563; }
+.marketly-cat-feature .mcc-meta {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #14171F;
+  background: #FFFFFF;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+  border: 1px solid var(--mq-border);
+}
+.marketly-cat-feature .mcc-cta { color: var(--mq-accent); }
+.mcc-thumb {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.12;
+  z-index: 0;
+}
+.marketly-cat-card:not(.marketly-cat-feature) .mcc-inner > * { position: relative; z-index: 1; }
+.mcc-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+  letter-spacing: -0.01em;
+}
+.mcc-count {
+  font-size: 0.82rem;
+  color: var(--mq-muted);
+  margin: 0 0 0.5rem;
+}
+.mcc-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--mq-accent);
+}
+.marketly-cat-card:not(.marketly-cat-feature):hover .mcc-cta { color: var(--mq-accent-hover); }
+
+/* ── Featured sellers ──────────────────────────────── */
+.marketly-seller-row {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem;
+}
+@media (max-width: 991.98px) { .marketly-seller-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 575.98px) { .marketly-seller-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.marketly-seller-card {
+  background: #FFFFFF;
+  border: 1.5px solid var(--mq-border);
+  border-radius: var(--mq-radius);
+  padding: 1.1rem 1rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  transition: border-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+}
+.marketly-seller-card:hover { border-color: var(--mq-accent); transform: translateY(-2px); }
+.msc-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background-color: var(--mq-surface);
+  background-size: cover;
+  background-position: center;
+  border: 1px solid var(--mq-border);
+}
+.msc-name { font-size: 0.98rem; font-weight: 700; margin: 0.4rem 0 0; color: var(--mq-ink); }
+.msc-cat { font-size: 0.78rem; color: var(--mq-muted); font-weight: 500; }
+.msc-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.82rem;
+  color: var(--mq-ink);
+  font-weight: 600;
+}
+.msc-rating i { color: var(--mq-accent); font-size: 0.78rem; }
+.msc-rating span { color: var(--mq-muted); font-weight: 500; }
+.msc-follow {
+  margin-top: 0.5rem;
+  background: transparent;
+  border: 1.5px solid var(--mq-ink);
+  color: var(--mq-ink);
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 160ms var(--ease-out), color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+}
+.msc-follow:hover { background: var(--mq-ink); color: #FFFFFF; }
+.msc-follow:active { transform: scale(0.97); }
+
+/* ── Today's deals dark band ───────────────────────── */
+.marketly-deals-band {
+  background: var(--mq-navy);
+  color: var(--mq-on-dark);
+  padding: 5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+.marketly-deals-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(800px 400px at 80% -10%, rgba(242,107,43,0.18), transparent 60%),
+    radial-gradient(700px 380px at 0% 110%, rgba(242,107,43,0.12), transparent 60%);
+  pointer-events: none;
+}
+.marketly-deals-head { position: relative; z-index: 1; margin-bottom: 2.5rem; }
+.marketly-countdown {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--mq-on-dark-muted);
+}
+.marketly-countdown .mc-cell {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.2rem;
+  background: var(--mq-on-dark);
+  color: var(--mq-navy);
+  padding: 0.25rem 0.55rem;
+  border-radius: 8px;
+  font-weight: 700;
+}
+.marketly-countdown .mc-cell strong { font-size: 1rem; }
+.marketly-countdown .mc-cell em { font-style: normal; font-size: 0.7rem; opacity: 0.7; }
+
+.marketly-deals-strip {
+  position: relative;
+  z-index: 1;
+}
+.marketly-deals-track {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0.5rem 0.25rem 1rem;
+  scroll-behavior: smooth;
+}
+.marketly-deals-track::-webkit-scrollbar { height: 6px; }
+.marketly-deals-track::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.18); border-radius: 3px; }
+.marketly-dc {
+  flex: 0 0 240px;
+  scroll-snap-align: start;
+  background: #FFFFFF;
+  color: var(--mq-ink);
+  border-radius: var(--mq-radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.mdc-photo {
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--mq-surface);
+  position: relative;
+}
+.mdc-pct {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.6rem;
+  background: var(--mq-accent);
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 0.78rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+}
+.mdc-info { padding: 0.85rem 0.95rem 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.mdc-info h4 { font-size: 0.98rem; font-weight: 700; margin: 0; color: var(--mq-ink); line-height: 1.3; }
+.mdc-prices { display: flex; align-items: baseline; gap: 0.45rem; }
+.mdc-prices s { color: var(--mq-muted); font-size: 0.85rem; }
+.mdc-prices .mdc-now { color: var(--mq-accent); font-weight: 800; font-size: 1.1rem; }
+.marketly-dc-add {
+  margin-top: auto;
+  background: var(--mq-ink);
+  color: #FFFFFF;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 160ms var(--ease-out), transform 160ms var(--ease-out);
+}
+.marketly-dc-add:hover { background: var(--mq-accent); }
+.marketly-dc-add:active { transform: scale(0.97); }
+
+.marketly-deals-nav {
+  position: absolute;
+  top: 38%;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.95);
+  color: var(--mq-ink);
+  border: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background 160ms var(--ease-out), transform 160ms var(--ease-out);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+.marketly-deals-nav:hover { background: #FFFFFF; transform: scale(1.06); }
+.marketly-deals-prev { left: -22px; }
+.marketly-deals-next { right: -22px; }
+@media (max-width: 768px) {
+  .marketly-deals-prev { left: 4px; }
+  .marketly-deals-next { right: 4px; }
+}
+
+/* ── How it works ──────────────────────────────────── */
+.marketly-how-text { padding: 0.5rem 0; }
+.marketly-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.marketly-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  background: var(--mq-surface);
+  border: 1px solid var(--mq-border);
+  border-radius: var(--mq-radius);
+  padding: 1rem 1.1rem;
+}
+.marketly-steps li div { color: var(--mq-ink-2); font-size: 0.98rem; }
+.marketly-steps li strong { color: var(--mq-ink); font-weight: 700; }
+.mst-num {
+  flex: 0 0 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--mq-accent);
+  color: #FFFFFF;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  font-size: 0.95rem;
+}
+.marketly-how-art img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--mq-radius-lg);
+  border: 1px solid var(--mq-border);
+  background: var(--mq-surface);
+}
+
+/* ── Trust band ────────────────────────────────────── */
+.marketly-trust-band {
+  background: var(--mq-navy);
+  color: var(--mq-on-dark);
+  padding: 3rem 0;
+}
+.marketly-trust-band .marketly-trust-ico {
+  font-size: 1.6rem;
+  color: var(--mq-accent);
+  margin-bottom: 0.4rem;
+  display: inline-block;
+}
+.marketly-trust-h {
+  color: var(--mq-on-dark);
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 0.2rem;
+}
+.marketly-trust-p {
+  color: var(--mq-on-dark-muted);
+  font-size: 0.88rem;
+  margin: 0;
+}
+
+/* ── Stats ─────────────────────────────────────────── */
+.marketly-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  text-align: center;
+}
+.marketly-stat { padding: 0.5rem; }
+.ms-num {
+  display: block;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 800;
+  color: var(--mq-ink);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.ms-lab {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.88rem;
+  color: var(--mq-muted);
+  font-weight: 600;
+}
+@media (max-width: 768px) {
+  .marketly-stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ── Testimonials ──────────────────────────────────── */
+.marketly-quote {
+  background: #FFFFFF;
+  border: 1.5px solid var(--mq-border);
+  border-radius: var(--mq-radius);
+  padding: 1.5rem 1.4rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  height: 100%;
+  transition: border-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+}
+.marketly-quote:hover { border-color: var(--mq-accent); transform: translateY(-2px); }
+.marketly-quote-ico {
+  font-size: 1.6rem;
+  color: var(--mq-accent);
+}
+.marketly-quote blockquote {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--mq-ink);
+  font-weight: 500;
+  flex: 1;
+}
+.marketly-quote figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  font-size: 0.88rem;
+}
+.marketly-quote figcaption strong { color: var(--mq-ink); font-weight: 700; }
+.marketly-quote figcaption span { color: var(--mq-muted); }
+
+/* ── Final CTA band ────────────────────────────────── */
+.marketly-cta-band {
+  background: linear-gradient(135deg, #F26B2B 0%, #D8511B 100%);
+  color: var(--mq-on-dark);
+  padding: 4.5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+.marketly-cta-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(600px 320px at 90% 0%, rgba(255,255,255,0.16), transparent 60%),
+    radial-gradient(500px 280px at 0% 100%, rgba(0,0,0,0.18), transparent 60%);
+  pointer-events: none;
+}
+.marketly-cta-band > .container { position: relative; z-index: 1; }
+.marketly-cta-band .marketly-h2-light { color: #FFFFFF; }
+.marketly-cta-band .marketly-eyebrow { color: rgba(255,255,255,0.85); }
+.marketly-cta-sub {
+  color: rgba(255,255,255,0.92);
+  font-size: 1.05rem;
+  margin: 0.75rem 0 0;
+  max-width: 560px;
+}
+.marketly-cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 1rem;
+  padding: 0.8rem 0.2rem;
+  border-bottom: 1.5px solid rgba(255,255,255,0.55);
+  transition: border-color 160ms var(--ease-out);
+}
+.marketly-cta-link:hover { color: #FFFFFF; border-bottom-color: #FFFFFF; }
+
+/* ── Footer (designed, brand colour block) ─────────── */
+#footer {
+  --cnvs-footer-bg: #14171F;
+  --cnvs-footer-top-border: 1px solid rgba(255,255,255,0.06);
+  --cnvs-copyrights-link-color: rgba(255,255,255,0.55);
+  background: #14171F;
+  color: var(--mq-on-dark-muted);
+  padding: 4rem 0 0;
+}
+#footer .widget h4 { color: #FFFFFF; }
+#footer a { color: rgba(255,255,255,0.72); }
+#footer a:hover { color: var(--mq-accent); }
+.marketly-footer-brand p {
+  color: rgba(255,255,255,0.72);
+  font-size: 0.95rem;
+  margin: 0.85rem 0 1.1rem;
+  max-width: 320px;
+}
+.marketly-footer-social { display: flex; gap: 0.5rem; }
+.marketly-footer-social a {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  color: #FFFFFF;
+  font-size: 1rem;
+  transition: background 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out);
+}
+.marketly-footer-social a:hover { background: var(--mq-accent); border-color: var(--mq-accent); color: #FFFFFF; }
+
+.marketly-footer-h {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #FFFFFF;
+  margin: 0 0 0.85rem;
+}
+.marketly-footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+}
+.marketly-footer-list a { text-decoration: none; color: rgba(255,255,255,0.72); }
+.marketly-footer-list a:hover { color: var(--mq-accent); }
+
+#copyrights {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  background: #0F1117;
+  margin-top: 3rem;
+  padding: 1.1rem 0;
+  color: rgba(255,255,255,0.55);
+  font-size: 0.85rem;
+}
+#copyrights a { color: var(--mq-accent); }
+
+/* ── Mobile ────────────────────────────────────────── */
+@media (max-width: 991.98px) {
+  .marketly-hero { padding: 2.25rem 0 1.5rem; }
+  .marketly-search { flex-wrap: wrap; padding: 0.5rem; border-radius: var(--mq-radius-lg); }
+  .marketly-search-cat { padding-right: 0; border-right: 0; flex: 1 1 100%; padding-bottom: 0.4rem; }
+  .marketly-search-input { flex: 1 1 60%; padding: 0.65rem 0.5rem; }
+  .marketly-search-btn { flex: 1 1 100%; padding: 0.85rem; }
+  .marketly-deals-track, .marketly-dealstrip-track { margin: 0 -0.25rem; }
+  .marketly-deal-card, .marketly-dc { flex-basis: 200px; }
+}
+@media (max-width: 575.98px) {
+  .marketly-hero-h1 { font-size: 2rem; }
+  .marketly-cta-band .row > .lg\:text-end { text-align: left !important; }
+  .marketly-cta-link { margin-left: 0; margin-top: 1rem; }
+  .marketly-section { padding: 3rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.001ms !important; animation-duration: 0.001ms !important; }
+}
+
+/* ── limited stock badge on deal cards ── */
+.mdc-flag {
+  position: absolute;
+  top: 0.65rem;
+  left: 0.65rem;
+  z-index: 2;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.55rem;
+  border-radius: 999px;
+  color: #FFFFFF;
+  background: var(--mq-accent);
+  box-shadow: 0 4px 12px rgba(242, 107, 43, 0.35);
+}
+.mdc-flag-stock { background: #14171F; box-shadow: 0 4px 12px rgba(20, 23, 31, 0.25); }
+
+/* ── top pick ribbon on Electronics feature tile ── */
+.marketly-cat-feature { position: relative; }
+.mcc-ribbon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 3;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.32rem 0.7rem;
+  color: #FFFFFF;
+  background: var(--mq-accent);
+  border-bottom-left-radius: 10px;
+  box-shadow: 0 4px 14px rgba(242, 107, 43, 0.3);
+}
+
+/* ── recently viewed rail ── */
+.marketly-recent {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+.marketly-recent-tile {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid var(--mq-border);
+  border-radius: var(--mq-radius);
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--mq-ink);
+  transition: transform 180ms var(--ease-out), border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+}
+.marketly-recent-tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--mq-accent);
+  box-shadow: 0 8px 20px rgba(20, 23, 31, 0.08);
+}
+.marketly-recent-tile .mrt-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--mq-surface);
+}
+.marketly-recent-tile .mrt-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 0.85rem;
+}
+.marketly-recent-tile .mrt-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--mq-ink);
+}
+.marketly-recent-tile .mrt-price {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--mq-accent);
+  white-space: nowrap;
+}
+.marketly-h2-sm {
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--mq-ink);
+}
+@media (max-width: 991.98px) {
+  .marketly-recent { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 575.98px) {
+  .marketly-recent { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.content-wrap {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.section {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.marketly-cat-card:not(.marketly-cat-feature) .mcc-inner > .mcc-thumb {
+  position: absolute;
+  z-index: 0;
+}
+
+.marketly-deal-card { position: relative; }
+}

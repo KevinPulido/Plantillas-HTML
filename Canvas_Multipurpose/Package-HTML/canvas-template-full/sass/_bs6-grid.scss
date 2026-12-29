@@ -1,0 +1,66 @@
+@use 'sass:math';
+
+@mixin bs6-padded-columns($infix) {
+	.#{$infix}col {
+		flex: 1 0 0;
+	}
+
+	.#{$infix}row-cols-auto > * {
+		flex: 0 0 auto;
+		width: auto;
+	}
+
+	@for $i from 1 through $grid-row-columns {
+		.#{$infix}row-cols-#{$i} > * {
+			flex: 0 0 auto;
+			width: math.percentage(math.div(1, $i));
+		}
+	}
+
+	.#{$infix}col-auto {
+		flex: 0 0 auto;
+		width: auto;
+	}
+
+	@for $i from 1 through $grid-columns {
+		.#{$infix}col-#{$i} {
+			flex: 0 0 auto;
+			width: math.percentage(math.div($i, $grid-columns));
+		}
+	}
+
+	@if $infix != "" {
+		.#{$infix}offset-0 {
+			margin-inline-start: 0;
+		}
+	}
+
+	@for $i from 1 through ($grid-columns - 1) {
+		.#{$infix}offset-#{$i} {
+			margin-inline-start: math.percentage(math.div($i, $grid-columns));
+		}
+	}
+}
+
+@layer layout {
+	.row {
+		gap: 0;
+		margin-top: calc(-1 * var(--gutter-y));
+		margin-inline: calc(-.5 * var(--gutter-x));
+	}
+
+	.row > * {
+		padding-inline: calc(var(--gutter-x) * .5);
+		margin-top: var(--gutter-y);
+	}
+
+	@each $name, $min in $breakpoints {
+		@if $min == 0 {
+			@include bs6-padded-columns("");
+		} @else {
+			@media (width >= #{$min}) {
+				@include bs6-padded-columns(breakpoint-prefix($name));
+			}
+		}
+	}
+}

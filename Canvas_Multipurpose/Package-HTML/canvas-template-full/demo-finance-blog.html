@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="description" content="A personal finance blog about reaching financial independence one honest spreadsheet at a time: investing, budgeting, FIRE, side hustles, debt-free and tax.">
+
+	<!-- Document Title
+	============================================= -->
+	<title>Snowball Years | Personal Finance Blog for Financial Independence &amp; FIRE</title>
+
+	<meta property="og:title" content="Snowball Years | Personal Finance Blog for Financial Independence &amp; FIRE">
+	<meta property="og:description" content="Real numbers, free tools and one money move a week from a former payroll accountant.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://example.com/">
+	<meta property="og:image" content="demos/finance-blog/images/finance-blog-01.webp">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#0E1F3D">
+	<link rel="canonical" href="https://example.com/">
+	<link rel="icon" href="https://canvasbuilder.co/canvashtml/favicon.png">
+
+	<!-- Font Imports -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700;800&family=Red+Hat+Text:wght@400;500;600;700&display=swap">
+
+	<!-- Core Style -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<!-- Niche Demo Style -->
+	<link rel="stylesheet" href="demos/finance-blog/finance-blog.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="css/custom.css">
+
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "Organization",
+	"name": "Snowball Years",
+	"url": "https://example.com/",
+	"description": "A personal finance blog about financial independence, investing, budgeting, FIRE, side hustles, debt and tax."
+}
+	</script>
+	<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "FAQPage",
+	"mainEntity": [{
+			"@type": "Question",
+			"name": "Is this financial advice?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "No. I'm not a licensed advisor. This is education from my own numbers, so check decisions with a licensed professional."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What does FIRE actually mean?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Financial Independence, Retire Early: saving and investing enough that work becomes optional, often well before 65."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How much money do I need to retire early?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Your freedom number is roughly 25 times your yearly spending. The FIRE number long read shows how I worked out mine."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Are the calculator and spreadsheet really free?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes. Both are free, and the spreadsheet downloads with no email needed."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Where should a beginner start?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Pick the topic where your money feels stuck, then read the three long reads above. The weekly email takes it from there."
+			}
+		}
+	]
+}
+	</script>
+</head>
+
+<body class="stretched">
+
+	<a class="visually-hidden-focusable" href="#home">Skip to content</a>
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="sy-header" data-sticky-shrink="true" data-sticky-shrink-offset="60">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+
+						<!-- Logo
+						============================================= -->
+						<div id="logo">
+							<a href="demo-finance-blog.html">
+								<img class="logo-default" srcset="demos/finance-blog/images/logo.png, demos/finance-blog/images/logo@2x.png 2x" src="demos/finance-blog/images/logo@2x.png" alt="Snowball Years">
+								<img class="logo-dark" srcset="demos/finance-blog/images/logo-dark.png, demos/finance-blog/images/logo-dark@2x.png 2x" src="demos/finance-blog/images/logo-dark@2x.png" alt="Snowball Years">
+							</a>
+						</div><!-- #logo end -->
+
+						<div class="header-misc">
+							<a class="button sy-btn sy-btn-sm" href="#newsletter">Subscribe</a>
+						</div>
+
+						<div class="primary-menu-trigger">
+							<button class="cnvs-hamburger" type="button" title="Open Mobile Menu" aria-label="Open mobile menu">
+								<span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+							</button>
+						</div>
+
+						<!-- Primary Navigation
+						============================================= -->
+						<nav class="primary-menu" aria-label="Main navigation">
+							<ul class="menu-container">
+								<li class="cnvs-menu-item current"><a class="cnvs-menu-link" href="#home"><div>Start here</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#topics"><div>Topics</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#tools"><div>Tools</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#networth"><div>Net worth</div></a></li>
+								<li class="cnvs-menu-item"><a class="cnvs-menu-link" href="#about"><div>About</div></a></li>
+							</ul>
+						</nav><!-- .primary-menu end -->
+
+					</div>
+				</div>
+			</div>
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<main id="main-content">
+
+		<!-- Hero
+		============================================= -->
+		<section id="home" class="sy-hero dark">
+			<div class="container sy-hero-box">
+				<p class="sy-label sy-label-dot">A personal finance blog. 30,000 readers get the weekly email.</p>
+				<h1 class="sy-display">Snowball<br>Years<span class="visually-hidden">: a personal finance blog for financial independence</span></h1>
+				<div class="row sy-hero-row">
+					<div class="lg:col-5 sy-hero-copy">
+						<p class="sy-lead">Every dollar you roll forward buys back an hour of your life. Investing, budgeting, FIRE, side hustles, getting debt-free and tax, from someone who started in the red.</p>
+						<div class="sy-hero-actions">
+							<a id="cta-hero" class="button sy-btn" href="#newsletter">Get the weekly money tips</a>
+							<a class="sy-link" href="#tools">Try the compound interest calculator</a>
+						</div>
+					</div>
+					<div class="lg:col-7 sy-roll">
+						<span class="sy-ball sy-ball-1"></span>
+						<span class="sy-ball sy-ball-2"></span>
+						<span class="sy-ball sy-ball-3 sy-ring"></span>
+						<span class="sy-ball sy-ball-4"></span>
+						<img class="sy-hero-photo" src="demos/finance-blog/images/finance-blog-01.webp" alt="Dana reading on a garden bench on a weekday morning" width="400" height="400" fetchpriority="high">
+					</div>
+				</div>
+			</div>
+		</section><!-- #home end -->
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap sy-nopad">
+
+				<!-- Topics
+				============================================= -->
+				<section id="topics" class="sy-band sy-band-first">
+					<div class="container">
+						<div class="sy-disc-row"><span class="sy-disc">01</span><span class="sy-disc-name">Topics</span></div>
+						<h2 class="sy-h2 sy-narrow">Where is your money stuck right now?</h2>
+						<div class="sy-patch">
+							<a class="sy-tile sy-t-fire dark" href="#featured">
+								<span class="sy-quarter"></span>
+								<h3>FIRE movement</h3>
+								<p class="sy-lead">Work out your freedom number and how fast you could reach it.</p>
+								<span class="sy-tlink">Start with: The $1,000,000 myth</span>
+							</a>
+							<a class="sy-tile sy-t-invest dark" href="#recent">
+								<span class="sy-half"></span>
+								<h3>Investing</h3>
+								<p>Index funds, rebalancing and staying calm when markets aren't.</p>
+								<span class="sy-tlink">Start with: Index funds for people who hate spreadsheets</span>
+							</a>
+							<a class="sy-tile sy-t-budget" href="#recent">
+								<span class="sy-square"></span>
+								<h3>Budgeting</h3>
+								<p>A budget that survives real life, built zero-based.</p>
+								<span class="sy-tlink">Start with: My $0 month</span>
+							</a>
+							<a class="sy-tile sy-t-debt" href="#featured">
+								<span class="sy-grow" aria-hidden="true"><i></i><i></i><i></i></span>
+								<h3>Debt-Free Journey</h3>
+								<p>Snowball or avalanche, and the months in between.</p>
+								<span class="sy-tlink">Start with: Thirty-eight months to zero</span>
+							</a>
+							<a class="sy-tile sy-t-hustle dark" href="#recent">
+								<img src="demos/finance-blog/images/finance-blog-02.webp" alt="Hands sketching a logo on a tablet at a bright kitchen table" width="1536" height="1024" loading="lazy">
+								<span class="sy-panel">
+									<h3>Side Hustles</h3><span class="sy-tlink">Start with: The side hustle that paid for my emergency fund</span>
+								</span>
+							</a>
+							<a class="sy-tile sy-t-tax" href="#recent">
+								<span class="sy-ringmark"></span>
+								<h3>Tax</h3>
+								<p>Roth or traditional, HSAs and keeping more of what you earn.</p>
+								<span class="sy-tlink">Start with: The tax question I got wrong for six years</span>
+							</a>
+						</div>
+					</div>
+				</section><!-- #topics end -->
+
+				<!-- Long Reads
+				============================================= -->
+				<section id="featured" class="sy-band sy-mint">
+					<div class="container">
+						<div class="sy-disc-row"><span class="sy-disc">02</span><span class="sy-disc-name">Long reads</span></div>
+						<div class="row sy-feat-intro">
+							<div class="lg:col-7">
+								<h2 class="sy-h2">Three long reads worth a slow Sunday</h2>
+							</div>
+							<div class="lg:col-4 lg:offset-1">
+								<p class="sy-muted">Each one takes longer than a coffee. Each one comes with the spreadsheet I used.</p>
+							</div>
+						</div>
+						<div class="sy-scatter">
+							<article class="sy-post sy-fa">
+								<div class="sy-cover sy-r43"><img src="demos/finance-blog/images/finance-blog-03.webp" alt="Person reviewing charts on a tablet with a calculator and mug" width="1536" height="1024" loading="lazy"><span class="sy-rt"><b>24 min</b><small>min read</small></span></div>
+								<div class="sy-meta"><span class="sy-chip">FIRE movement</span></div>
+								<h3 class="sy-h2s"><a href="#topics">The $1,000,000 myth: how I worked out my real FIRE number</a></h3>
+							</article>
+							<article class="sy-post sy-fb">
+								<div class="sy-cover sy-r45"><img src="demos/finance-blog/images/finance-blog-04.webp" alt="Person at a laptop showing an index fund chart" width="1024" height="1536" loading="lazy"><span class="sy-rt"><b>18 min</b><small>min read</small></span></div>
+								<div class="sy-meta"><span class="sy-chip">Investing</span></div>
+								<h3><a href="#topics">Index funds for people who hate spreadsheets</a></h3>
+							</article>
+							<article class="sy-post sy-fc">
+								<div class="sy-cover sy-r219"><img src="demos/finance-blog/images/finance-blog-05.webp" alt="A handwritten debt payoff planner beside a coffee mug" width="1536" height="1024" loading="lazy"><span class="sy-rt"><b>31 min</b><small>min read</small></span></div>
+								<div class="sy-meta"><span class="sy-chip">Debt-Free Journey</span></div>
+								<h3><a href="#topics">Thirty-eight months to zero: every page of my debt payoff</a></h3>
+							</article>
+						</div>
+					</div>
+				</section><!-- #featured end -->
+
+				<!-- Net Worth
+				============================================= -->
+				<section id="networth" class="sy-band sy-navy dark">
+					<div class="container">
+						<div class="sy-disc-row"><span class="sy-disc">03</span><span class="sy-disc-name">Net worth tracker</span></div>
+						<div class="row">
+							<div class="lg:col-7">
+								<h2 class="sy-h2">Every month, the real number, in public</h2>
+							</div>
+							<div class="lg:col-5">
+								<p class="sy-body-m">Since month one I have published my net worth, the good months and the ugly ones. This is the series readers open first.</p>
+							</div>
+						</div>
+						<p class="sy-figure" id="nw-figure" data-from="-61400" data-to="214380">$214,380</p>
+						<p class="sy-label sy-mist">Net worth at month 74. Month 1 was minus $61,400.</p>
+						<div class="sy-track-wrap">
+							<div class="sy-track">
+								<div class="sy-fill"></div>
+								<span class="sy-ms sy-ms-a" style="left:0"><em>Month 1: minus $61,400</em></span>
+								<span class="sy-ms sy-ms-b" style="left:7.4%"><em>Month 38: debt-free</em></span>
+								<span class="sy-ms sy-ms-c sy-on" style="left:23.8%"><em>Month 74: $214,380</em></span>
+								<span class="sy-ms sy-ms-d" style="left:34%"><em>Coast FI: $310,000</em></span>
+								<span class="sy-ms sy-ms-e" style="left:50%"><em>Halfway: $450,000</em></span>
+								<span class="sy-ms sy-ms-f" style="left:96%"><em>Freedom number: $900,000</em></span>
+							</div>
+						</div>
+						<div class="row sy-updates">
+							<div class="lg:col-8">
+								<div class="sy-row sy-row-dark"><span class="sy-label sy-mist">Month 74</span><span class="sy-h3s">+$6,120</span><span class="sy-small sy-mist">A quiet month, nothing clever</span></div>
+								<div class="sy-row sy-row-dark"><span class="sy-label sy-mist">Month 73</span><span class="sy-h3s">minus $2,840</span><span class="sy-small sy-mist">The market had a week</span></div>
+								<div class="sy-row sy-row-dark"><span class="sy-label sy-mist">Month 72</span><span class="sy-h3s">+$9,410</span><span class="sy-small sy-mist">The bonus went straight to the brokerage</span></div>
+							</div>
+							<div class="lg:col-3 lg:offset-1 sy-series-links">
+								<a class="sy-link" href="#networth">Read the month 74 update</a>
+								<a class="sy-link" href="#networth">Browse the whole series</a>
+							</div>
+						</div>
+					</div>
+				</section><!-- #networth end -->
+
+				<!-- Recent Posts
+				============================================= -->
+				<section id="recent" class="sy-band">
+					<div class="container">
+						<div class="sy-disc-row"><span class="sy-disc">04</span><span class="sy-disc-name">Recent</span></div>
+						<div class="sy-recent-head">
+							<h2 class="sy-h2">Fresh from the spreadsheet</h2>
+							<a class="sy-link" href="#recent">Browse all posts</a>
+						</div>
+						<div class="sy-grid6">
+							<article class="sy-post">
+								<div class="sy-cover sy-r32"><img src="demos/finance-blog/images/finance-blog-06.webp" alt="Open planner and pen beside a mug" width="1536" height="1024" loading="lazy"></div>
+								<div class="sy-meta"><span class="sy-chip">Budgeting</span><span class="sy-time">7 min read</span></div>
+								<h3><a href="#recent">My $0 month: what a no-spend March actually taught me</a></h3>
+							</article>
+							<article class="sy-post">
+								<div class="sy-cover sy-r32"><img src="demos/finance-blog/images/finance-blog-07.webp" alt="Laptop and tax forms with a calculator" width="1536" height="1024" loading="lazy"></div>
+								<div class="sy-meta"><span class="sy-chip">Tax</span><span class="sy-time">9 min read</span></div>
+								<h3><a href="#recent">Roth vs traditional: the tax question I got wrong for six years</a></h3>
+							</article>
+							<article class="sy-post">
+								<div class="sy-cover sy-r32"><img src="demos/finance-blog/images/finance-blog-08.webp" alt="A bright home office with a standing desk and plant" width="1536" height="1024" loading="lazy"></div>
+								<div class="sy-meta"><span class="sy-chip">Side Hustles</span><span class="sy-time">11 min read</span></div>
+								<h3><a href="#recent">The side hustle that paid for my emergency fund (and the two that didn't)</a></h3>
+							</article>
+							<article class="sy-post">
+								<div class="sy-cover sy-r32"><img src="demos/finance-blog/images/finance-blog-09.webp" alt="Person at a laptop with stock charts" width="1536" height="1024" loading="lazy"></div>
+								<div class="sy-meta"><span class="sy-chip">Investing</span><span class="sy-time">6 min read</span></div>
+								<h3><a href="#recent">How I rebalance in 20 minutes, twice a year</a></h3>
+							</article>
+							<article class="sy-post">
+								<div class="sy-cover sy-r32"><img src="demos/finance-blog/images/finance-blog-10.webp" alt="Minimal white desk with a laptop and plant" width="1536" height="1024" loading="lazy"></div>
+								<div class="sy-meta"><span class="sy-chip">FIRE movement</span><span class="sy-time">8 min read</span></div>
+								<h3><a href="#recent">Coast FI, explained with one chart</a></h3>
+							</article>
+							<article class="sy-post">
+								<div class="sy-cover sy-r32"><img src="demos/finance-blog/images/finance-blog-11.webp" alt="A relieved couple at a kitchen table with a calculator and statements" width="1536" height="1024" loading="lazy"></div>
+								<div class="sy-meta"><span class="sy-chip">Debt-Free Journey</span><span class="sy-time">10 min read</span></div>
+								<h3><a href="#recent">Avalanche or snowball? I ran both on my real debts</a></h3>
+							</article>
+						</div>
+					</div>
+				</section><!-- #recent end -->
+
+				<!-- Free Tools
+				============================================= -->
+				<section id="tools" class="sy-band sy-mint">
+					<div class="container">
+						<div class="sy-disc-row"><span class="sy-disc">05</span><span class="sy-disc-name">Free tools</span></div>
+						<div class="row">
+							<div class="lg:col-7">
+								<h2 class="sy-h2">Run your own numbers. Both tools are free.</h2>
+								<p class="sy-lead sy-muted">Watch $500 a month snowball. Change any number and the circles grow with it.</p>
+							</div>
+						</div>
+						<div class="sy-tools">
+							<div class="sy-window sy-calc" id="calc">
+								<div class="sy-bar"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span>Compound interest calculator</span></div>
+								<div class="sy-wbody">
+									<div class="row g-5 sm:g-7">
+										<div class="sm:col-6"><label for="c-start">Starting amount ($)</label><input id="c-start" class="sy-input" type="number" min="0" step="500" value="5000"><input class="sy-range" type="range" min="0" max="100000" step="500" value="5000" data-for="c-start" aria-label="Starting amount"></div>
+										<div class="sm:col-6"><label for="c-month">Monthly contribution ($)</label><input id="c-month" class="sy-input" type="number" min="0" step="50" value="500"><input class="sy-range" type="range" min="0" max="5000" step="50" value="500" data-for="c-month" aria-label="Monthly contribution"></div>
+										<div class="sm:col-6"><label for="c-years">Years</label><input id="c-years" class="sy-input" type="number" min="1" max="50" step="1" value="20"><input class="sy-range" type="range" min="1" max="50" step="1" value="20" data-for="c-years" aria-label="Years"></div>
+										<div class="sm:col-6"><label for="c-rate">Annual return (%)</label><input id="c-rate" class="sy-input" type="number" min="0" max="12" step="0.5" value="7"><input class="sy-range" type="range" min="0" max="12" step="0.5" value="7" data-for="c-rate" aria-label="Annual return"></div>
+									</div>
+									<div class="sy-out" aria-live="polite">
+										<p class="sy-label">Future value</p>
+										<p class="sy-fv" id="o-fv">$280,650</p>
+										<p class="sy-h3s sy-green">Total you put in <span id="o-in">$125,000</span></p>
+										<p class="sy-h3s sy-green">Growth <span id="o-gr">$155,650</span></p>
+									</div>
+									<div class="sy-balls" id="balls"></div>
+									<p class="sy-small sy-muted">An illustration, not a forecast or advice. It assumes the same return every year, which markets never deliver.</p>
+								</div>
+							</div>
+							<div class="sy-sheet-col">
+								<div class="sy-window">
+									<div class="sy-bar"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span>Budget spreadsheet</span></div>
+									<div class="sy-sheet" role="img" aria-label="A zero-based monthly budget sheet with sinking funds and a net worth tab">
+										<div class="sy-sh-head"><span>Zero-based month</span><span>Plan</span><span>Actual</span></div>
+										<div class="sy-sh-row"><span>Rent</span><span>1,450</span><span>1,450</span></div>
+										<div class="sy-sh-row sy-sh-g"><span>Groceries</span><span>420</span><span>388</span></div>
+										<div class="sy-sh-row"><span>Sinking funds</span><span>300</span><span>300</span></div>
+										<div class="sy-sh-row sy-sh-g"><span>Debt</span><span>900</span><span>1,100</span></div>
+										<div class="sy-sh-row"><span>Investing</span><span>500</span><span>500</span></div>
+										<span class="sy-disc sy-pin sy-pin-1">1</span><span class="sy-disc sy-pin sy-pin-2">2</span><span class="sy-disc sy-pin sy-pin-3">3</span>
+									</div>
+								</div>
+								<ul class="sy-keys">
+									<li><span class="sy-disc sy-disc-s">1</span>Zero-based monthly tab</li>
+									<li><span class="sy-disc sy-disc-s">2</span>Sinking funds tracker</li>
+									<li><span class="sy-disc sy-disc-s">3</span>Net worth sheet that charts itself</li>
+								</ul>
+								<a class="button sy-btn" href="#tools">Download the budget spreadsheet</a>
+								<p class="sy-small sy-muted sy-sub">Google Sheets and Excel, free, no email needed</p>
+							</div>
+						</div>
+					</div>
+				</section><!-- #tools end -->
+
+				<!-- About
+				============================================= -->
+				<section id="about" class="sy-band">
+					<div class="container">
+						<div class="sy-about">
+							<div class="sy-portrait"><img src="demos/finance-blog/images/finance-blog-12.webp" alt="Dana, the writer of Snowball Years, at her desk" width="1024" height="1536" loading="lazy"><span class="sy-pcirc"></span></div>
+							<div class="sy-atext">
+								<div class="sy-disc-row"><span class="sy-disc">06</span><span class="sy-disc-name">About</span></div>
+								<h2 class="sy-h2">I'm not a guru. I'm the one with the spreadsheet.</h2>
+								<p class="sy-story">Hi, I'm Dana. In month one I owed $61,400 on student loans and a car, and I worked in payroll, so I knew exactly how little was left each month. I started rolling small amounts forward, wrote it all down here, and kept going.</p>
+								<ul class="sy-creds">
+									<li>Nine years as a payroll accountant</li>
+									<li>Debt-free in 38 months, every payment logged</li>
+									<li>Net worth published every month for 74 months</li>
+									<li>Every post written from my own numbers</li>
+								</ul>
+							</div>
+							<div class="sy-awide"><img src="demos/finance-blog/images/finance-blog-13.webp" alt="Dana's printed net worth sheet with notes" width="1536" height="1024" loading="lazy"></div>
+							<div role="note" class="sy-disclaimer">
+								<h3>Not a licensed financial advisor</h3>
+								<p>I am not a licensed financial advisor, planner or tax professional. Everything here is education from my own experience, not personal advice. For decisions about your situation, talk to a licensed professional.</p>
+							</div>
+						</div>
+					</div>
+				</section><!-- #about end -->
+
+				<!-- Readers
+				============================================= -->
+				<section id="readers" class="sy-band sy-navy dark">
+					<div class="container">
+						<div class="sy-disc-row"><span class="sy-disc">07</span><span class="sy-disc-name">Readers</span></div>
+						<span class="sy-qcirc" aria-hidden="true">&ldquo;</span>
+						<blockquote class="sy-quote">
+							<p>I stopped waiting to earn more and started rolling what I had. Fourteen months later the credit card was gone.</p>
+							<cite>Marisol, paid off $9,800 after reading the debt series</cite>
+						</blockquote>
+						<div class="row sy-notes">
+							<div class="md:col-5">
+								<p class="sy-lead">&ldquo;The net worth updates are the only money content that doesn't make me feel behind.&rdquo;</p>
+								<p class="sy-label sy-mist">Tom, teacher, aiming for Coast FI</p>
+							</div>
+							<div class="md:col-5 md:offset-1">
+								<p class="sy-lead">&ldquo;One month with the spreadsheet and I found $412 I didn't know I was spending.&rdquo;</p>
+								<p class="sy-label sy-mist">Aisha, nurse, first budget at 34</p>
+							</div>
+						</div>
+					</div>
+				</section><!-- #readers end -->
+
+				<!-- FAQ
+				============================================= -->
+				<section id="faq" class="sy-band">
+					<div class="container">
+						<div class="row">
+							<div class="lg:col-4">
+								<div class="sy-disc-row"><span class="sy-disc">08</span><span class="sy-disc-name">Questions</span></div>
+								<h2 class="sy-h2">Questions readers ask before they start</h2>
+								<p class="sy-muted">Something else? The <a class="sy-link" href="#newsletter">contact page</a> is open.</p>
+								<span class="sy-mark" aria-hidden="true"></span>
+							</div>
+							<div class="lg:col-8">
+								<div class="sy-faq sy-faq-hl">
+									<h3>Is this financial advice?</h3>
+									<p>No. I'm not a licensed advisor. This is education from my own numbers, so check decisions with a licensed professional.</p>
+								</div>
+								<div class="sy-faq">
+									<h3>What does FIRE actually mean?</h3>
+									<p>Financial Independence, Retire Early: saving and investing enough that work becomes optional, often well before 65.</p>
+								</div>
+								<div class="sy-faq">
+									<h3>How much money do I need to retire early?</h3>
+									<p>Your freedom number is roughly 25 times your yearly spending. The FIRE number long read shows how I worked out mine.</p>
+								</div>
+								<div class="sy-faq">
+									<h3>Are the calculator and spreadsheet really free?</h3>
+									<p>Yes. Both are free, and the spreadsheet downloads with no email needed.</p>
+								</div>
+								<div class="sy-faq sy-faq-last">
+									<h3>Where should a beginner start?</h3>
+									<p>Pick the topic where your money feels stuck, then read the three long reads above. The weekly email takes it from there.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section><!-- #faq end -->
+
+				<!-- Newsletter
+				============================================= -->
+				<section id="newsletter" class="sy-news dark">
+					<div class="sy-news-photo"><img src="demos/finance-blog/images/finance-blog-14.webp" alt="Two friends laughing in a sunny field" width="1536" height="1024" loading="lazy"></div>
+					<div class="sy-news-green"></div>
+					<div class="container sy-news-in">
+						<div class="sy-disc-row"><span class="sy-disc sy-disc-sprout">09</span><span class="sy-disc-name">Weekly email</span></div>
+						<h2 class="sy-h1">One email a week. 30,000 readers already roll with it.</h2>
+						<p class="sy-lead">Every week: one money move to make, one number from my own tracker, one post worth your time. Unsubscribe in one click.</p>
+						<ul class="sy-parts">
+							<li><span class="sy-c sy-c-w"></span>One move</li>
+							<li><span class="sy-c sy-c-s"></span>One number</li>
+							<li><span class="sy-c sy-c-i"></span>One read</li>
+						</ul>
+						<div class="sy-formpanel form-widget" data-alert-type="inline">
+							<div class="form-result"></div>
+							<form id="news-form" action="/cnvs-form" method="post" class="mb-0">
+								<div class="form-process">
+									<div class="css3-spinner">
+										<div class="css3-spinner-scaler"></div>
+									</div>
+								</div>
+								<input type="hidden" name="prefix" value="news-form-">
+								<input type="hidden" name="template" value="text">
+								<input type="hidden" name="subject" value="New weekly email subscriber">
+								<input type="hidden" name="replyto" value="news-form-email">
+								<div class="sy-formrow">
+									<div class="cnvs-form-group mb-0"><label for="news-form-email">Your email</label><input type="email" id="news-form-email" name="news-form-email" class="sy-input required email" placeholder="you@example.com"></div>
+									<button id="cta-close" class="button sy-btn" type="submit" name="news-form-submit">Send me the weekly tips</button>
+								</div>
+								<p class="sy-small sy-muted sy-nospam">No spam. Your address is never sold or shared.</p>
+								<input type="text" name="news-form-botcheck" value="" style="display:none !important" tabindex="-1" autocomplete="off" aria-hidden="true">
+							</form>
+						</div>
+					</div>
+				</section><!-- #newsletter end -->
+
+			</div>
+		</section><!-- #content end -->
+
+		</main><!-- #main-content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="dark sy-footer">
+			<div class="container">
+
+				<!-- Footer Widgets
+				============================================= -->
+				<div class="footer-widgets-wrap">
+					<div class="row">
+						<div class="lg:col-4 order-2 lg:order-1">
+							<ul class="sy-index">
+								<li><a href="#home">Start here</a></li>
+								<li><a href="#topics">Investing</a></li>
+								<li><a href="#topics">Budgeting</a></li>
+								<li><a href="#topics">FIRE movement</a></li>
+								<li><a href="#topics">Side Hustles</a></li>
+								<li><a href="#topics">Debt-Free Journey</a></li>
+								<li><a href="#topics">Tax</a></li>
+								<li><a href="#tools">Free tools</a></li>
+								<li><a href="#networth">Net worth</a></li>
+								<li><a href="#about">About</a></li>
+							</ul>
+						</div>
+						<div class="lg:col-4 order-1 lg:order-2 sy-seal-col">
+							<div class="sy-seal" aria-hidden="true">
+								<svg viewBox="0 0 240 240" class="sy-seal-svg">
+									<defs>
+										<path id="sealpath" d="M120,120 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0" />
+									</defs><text>
+										<textPath href="#sealpath">SNOWBALL YEARS, SMALL SUMS, ROLLED WEEKLY, </textPath>
+									</text>
+								</svg>
+								<span class="sy-seal-a"></span><span class="sy-seal-b"></span>
+							</div>
+						</div>
+						<div class="lg:col-4 order-3 sy-fright">
+							<ul class="sy-index sy-index-1">
+								<li><a class="sy-sprout" href="#newsletter">Newsletter archive</a></li>
+								<li><a class="sy-sprout" href="#faq">Contact</a></li>
+								<li><a class="sy-sprout" href="#newsletter">RSS feed</a></li>
+							</ul>
+							<p class="sy-lead sy-mist">Rolled by hand, every week. Dana</p>
+							<p class="sy-small sy-mist">Snowball Years is for education only and is not financial advice.</p>
+						</div>
+					</div>
+				</div><!-- .footer-widgets-wrap end -->
+			</div>
+
+			<!-- Copyrights
+			============================================= -->
+			<div id="copyrights">
+				<div class="container">
+					Copyrights &copy; 2026 Snowball Years. Built with <a href="https://1.envato.market/c/1309643/480739/4415?u=https%3A%2F%2Fthemeforest.net%2Fcart%2Fconfigure_before_adding%2F9228123" target="_blank" rel="noopener">Canvas Template</a>
+				</div>
+			</div><!-- #copyrights end -->
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script>
+		(function() {
+			var $ = function(id) {
+				return document.getElementById(id);
+			};
+			var fmt = function(n) {
+				return (n < 0 ? 'minus $' : '$') + Math.round(Math.abs(n)).toLocaleString('en-US');
+			};
+			var ids = ['c-start', 'c-month', 'c-years', 'c-rate'];
+			var last = {
+				'c-start': 5000,
+				'c-month': 500,
+				'c-years': 20,
+				'c-rate': 7
+			};
+			var lim = {
+				'c-start': [0, 1e7],
+				'c-month': [0, 1e5],
+				'c-years': [1, 50],
+				'c-rate': [0, 12]
+			};
+
+			function bal(P, C, r, yrs) {
+				var m = r / 1200,
+					n = yrs * 12;
+				return m === 0 ? P + C * n : P * Math.pow(1 + m, n) + C * (Math.pow(1 + m, n) - 1) / m;
+			}
+
+			function calc() {
+				var v = {};
+				ids.forEach(function(id) {
+					var x = parseFloat($(id).value);
+					if (isNaN(x) || x < lim[id][0] || x > lim[id][1]) x = last[id];
+					else last[id] = x;
+					v[id] = x;
+				});
+				var fv = bal(v['c-start'], v['c-month'], v['c-rate'], v['c-years']);
+				var put = v['c-start'] + v['c-month'] * v['c-years'] * 12;
+				$('o-fv').textContent = fmt(fv);
+				$('o-in').textContent = fmt(put);
+				$('o-gr').textContent = fmt(fv - put);
+				var wrap = $('balls'),
+					html = '';
+				var mobile = window.innerWidth < 576,
+					max = mobile ? 64 : 120;
+				for (var i = 1; i <= 5; i++) {
+					var y = Math.max(1, Math.round(v['c-years'] * i / 5));
+					var b = bal(v['c-start'], v['c-month'], v['c-rate'], y);
+					var s = Math.max(28, Math.round(max * Math.sqrt(b / Math.max(fv, 1))));
+					html += '<span class="sy-ball-out" style="width:' + s + 'px;height:' + s + 'px"><small>Year ' + y + '</small></span>';
+				}
+				wrap.innerHTML = html;
+			}
+			document.querySelectorAll('.sy-range').forEach(function(r) {
+				var t = $(r.getAttribute('data-for'));
+				r.addEventListener('input', function() {
+					t.value = r.value;
+					calc();
+				});
+				t.addEventListener('input', function() {
+					if (t.value !== '') r.value = t.value;
+					calc();
+				});
+			});
+			ids.forEach(function(id) {
+				$(id).addEventListener('blur', function() {
+					if ($(id).value === '' || isNaN(parseFloat($(id).value))) $(id).value = last[id];
+					calc();
+				});
+			});
+			calc();
+			window.addEventListener('resize', calc);
+			var fig = $('nw-figure'),
+				track = document.querySelector('.sy-track');
+			var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+			if ('IntersectionObserver' in window && !reduce && fig) {
+				var done = false;
+				new IntersectionObserver(function(es, ob) {
+					if (es[0].isIntersecting && !done) {
+						done = true;
+						ob.disconnect();
+						track.classList.add('sy-play');
+						var from = -61400,
+							to = 214380,
+							t0 = performance.now();
+						(function tick(t) {
+							var p = Math.min(1, (t - t0) / 1600),
+								e = 1 - Math.pow(1 - p, 3);
+							fig.textContent = fmt(from + (to - from) * e);
+							if (p < 1) requestAnimationFrame(tick);
+							else fig.textContent = '$214,380';
+						})(t0);
+					}
+				}, {
+					threshold: 0.4
+				}).observe(fig);
+			}
+		})();
+	</script>
+
+</body>
+</html>

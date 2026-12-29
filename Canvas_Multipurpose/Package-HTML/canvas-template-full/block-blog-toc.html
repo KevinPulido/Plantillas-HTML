@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta http-equiv="x-ua-compatible" content="IE=edge">
+	<meta name="author" content="SemiColonWeb">
+	<meta name="description" content="Read this Canvas blog post on choosing preview images, clean typography and consistent layouts to build a fast, professional and highly readable blog.">
+
+	<!-- Font Imports -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+
+	<!-- Core Style -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="css/custom.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- Document Title
+	============================================= -->
+	<title>Block - Blog Table of Contents | Canvas</title>
+
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#1abc9c">
+	<link rel="canonical" href="block-blog-toc.html">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Canvas">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:url" content="block-blog-toc.html">
+	<meta property="og:title" content="Block - Blog Table of Contents | Canvas">
+	<meta property="og:description" content="A sticky table of contents block that builds itself from the headings in the article and highlights the active section as the reader scrolls.">
+	<meta property="og:image" content="images/blog/full/2.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Block - Blog Table of Contents | Canvas">
+	<meta name="twitter:description" content="A sticky table of contents block that builds itself from the headings in the article and highlights the active section as the reader scrolls.">
+	<meta name="twitter:image" content="images/blog/full/2.jpg">
+
+</head>
+
+<body class="stretched">
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap">
+				<div class="container">
+
+					<!-- Table of Contents
+					============================================= -->
+					<div class="row gx-12">
+
+						<aside class="lg:col-3 mb-12 lg:mb-0">
+							<div class="post-toc" data-toc=".entry-content" data-toc-levels="h2, h3" data-toc-offset="130">
+								<div class="post-toc-heading">On this page</div>
+								<div data-toc-list></div>
+							</div>
+						</aside>
+
+						<main class="lg:col-9">
+							<div class="entry-content">
+
+								<h2>Why most token systems break</h2>
+								<p>A token named <code>blue-500</code> is a fact about the current brand. A token named <code>color-action-primary</code> is a fact about the product. When the brand changes, the first name becomes a lie you cannot fix without touching every consumer.</p>
+
+								<h3>The three-tier model</h3>
+								<p>The structure that holds up separates tokens into three layers, each of which may only reference the layer above it: primitives, semantics, and component tokens.</p>
+
+								<h3>Naming rules that actually hold</h3>
+								<p>A semantic name should answer three questions in a fixed order: what category, what role, what state. Consistency matters more than elegance, because a scheme you cannot guess is a scheme nobody uses.</p>
+
+								<h2>Implementing in CSS custom properties</h2>
+								<p>Custom properties map onto this model almost exactly, because they cascade and can reference each other. The primitive layer goes on the root, and the semantic layer references the primitives.</p>
+
+								<h3>Theming without duplication</h3>
+								<p>The mistake here is redefining primitives per theme. Redefine the semantic layer instead, and the primitives never move.</p>
+
+								<h3>Handling the migration</h3>
+								<p>Add the semantic layer alongside the existing tokens, pointing at the same primitives, then migrate consumers one component at a time.</p>
+
+								<h2>What to measure</h2>
+								<p>The health metric is not adoption percentage. It is the number of hard-coded values still present in component source, and that number should trend to zero.</p>
+
+								<h2>Where teams get stuck</h2>
+								<p>Almost always at the point where a semantic token is missing and somebody works around it rather than requesting one. Watch for hard-coded values clustering in a single component.</p>
+
+							</div>
+						</main>
+
+					</div><!-- .post-toc end -->
+
+				</div>
+			</div>
+		</section><!-- #content end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- Go To Top
+	============================================= -->
+	<div id="gotoTop" class="uil uil-angle-up"></div>
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/plugins.min.js"></script>
+	<script src="js/functions.bundle.js"></script>
+	<script src="js/blog.js"></script>
+
+</body>
+</html>
